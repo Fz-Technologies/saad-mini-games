@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 161dc89aa414c524090ee99a3292f4fc
+timeCreated: 1508754381
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/Testing246.unity
+  uploadId: 469983

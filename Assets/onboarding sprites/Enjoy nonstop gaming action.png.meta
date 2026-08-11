@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 9537609492a665343a5e94199bd54744
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8456122881521490151
+    second: Enjoy nonstop gaming action_0
+  - first:
+      213: -598922036695492083
+    second: Enjoy nonstop gaming action_1
+  - first:
+      213: 4966832267796594388
+    second: Enjoy nonstop gaming action_2
+  - first:
+      213: 4076999937067941959
+    second: Enjoy nonstop gaming action_3
+  - first:
+      213: 6997640660912538882
+    second: Enjoy nonstop gaming action_4
+  - first:
+      213: 5260632961557882447
+    second: Enjoy nonstop gaming action_5
+  - first:
+      213: -8256768310687224757
+    second: Enjoy nonstop gaming action_6
+  - first:
+      213: 2106729020780139587
+    second: Enjoy nonstop gaming action_7
+  - first:
+      213: 6301289721241320107
+    second: Enjoy nonstop gaming action_8
+  - first:
+      213: -7795653235129890351
+    second: Enjoy nonstop gaming action_9
+  - first:
+      213: -6794686031010643730
+    second: Enjoy nonstop gaming action_10
+  - first:
+      213: -7346646908838887317
+    second: Enjoy nonstop gaming action_11
+  - first:
+      213: -2820697864743776322
+    second: Enjoy nonstop gaming action_12
+  - first:
+      213: 723529364645263630
+    second: Enjoy nonstop gaming action_13
+  - first:
+      213: 1241207483622735266
+    second: Enjoy nonstop gaming action_14
+  - first:
+      213: 742139122876288485
+    second: Enjoy nonstop gaming action_15
+  - first:
+      213: -4805319911880521512
+    second: Enjoy nonstop gaming action_16
+  - first:
+      213: -8777025074559997768
+    second: Enjoy nonstop gaming action_17
+  - first:
+      213: -6191568996055012242
+    second: Enjoy nonstop gaming action_18
+  - first:
+      213: -7536660282840610662
+    second: Enjoy nonstop gaming action_19
+  - first:
+      213: -6100115911331506855
+    second: Enjoy nonstop gaming action_20
+  - first:
+      213: -5041895605113248036
+    second: Enjoy nonstop gaming action_21
+  - first:
+      213: 4263939630896821231
+    second: Enjoy nonstop gaming action_22
+  - first:
+      213: -7697837512674851388
+    second: Enjoy nonstop gaming action_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 256
+        width: 111
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917ebddaa01d5aa80800000000000000
+      internalID: -8456122881521490151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 386
+        width: 88
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a9c92b49330b7f0800000000000000
+      internalID: -598922036695492083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_2
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 386
+        width: 97
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4deb6f4d1abbde440800000000000000
+      internalID: 4966832267796594388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_3
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 384
+        width: 61
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740893687d9649830800000000000000
+      internalID: 4076999937067941959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 256
+        width: 104
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20585832b1d9c1160800000000000000
+      internalID: 6997640660912538882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_5
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 384
+        width: 112
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f466e577ec5810940800000000000000
+      internalID: 5260632961557882447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_6
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 386
+        width: 124
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c29c8b7f01a6d80800000000000000
+      internalID: -8256768310687224757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_7
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 256
+        width: 112
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3445b99e1ea9c3d10800000000000000
+      internalID: 2106729020780139587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 258
+        width: 96
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baab865ad9da27750800000000000000
+      internalID: 6301289721241320107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 127
+        width: 113
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d945ff8fa640d390800000000000000
+      internalID: -7795653235129890351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_10
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 258
+        width: 96
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee04d49fd0d64b1a0800000000000000
+      internalID: -6794686031010643730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_11
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 258
+        width: 101
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60cf648f877b0a90800000000000000
+      internalID: -7346646908838887317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 127
+        width: 113
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf8e399c3edad8d0800000000000000
+      internalID: -2820697864743776322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_13
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 258
+        width: 93
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09be3caf1e7a0a00800000000000000
+      internalID: 723529364645263630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_14
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 129
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adb3e151a7a93110800000000000000
+      internalID: 1241207483622735266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_15
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 112
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed06f8a99b9c4a00800000000000000
+      internalID: 742139122876288485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 129
+        width: 141
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d80044fff2105db0800000000000000
+      internalID: -4805319911880521512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_17
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 129
+        width: 29
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8a726823eb13680800000000000000
+      internalID: -8777025074559997768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 111
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ca1db6dc0231aa0800000000000000
+      internalID: -6191568996055012242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_19
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 129
+        width: 97
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a988d785767686790800000000000000
+      internalID: -7536660282840610662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_20
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955906006e8085ba0800000000000000
+      internalID: -6100115911331506855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_21
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1
+        width: 101
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd62f9609a6970ab0800000000000000
+      internalID: -5041895605113248036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1
+        width: 29
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3b053c08e8c2b30800000000000000
+      internalID: 4263939630896821231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enjoy nonstop gaming action_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1
+        width: 96
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c65e2199cb2590800000000000000
+      internalID: -7697837512674851388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enjoy nonstop gaming action_0: -8456122881521490151
+      Enjoy nonstop gaming action_1: -598922036695492083
+      Enjoy nonstop gaming action_10: -6794686031010643730
+      Enjoy nonstop gaming action_11: -7346646908838887317
+      Enjoy nonstop gaming action_12: -2820697864743776322
+      Enjoy nonstop gaming action_13: 723529364645263630
+      Enjoy nonstop gaming action_14: 1241207483622735266
+      Enjoy nonstop gaming action_15: 742139122876288485
+      Enjoy nonstop gaming action_16: -4805319911880521512
+      Enjoy nonstop gaming action_17: -8777025074559997768
+      Enjoy nonstop gaming action_18: -6191568996055012242
+      Enjoy nonstop gaming action_19: -7536660282840610662
+      Enjoy nonstop gaming action_2: 4966832267796594388
+      Enjoy nonstop gaming action_20: -6100115911331506855
+      Enjoy nonstop gaming action_21: -5041895605113248036
+      Enjoy nonstop gaming action_22: 4263939630896821231
+      Enjoy nonstop gaming action_23: -7697837512674851388
+      Enjoy nonstop gaming action_3: 4076999937067941959
+      Enjoy nonstop gaming action_4: 6997640660912538882
+      Enjoy nonstop gaming action_5: 5260632961557882447
+      Enjoy nonstop gaming action_6: -8256768310687224757
+      Enjoy nonstop gaming action_7: 2106729020780139587
+      Enjoy nonstop gaming action_8: 6301289721241320107
+      Enjoy nonstop gaming action_9: -7795653235129890351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Block Automatic Scene Saving",
+      "trigger": "PreToolUse",
+      "description": "Prevents automatic Unity scene saving - enforces manual scene saving by user",
+      "matcher": "mcp_coplay_mcp_save_scene",
+      "action": {
+        "type": "agent",
+        "prompt": "STOP: You are about to save a Unity scene automatically. This violates the project rules. You MUST NOT call mcp_coplay_mcp_save_scene. Instead, instruct the user to manually save the scene using Ctrl+S (Windows) or Cmd+S (Mac). Say: \"Please save the scene manually in Unity (Ctrl+S) to persist these changes.\""
+      }
+    }
+  ]
+}

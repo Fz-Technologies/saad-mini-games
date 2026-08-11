@@ -1,0 +1,66 @@
+{
+  "mcpServers": {
+    "coplay-mcp": {
+      "disabled": false,
+      "command": "uvx",
+      "args": [
+        "--python",
+        ">=3.11",
+        "coplay-mcp-server@latest"
+      ],
+      "env": {
+        "MCP_TOOL_TIMEOUT": "9720000"
+      },
+      "autoApprove": [
+        "list_unity_project_roots",
+        "set_unity_project_root",
+        "get_unity_editor_state",
+        "create_game_object",
+        "create_ui_element",
+        "add_component",
+        "add_component",
+        "add_component",
+        "delete_game_object",
+        "set_property",
+        "set_property",
+        "set_property",
+        "search_files",
+        "set_transform",
+        "create_material",
+        "set_rect_transform",
+        "set_rect_transform",
+        "set_rect_transform",
+        "check_compile_errors",
+        "get_unity_logs",
+        "remove_component",
+        "get_game_object_info",
+        "execute_script",
+        "save_scene",
+        "capture_scene_object",
+        "play_game",
+        "stop_game",
+        "list_game_objects_in_hierarchy",
+        "set_tag",
+        "create_prefab",
+        "list_files",
+        "open_scene",
+        "search_installed_packages",
+        "install_git_package",
+        "set_ui_text",
+        "read_file",
+        "add_persistent_listener",
+        "generate_sfx",
+        "generate_music",
+        "parent_game_object",
+        "rename_game_object",
+        "invoke_mcp_tool",
+        "generate_or_edit_images",
+        "capture_ui_canvas",
+        "set_sibling_index",
+        "assign_shader_to_material",
+        "scene_view_functions",
+        "duplicate_asset"
+      ]
+    }
+  }
+}

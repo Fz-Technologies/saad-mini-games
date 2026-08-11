@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 47b96590cfce1544b8d2009f1d1e1de8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8129315739038657134
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_0
+  - first:
+      213: 2988905426669272262
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_1
+  - first:
+      213: 6465766644714665580
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_2
+  - first:
+      213: -3161527277184935574
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_3
+  - first:
+      213: 3595120734425750001
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_4
+  - first:
+      213: 4968892183088950389
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_5
+  - first:
+      213: 5096781277221094586
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_6
+  - first:
+      213: 2397747215796111651
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_7
+  - first:
+      213: -5491695339220478633
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_8
+  - first:
+      213: -7814055753270234454
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_9
+  - first:
+      213: -3600656479043823448
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_10
+  - first:
+      213: 8090756103808069828
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_11
+  - first:
+      213: 190136711625632705
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_12
+  - first:
+      213: -2868496490690764822
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_13
+  - first:
+      213: -216025953423913921
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_14
+  - first:
+      213: -2382322671497032614
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_15
+  - first:
+      213: -2150687990732443917
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_16
+  - first:
+      213: 114228601126704795
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_17
+  - first:
+      213: -8224880485594946853
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_18
+  - first:
+      213: 8827685799163024858
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_19
+  - first:
+      213: -6022949592238827079
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_20
+  - first:
+      213: 7152641386840971949
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_21
+  - first:
+      213: -1457494735597781377
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_22
+  - first:
+      213: 8785138565096418275
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_23
+  - first:
+      213: -1650200427846780343
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_24
+  - first:
+      213: 7697288178246254014
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_25
+  - first:
+      213: -6769716194639724387
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_26
+  - first:
+      213: 8330863286711947199
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_27
+  - first:
+      213: 1352764495944880838
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_28
+  - first:
+      213: -8334823508978163417
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_29
+  - first:
+      213: 4942409665790091094
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_30
+  - first:
+      213: -1146267014953050918
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_31
+  - first:
+      213: -390264775009241119
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_32
+  - first:
+      213: -4255203988042078042
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_33
+  - first:
+      213: 6813939230840646937
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_34
+  - first:
+      213: -4388292565073693606
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_35
+  - first:
+      213: 5482314338745595089
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_36
+  - first:
+      213: 8978411644138875133
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_37
+  - first:
+      213: 5668504866770242057
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_38
+  - first:
+      213: 8000378708849973362
+    second: Start with 3-day free trail at $9.99_week, Cancel at any time_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a246cf79121d070800000000000000
+      internalID: 8129315739038657134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_1
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 55
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccfbdf46a9ba7920800000000000000
+      internalID: 2988905426669272262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 55
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6679ca91840bb950800000000000000
+      internalID: 6465766644714665580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 55
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a691faf11bfff14d0800000000000000
+      internalID: -3161527277184935574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 55
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9961c924f64e130800000000000000
+      internalID: 3595120734425750001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 55
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c6b3c3d1d05f440800000000000000
+      internalID: 4968892183088950389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 55
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab400a651976bb640800000000000000
+      internalID: 5096781277221094586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_7
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 55
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32985b29362864120800000000000000
+      internalID: 2397747215796111651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_8
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 47
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755581b6f2499c3b0800000000000000
+      internalID: -5491695339220478633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_9
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 55
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2fa3b61b5ee8390800000000000000
+      internalID: -7814055753270234454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_10
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 55
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a852686206e70ec0800000000000000
+      internalID: -3600656479043823448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 55
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0bdcb4fc3284070800000000000000
+      internalID: 8090756103808069828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_12
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 55
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbe433f45083a200800000000000000
+      internalID: 190136711625632705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_13
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 55
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef1ce0c3ad0138d0800000000000000
+      internalID: -2868496490690764822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 55
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c07e73a85800df0800000000000000
+      internalID: -216025953423913921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_15
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 55
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c4f01072a40fed0800000000000000
+      internalID: -2382322671497032614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_16
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 46
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fea1b1daa83722e0800000000000000
+      internalID: -2150687990732443917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_17
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 55
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96d859be42d59100800000000000000
+      internalID: 114228601126704795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_18
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 55
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2221096ca5bdd80800000000000000
+      internalID: -8224880485594946853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_19
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 55
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad55fd7967d328a70800000000000000
+      internalID: 8827685799163024858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_20
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 55
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9558eb14f2a6ca0800000000000000
+      internalID: -6022949592238827079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_21
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 55
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daad96ce179434360800000000000000
+      internalID: 7152641386840971949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_22
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 55
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e31b69240f5cbe0800000000000000
+      internalID: -1457494735597781377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_23
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 55
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb2823baf41be970800000000000000
+      internalID: 8785138565096418275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_24
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 55
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94abef9347f4919e0800000000000000
+      internalID: -1650200427846780343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_25
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 55
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd7e2ee0d242da60800000000000000
+      internalID: 7697288178246254014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_26
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 49
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d904a4c0df22d02a0800000000000000
+      internalID: -6769716194639724387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_27
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 7
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf0fcc350c2d9370800000000000000
+      internalID: 8330863286711947199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_28
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 7
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c21e8d442cf5c210800000000000000
+      internalID: 1352764495944880838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_29
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 7
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72128c9ad22c45c80800000000000000
+      internalID: -8334823508978163417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_30
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 7
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f10efa767f69440800000000000000
+      internalID: 4942409665790091094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_31
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 7
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcd9fb1934a710f0800000000000000
+      internalID: -1146267014953050918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_32
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 7
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7f93d3140859af0800000000000000
+      internalID: -390264775009241119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_33
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 7
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a82de5948a72f4c0800000000000000
+      internalID: -4255203988042078042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_34
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 7
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dea5fe0a9ff8e50800000000000000
+      internalID: 6813939230840646937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_35
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 7
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a547b488927a913c0800000000000000
+      internalID: -4388292565073693606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_36
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d436f338d7151c40800000000000000
+      internalID: 5482314338745595089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_37
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 7
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8e02812d9b99c70800000000000000
+      internalID: 8978411644138875133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_38
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 7
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ac96fa4239aae40800000000000000
+      internalID: 5668504866770242057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start with 3-day free trail at $9.99_week, Cancel at any time_39
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 7
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278d9914c0e070f60800000000000000
+      internalID: 8000378708849973362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Start with 3-day free trail at $9.99_week, Cancel at any time_0: 8129315739038657134
+      Start with 3-day free trail at $9.99_week, Cancel at any time_1: 2988905426669272262
+      Start with 3-day free trail at $9.99_week, Cancel at any time_10: -3600656479043823448
+      Start with 3-day free trail at $9.99_week, Cancel at any time_11: 8090756103808069828
+      Start with 3-day free trail at $9.99_week, Cancel at any time_12: 190136711625632705
+      Start with 3-day free trail at $9.99_week, Cancel at any time_13: -2868496490690764822
+      Start with 3-day free trail at $9.99_week, Cancel at any time_14: -216025953423913921
+      Start with 3-day free trail at $9.99_week, Cancel at any time_15: -2382322671497032614
+      Start with 3-day free trail at $9.99_week, Cancel at any time_16: -2150687990732443917
+      Start with 3-day free trail at $9.99_week, Cancel at any time_17: 114228601126704795
+      Start with 3-day free trail at $9.99_week, Cancel at any time_18: -8224880485594946853
+      Start with 3-day free trail at $9.99_week, Cancel at any time_19: 8827685799163024858
+      Start with 3-day free trail at $9.99_week, Cancel at any time_2: 6465766644714665580
+      Start with 3-day free trail at $9.99_week, Cancel at any time_20: -6022949592238827079
+      Start with 3-day free trail at $9.99_week, Cancel at any time_21: 7152641386840971949
+      Start with 3-day free trail at $9.99_week, Cancel at any time_22: -1457494735597781377
+      Start with 3-day free trail at $9.99_week, Cancel at any time_23: 8785138565096418275
+      Start with 3-day free trail at $9.99_week, Cancel at any time_24: -1650200427846780343
+      Start with 3-day free trail at $9.99_week, Cancel at any time_25: 7697288178246254014
+      Start with 3-day free trail at $9.99_week, Cancel at any time_26: -6769716194639724387
+      Start with 3-day free trail at $9.99_week, Cancel at any time_27: 8330863286711947199
+      Start with 3-day free trail at $9.99_week, Cancel at any time_28: 1352764495944880838
+      Start with 3-day free trail at $9.99_week, Cancel at any time_29: -8334823508978163417
+      Start with 3-day free trail at $9.99_week, Cancel at any time_3: -3161527277184935574
+      Start with 3-day free trail at $9.99_week, Cancel at any time_30: 4942409665790091094
+      Start with 3-day free trail at $9.99_week, Cancel at any time_31: -1146267014953050918
+      Start with 3-day free trail at $9.99_week, Cancel at any time_32: -390264775009241119
+      Start with 3-day free trail at $9.99_week, Cancel at any time_33: -4255203988042078042
+      Start with 3-day free trail at $9.99_week, Cancel at any time_34: 6813939230840646937
+      Start with 3-day free trail at $9.99_week, Cancel at any time_35: -4388292565073693606
+      Start with 3-day free trail at $9.99_week, Cancel at any time_36: 5482314338745595089
+      Start with 3-day free trail at $9.99_week, Cancel at any time_37: 8978411644138875133
+      Start with 3-day free trail at $9.99_week, Cancel at any time_38: 5668504866770242057
+      Start with 3-day free trail at $9.99_week, Cancel at any time_39: 8000378708849973362
+      Start with 3-day free trail at $9.99_week, Cancel at any time_4: 3595120734425750001
+      Start with 3-day free trail at $9.99_week, Cancel at any time_5: 4968892183088950389
+      Start with 3-day free trail at $9.99_week, Cancel at any time_6: 5096781277221094586
+      Start with 3-day free trail at $9.99_week, Cancel at any time_7: 2397747215796111651
+      Start with 3-day free trail at $9.99_week, Cancel at any time_8: -5491695339220478633
+      Start with 3-day free trail at $9.99_week, Cancel at any time_9: -7814055753270234454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

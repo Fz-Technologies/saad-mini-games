@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9b7fdda5d684be143a526d1b501c1b61
+timeCreated: 1460231732
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/TrackCar.mat
+  uploadId: 469983

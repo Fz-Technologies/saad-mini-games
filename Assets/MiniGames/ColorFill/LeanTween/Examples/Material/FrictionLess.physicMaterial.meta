@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: ab5728effd4dc354b866e7eea88acb68
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/FrictionLess.physicMaterial
+  uploadId: 469983

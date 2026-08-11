@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 1b35d1db18528df4f907306529f0d99c
+timeCreated: 1484311310
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/Testing243.cs
+  uploadId: 469983

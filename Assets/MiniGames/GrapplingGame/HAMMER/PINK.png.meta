@@ -1,0 +1,2275 @@
+fileFormatVersion: 2
+guid: df01b21764b556647afdc76cff4445dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7572875019425888158
+    second: PINK_0
+  - first:
+      213: -8099368549627682467
+    second: PINK_1
+  - first:
+      213: 7655519232373164828
+    second: PINK_2
+  - first:
+      213: 683317707863207027
+    second: PINK_3
+  - first:
+      213: 6289019848368411904
+    second: PINK_4
+  - first:
+      213: -5357601003345802997
+    second: PINK_5
+  - first:
+      213: -2548701204679776396
+    second: PINK_6
+  - first:
+      213: 6324543664692270473
+    second: PINK_7
+  - first:
+      213: 7825690386311673903
+    second: PINK_8
+  - first:
+      213: -1904738827926120389
+    second: PINK_9
+  - first:
+      213: 3960830003476580985
+    second: PINK_10
+  - first:
+      213: 1234496085918533351
+    second: PINK_11
+  - first:
+      213: -3256108103543562842
+    second: PINK_12
+  - first:
+      213: -2537263029275210299
+    second: PINK_13
+  - first:
+      213: -338469196709256620
+    second: PINK_14
+  - first:
+      213: -5138398209816653128
+    second: PINK_15
+  - first:
+      213: -6216175699101943189
+    second: PINK_16
+  - first:
+      213: 6977510942848425762
+    second: PINK_17
+  - first:
+      213: -6244340762189427630
+    second: PINK_18
+  - first:
+      213: 16860672370645000
+    second: PINK_19
+  - first:
+      213: -2693495042394290954
+    second: PINK_20
+  - first:
+      213: -4061706911548585619
+    second: PINK_21
+  - first:
+      213: -7338750211831530834
+    second: PINK_22
+  - first:
+      213: -814385786348240104
+    second: PINK_23
+  - first:
+      213: -6490393174886746776
+    second: PINK_24
+  - first:
+      213: -8231176082938318710
+    second: PINK_25
+  - first:
+      213: 6653590262160841786
+    second: PINK_26
+  - first:
+      213: 2995989717854087058
+    second: PINK_27
+  - first:
+      213: -2161526450850808489
+    second: PINK_28
+  - first:
+      213: -908623238368305193
+    second: PINK_29
+  - first:
+      213: 4438044805258508216
+    second: PINK_30
+  - first:
+      213: 1720428184532138372
+    second: PINK_31
+  - first:
+      213: 3365427014018843259
+    second: PINK_32
+  - first:
+      213: -4182965175489555546
+    second: PINK_33
+  - first:
+      213: -7721161200524247438
+    second: PINK_34
+  - first:
+      213: -3147733106441997265
+    second: PINK_35
+  - first:
+      213: -3936152063426107904
+    second: PINK_36
+  - first:
+      213: -2978684092690759782
+    second: PINK_37
+  - first:
+      213: 6806438066554208378
+    second: PINK_38
+  - first:
+      213: 7585892867814897431
+    second: PINK_39
+  - first:
+      213: 1165193849271118863
+    second: PINK_40
+  - first:
+      213: -3090290138619767438
+    second: PINK_41
+  - first:
+      213: 2248978045143916672
+    second: PINK_42
+  - first:
+      213: -1770203103846555987
+    second: PINK_43
+  - first:
+      213: -4618989212671503848
+    second: PINK_44
+  - first:
+      213: -2909320269475256496
+    second: PINK_45
+  - first:
+      213: -2920479148020887354
+    second: PINK_46
+  - first:
+      213: 4076301096229912991
+    second: PINK_47
+  - first:
+      213: -8056018215328310552
+    second: PINK_48
+  - first:
+      213: 8994403531441227384
+    second: PINK_49
+  - first:
+      213: -4299966165998663153
+    second: PINK_50
+  - first:
+      213: -5710948643469731556
+    second: PINK_51
+  - first:
+      213: 3558976141299009255
+    second: PINK_52
+  - first:
+      213: -1903324416515850507
+    second: PINK_53
+  - first:
+      213: 4681363501715117652
+    second: PINK_54
+  - first:
+      213: 4691257223473494748
+    second: PINK_55
+  - first:
+      213: 851898394958135586
+    second: PINK_56
+  - first:
+      213: -5432454762245081665
+    second: PINK_57
+  - first:
+      213: 5668974340742589611
+    second: PINK_58
+  - first:
+      213: -312993402847240174
+    second: PINK_59
+  - first:
+      213: 3579517730116997884
+    second: PINK_60
+  - first:
+      213: 4138378172411614468
+    second: PINK_61
+  - first:
+      213: -2059424008174707166
+    second: PINK_62
+  - first:
+      213: 3593429083188718033
+    second: PINK_63
+  - first:
+      213: -3613902876051411947
+    second: PINK_64
+  - first:
+      213: -8503323674144172138
+    second: PINK_65
+  - first:
+      213: 4006386458517062193
+    second: PINK_66
+  - first:
+      213: -1949270583441285606
+    second: PINK_67
+  - first:
+      213: 6639140508206367877
+    second: PINK_68
+  - first:
+      213: 4148820214508059110
+    second: PINK_69
+  - first:
+      213: 6488279550483470099
+    second: PINK_70
+  - first:
+      213: 7564509015101114620
+    second: PINK_71
+  - first:
+      213: -5920275536879026506
+    second: PINK_72
+  - first:
+      213: -3259027709019328655
+    second: PINK_73
+  - first:
+      213: 8779942909729325916
+    second: PINK_74
+  - first:
+      213: 4202376884960446494
+    second: PINK_75
+  - first:
+      213: 1121755422297619968
+    second: PINK_76
+  - first:
+      213: 5999532196253925002
+    second: PINK_77
+  - first:
+      213: 8675108861084904723
+    second: PINK_78
+  - first:
+      213: -419928500922054683
+    second: PINK_79
+  - first:
+      213: 2769998531138595834
+    second: PINK_80
+  - first:
+      213: -1325037270154384606
+    second: PINK_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PINK_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 564
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e973f4515b1481960800000000000000
+      internalID: 7572875019425888158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 564
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51a8766733499f80800000000000000
+      internalID: -8099368549627682467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 564
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b06c06e2edd3a60800000000000000
+      internalID: 7655519232373164828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 564
+        width: 91
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cabedb5d1ab7900800000000000000
+      internalID: 683317707863207027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_4
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 563
+        width: 92
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005516f3b36174750800000000000000
+      internalID: 6289019848368411904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_5
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 560
+        width: 100
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b090c43f54af5a5b0800000000000000
+      internalID: -5357601003345802997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 452
+        width: 98
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477a37802c131acd0800000000000000
+      internalID: -2548701204679776396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_7
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 452
+        width: 100
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9851e6444fa45c750800000000000000
+      internalID: 6324543664692270473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28fb4ea1ff6a9c60800000000000000
+      internalID: 7825690386311673903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_9
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 448
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38d193b0220195e0800000000000000
+      internalID: -1904738827926120389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 448
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a4eec17e1b7f630800000000000000
+      internalID: 3960830003476580985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 446
+        width: 110
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c8c546afc12110800000000000000
+      internalID: 1234496085918533351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 445
+        width: 112
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6add3027eeaffc2d0800000000000000
+      internalID: -3256108103543562842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_13
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 482
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdc156c7b4d9ccd0800000000000000
+      internalID: -2537263029275210299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_14
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 481
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452abb21f048d4bf0800000000000000
+      internalID: -338469196709256620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 473
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b210657d0eb0b8b0800000000000000
+      internalID: -5138398209816653128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_16
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6afc99e225bbb9a0800000000000000
+      internalID: -6216175699101943189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 110
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f91eceb3915d060800000000000000
+      internalID: 6977510942848425762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_18
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 335
+        width: 113
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c05352925a759a0800000000000000
+      internalID: -6244340762189427630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_19
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 415
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808935331b6eb3000800000000000000
+      internalID: 16860672370645000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_20
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 331
+        width: 103
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f400d99788ce9ad0800000000000000
+      internalID: -2693495042394290954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_21
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 417
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69c563751be1a7c0800000000000000
+      internalID: -4061706911548585619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_22
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 333
+        width: 97
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa75709095872a90800000000000000
+      internalID: -7338750211831530834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_23
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 333
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813069e2178b2b4f0800000000000000
+      internalID: -814385786348240104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_24
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 333
+        width: 102
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86571468bcd7de5a0800000000000000
+      internalID: -6490393174886746776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 368
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8035c496fcf4cd80800000000000000
+      internalID: -8231176082938318710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_26
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 367
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c5819571d465c50800000000000000
+      internalID: 6653590262160841786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_27
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 366
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2976a6366c4e39920800000000000000
+      internalID: 2995989717854087058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_28
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d3d6c2527b002e0800000000000000
+      internalID: -2161526450850808489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 351
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df54629afbe363f0800000000000000
+      internalID: -908623238368305193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_30
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b773b29c3a179d30800000000000000
+      internalID: 4438044805258508216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_31
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489bb90915030e710800000000000000
+      internalID: 1720428184532138372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_32
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72c818d90664be20800000000000000
+      internalID: 3365427014018843259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_33
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 80
+        width: 162
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a39d1fc55f13f5c0800000000000000
+      internalID: -4182965175489555546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_34
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 332
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e393debcce8d490800000000000000
+      internalID: -7721161200524247438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_35
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24b9c6ca610154d0800000000000000
+      internalID: -3147733106441997265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006e09d8d8aff59c0800000000000000
+      internalID: -3936152063426107904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 221
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f7f05799699a6d0800000000000000
+      internalID: -2978684092690759782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_38
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 219
+        width: 106
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7009a60c53557e50800000000000000
+      internalID: 6806438066554208378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_39
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 218
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717b64a1f51864960800000000000000
+      internalID: 7585892867814897431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_40
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 80
+        width: 163
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c6648e1a99b2010800000000000000
+      internalID: 1165193849271118863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_41
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 218
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2751da2fd751d15d0800000000000000
+      internalID: -3090290138619767438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_42
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 272
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080a470dd99f53f10800000000000000
+      internalID: 2248978045143916672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 94
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae9eeee7a9fe67e0800000000000000
+      internalID: -1770203103846555987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_44
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 79
+        width: 156
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8129a5598cd06efb0800000000000000
+      internalID: -4618989212671503848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_45
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 79
+        width: 144
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057651011a400a7d0800000000000000
+      internalID: -2909320269475256496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 80
+        width: 142
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0974030bf5877d0800000000000000
+      internalID: -2920479148020887354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_47
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 163
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91c156ff3ee19830800000000000000
+      internalID: 4076301096229912991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea9743ad16433090800000000000000
+      internalID: -8056018215328310552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 11
+        width: 43
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c2128b5a82dc70800000000000000
+      internalID: 8994403531441227384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_50
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 74
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a8371ed837354c0800000000000000
+      internalID: -4299966165998663153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 51
+        width: 79
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19dc777772aeb0b0800000000000000
+      internalID: -5710948643469731556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_52
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 11
+        width: 43
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c73ab1f5046130800000000000000
+      internalID: 3558976141299009255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_53
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 74
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5febe3507880695e0800000000000000
+      internalID: -1903324416515850507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_54
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 53
+        width: 78
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45655384d4b87f040800000000000000
+      internalID: 4681363501715117652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_55
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 15
+        width: 54
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda7f13e691ba1140800000000000000
+      internalID: 4691257223473494748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_56
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 76
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2218430a31d82db00800000000000000
+      internalID: 851898394958135586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_57
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 53
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5b0061d2b0c94b0800000000000000
+      internalID: -5432454762245081665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_58
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 15
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac24cc902e3cae40800000000000000
+      internalID: 5668974340742589611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_59
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 76
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ef3e882608abf0800000000000000
+      internalID: -312993402847240174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_60
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 53
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf216d219600da130800000000000000
+      internalID: 3579517730116997884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_61
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 15
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40513d095097e6930800000000000000
+      internalID: 4138378172411614468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_62
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 77
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ed5de96c47b63e0800000000000000
+      internalID: -2059424008174707166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_63
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 53
+        width: 73
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9650d56bc6ed130800000000000000
+      internalID: 3593429083188718033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_64
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 14
+        width: 45
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c61344b76d8ddc0800000000000000
+      internalID: -3613902876051411947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_65
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 78
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6979770cb202ef980800000000000000
+      internalID: -8503323674144172138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_66
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 54
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13248dcd14b899730800000000000000
+      internalID: 4006386458517062193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_67
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 51
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e1dd66bbcc2f4e0800000000000000
+      internalID: -1949270583441285606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_68
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 83
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5840c85dd17f22c50800000000000000
+      internalID: 6639140508206367877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_69
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e976b2f002939930800000000000000
+      internalID: 4148820214508059110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_70
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 51
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3179ff1ffdffa0a50800000000000000
+      internalID: 6488279550483470099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_71
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf88759eed88af860800000000000000
+      internalID: 7564509015101114620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_72
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bef3e324c4f6dda0800000000000000
+      internalID: -5920275536879026506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_73
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f6fb2d09b95c2d0800000000000000
+      internalID: -3259027709019328655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_74
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5340aaee8f98d970800000000000000
+      internalID: 8779942909729325916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_75
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1841600387d15a30800000000000000
+      internalID: 4202376884960446494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_76
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 13
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00efaeefc96419f00800000000000000
+      internalID: 1121755422297619968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8efb30eebe924350800000000000000
+      internalID: 5999532196253925002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_78
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 0
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d2fc4eb8d246870800000000000000
+      internalID: 8675108861084904723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_79
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e78a77d04d1c2af0800000000000000
+      internalID: -419928500922054683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_80
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 0
+        width: 76
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbaedcecf2017620800000000000000
+      internalID: 2769998531138595834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINK_81
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 4
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b6b468f958c9de0800000000000000
+      internalID: -1325037270154384606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PINK_0: 7572875019425888158
+      PINK_1: -8099368549627682467
+      PINK_10: 3960830003476580985
+      PINK_11: 1234496085918533351
+      PINK_12: -3256108103543562842
+      PINK_13: -2537263029275210299
+      PINK_14: -338469196709256620
+      PINK_15: -5138398209816653128
+      PINK_16: -6216175699101943189
+      PINK_17: 6977510942848425762
+      PINK_18: -6244340762189427630
+      PINK_19: 16860672370645000
+      PINK_2: 7655519232373164828
+      PINK_20: -2693495042394290954
+      PINK_21: -4061706911548585619
+      PINK_22: -7338750211831530834
+      PINK_23: -814385786348240104
+      PINK_24: -6490393174886746776
+      PINK_25: -8231176082938318710
+      PINK_26: 6653590262160841786
+      PINK_27: 2995989717854087058
+      PINK_28: -2161526450850808489
+      PINK_29: -908623238368305193
+      PINK_3: 683317707863207027
+      PINK_30: 4438044805258508216
+      PINK_31: 1720428184532138372
+      PINK_32: 3365427014018843259
+      PINK_33: -4182965175489555546
+      PINK_34: -7721161200524247438
+      PINK_35: -3147733106441997265
+      PINK_36: -3936152063426107904
+      PINK_37: -2978684092690759782
+      PINK_38: 6806438066554208378
+      PINK_39: 7585892867814897431
+      PINK_4: 6289019848368411904
+      PINK_40: 1165193849271118863
+      PINK_41: -3090290138619767438
+      PINK_42: 2248978045143916672
+      PINK_43: -1770203103846555987
+      PINK_44: -4618989212671503848
+      PINK_45: -2909320269475256496
+      PINK_46: -2920479148020887354
+      PINK_47: 4076301096229912991
+      PINK_48: -8056018215328310552
+      PINK_49: 8994403531441227384
+      PINK_5: -5357601003345802997
+      PINK_50: -4299966165998663153
+      PINK_51: -5710948643469731556
+      PINK_52: 3558976141299009255
+      PINK_53: -1903324416515850507
+      PINK_54: 4681363501715117652
+      PINK_55: 4691257223473494748
+      PINK_56: 851898394958135586
+      PINK_57: -5432454762245081665
+      PINK_58: 5668974340742589611
+      PINK_59: -312993402847240174
+      PINK_6: -2548701204679776396
+      PINK_60: 3579517730116997884
+      PINK_61: 4138378172411614468
+      PINK_62: -2059424008174707166
+      PINK_63: 3593429083188718033
+      PINK_64: -3613902876051411947
+      PINK_65: -8503323674144172138
+      PINK_66: 4006386458517062193
+      PINK_67: -1949270583441285606
+      PINK_68: 6639140508206367877
+      PINK_69: 4148820214508059110
+      PINK_7: 6324543664692270473
+      PINK_70: 6488279550483470099
+      PINK_71: 7564509015101114620
+      PINK_72: -5920275536879026506
+      PINK_73: -3259027709019328655
+      PINK_74: 8779942909729325916
+      PINK_75: 4202376884960446494
+      PINK_76: 1121755422297619968
+      PINK_77: 5999532196253925002
+      PINK_78: 8675108861084904723
+      PINK_79: -419928500922054683
+      PINK_8: 7825690386311673903
+      PINK_80: 2769998531138595834
+      PINK_81: -1325037270154384606
+      PINK_9: -1904738827926120389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

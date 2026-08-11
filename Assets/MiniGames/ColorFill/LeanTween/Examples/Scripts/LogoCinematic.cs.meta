@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 92a3364b2a71d1a41b1abcb206dc147a
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scripts/LogoCinematic.cs
+  uploadId: 469983

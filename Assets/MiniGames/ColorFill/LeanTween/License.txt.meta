@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a5b4fd5ba726f4b4ebf7b6beed35e802
+timeCreated: 1469016738
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/License.txt
+  uploadId: 469983

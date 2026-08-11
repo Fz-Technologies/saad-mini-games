@@ -1,0 +1,15 @@
+<linker>
+  <!-- Preserve all types in Assembly-CSharp -->
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  
+  <!-- Explicitly preserve the MiniGame_GrapplingHook namespace -->
+  <assembly fullname="Assembly-CSharp">
+    <namespace fullname="MiniGame_GrapplingHook" preserve="all"/>
+  </assembly>
+  
+  <!-- Preserve Unity UI -->
+  <assembly fullname="UnityEngine.UI" preserve="all"/>
+  
+  <!-- Preserve Physics2D -->
+  <assembly fullname="UnityEngine.Physics2DModule" preserve="all"/>
+</linker>

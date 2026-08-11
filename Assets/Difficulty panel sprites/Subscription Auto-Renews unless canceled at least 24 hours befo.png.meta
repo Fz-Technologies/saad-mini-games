@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: c55a14674f7450646979534fe7f2fd12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7520882485756831634
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_0
+  - first:
+      213: 9207213464046943263
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_1
+  - first:
+      213: 1076114798163985040
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_2
+  - first:
+      213: 241191537198052165
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_3
+  - first:
+      213: 3452679771449536741
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_4
+  - first:
+      213: 3491824244058914362
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_5
+  - first:
+      213: -8342226703641354717
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_6
+  - first:
+      213: -1884228134512497439
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_7
+  - first:
+      213: 7930899437931334977
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_8
+  - first:
+      213: 8150416920946947699
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_9
+  - first:
+      213: 6795750431443495679
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_10
+  - first:
+      213: -2841616767490357945
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_11
+  - first:
+      213: 212383388667241264
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_12
+  - first:
+      213: 5609243478051675292
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_13
+  - first:
+      213: 7843443404536309263
+    second: Subscription Auto-Renews unless canceled at least 24 hours befo_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 25
+        width: 133
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68d10ff93570a790800000000000000
+      internalID: -7520882485756831634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 30
+        width: 140
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c36b71dd796cf70800000000000000
+      internalID: 9207213464046943263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 30
+        width: 70
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0920b1a15b02fee00800000000000000
+      internalID: 1076114798163985040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_3
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 30
+        width: 97
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5433589dc62e85300800000000000000
+      internalID: 241191537198052165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_4
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 30
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e03d6485f16aef20800000000000000
+      internalID: 3452679771449536741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 30
+        width: 55
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e7a3546a3757030800000000000000
+      internalID: 3491824244058914362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32edda513057a3c80800000000000000
+      internalID: -8342226703641354717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_7
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 3
+        width: 63
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ece596ae70e9d5e0800000000000000
+      internalID: -1884228134512497439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_8
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 3
+        width: 108
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d0e33e407301e60800000000000000
+      internalID: 7930899437931334977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 3
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3763060c1091c1170800000000000000
+      internalID: 8150416920946947699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_10
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 3
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaa560130b5f4e50800000000000000
+      internalID: 6795750431443495679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74581f10b9c8098d0800000000000000
+      internalID: -2841616767490357945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_12
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 0
+        width: 76
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03364b5119982f200800000000000000
+      internalID: 212383388667241264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_13
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 3
+        width: 76
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c52f7693908dd40800000000000000
+      internalID: 5609243478051675292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Subscription Auto-Renews unless canceled at least 24 hours befo_14
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 109
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f066447583289dc60800000000000000
+      internalID: 7843443404536309263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Subscription Auto-Renews unless canceled at least 24 hours befo_0: -7520882485756831634
+      Subscription Auto-Renews unless canceled at least 24 hours befo_1: 9207213464046943263
+      Subscription Auto-Renews unless canceled at least 24 hours befo_10: 6795750431443495679
+      Subscription Auto-Renews unless canceled at least 24 hours befo_11: -2841616767490357945
+      Subscription Auto-Renews unless canceled at least 24 hours befo_12: 212383388667241264
+      Subscription Auto-Renews unless canceled at least 24 hours befo_13: 5609243478051675292
+      Subscription Auto-Renews unless canceled at least 24 hours befo_14: 7843443404536309263
+      Subscription Auto-Renews unless canceled at least 24 hours befo_2: 1076114798163985040
+      Subscription Auto-Renews unless canceled at least 24 hours befo_3: 241191537198052165
+      Subscription Auto-Renews unless canceled at least 24 hours befo_4: 3452679771449536741
+      Subscription Auto-Renews unless canceled at least 24 hours befo_5: 3491824244058914362
+      Subscription Auto-Renews unless canceled at least 24 hours befo_6: -8342226703641354717
+      Subscription Auto-Renews unless canceled at least 24 hours befo_7: -1884228134512497439
+      Subscription Auto-Renews unless canceled at least 24 hours befo_8: 7930899437931334977
+      Subscription Auto-Renews unless canceled at least 24 hours befo_9: 8150416920946947699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

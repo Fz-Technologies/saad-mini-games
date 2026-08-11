@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 001cee66149b271498e0ce1d54028551, type: 3}
+  m_Name: Pink peach
+  m_EditorClassIdentifier: Assembly-CSharp::FruitMerge.FruitData
+  fruitName: Pink peach
+  fruitSprite: {fileID: 21300000, guid: a45082d8a53276747814431e53ae3452, type: 3}
+  fruitLevel: 5
+  radius: 0.5
+  scoreValue: 100
+  nextFruit: {fileID: 11400000, guid: f691edbe1b401eb4e9439c46d652d618, type: 2}
+  fruitPrefab: {fileID: 885724836804453882, guid: 25a28da719a92fb45a68c7af44adc26c, type: 3}
+  particleColor: {r: 1, g: 0.5, b: 0.6, a: 1}

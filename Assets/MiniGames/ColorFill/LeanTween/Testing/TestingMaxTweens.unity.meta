@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f1a4ec37fef7b744d9bfb901f415d962
+timeCreated: 1481809933
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/TestingMaxTweens.unity
+  uploadId: 469983

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 46ea878a1b4c5f54084c8357ab3bf513
+timeCreated: 1533500095
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/PerformanceTests.unity
+  uploadId: 469983

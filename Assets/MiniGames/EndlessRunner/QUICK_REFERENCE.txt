@@ -1,0 +1,331 @@
+================================================================================
+                    ENDLESS RUNNER - QUICK REFERENCE CARD
+================================================================================
+
+🎮 CONTROLS
+-----------
+Space / Up / W  →  Jump / Double Jump
+Down / S        →  Slide
+
+
+📁 KEY FILES
+------------
+SETUP_GUIDE.md                  → Complete setup instructions (START HERE!)
+INSPECTOR_VALUES_REFERENCE.md   → All inspector settings
+TESTING_CHECKLIST.md            → Testing procedures
+README.md                       → Project overview
+ARCHITECTURE_DIAGRAM.txt        → System architecture
+
+
+🔧 UNITY MENU
+-------------
+Tools > Endless Runner > Setup Helper
+    - Create Tags and Layers
+    - Setup Camera for 2D
+    - Create Folder Structure
+    - Open Documentation
+
+
+📋 REQUIRED TAGS
+----------------
+Player
+Ground
+Obstacle
+Coin
+
+
+📋 REQUIRED LAYERS
+------------------
+Layer 6: Ground
+Layer 7: Obstacle
+Layer 8: Coin
+
+
+🎯 GAME OBJECTS TO CREATE
+--------------------------
+✓ GameManager (empty GameObject + script)
+✓ AudioManager (empty GameObject + script + 2 AudioSources)
+✓ UIManager (empty GameObject + script)
+✓ Player (Sprite + Rigidbody2D + BoxCollider2D + script + GroundCheck child)
+✓ GroundSystem (empty GameObject + script + 3 ground tile children)
+✓ ParallaxBackground (empty GameObject + script + 2 layer children)
+✓ ObstacleSpawner (empty GameObject + script)
+✓ CoinSpawner (empty GameObject + script)
+✓ Canvas (UI Canvas + EventSystem)
+    ├─ GameplayUI (ScoreText, CoinsText)
+    ├─ MainMenuUI (TitleText, StartButton)
+    └─ GameOverUI (GameOverText, FinalScoreText, HighScoreText, RestartButton)
+
+
+🎨 PREFABS TO CREATE
+--------------------
+GroundTile.prefab      → Square sprite, BoxCollider2D (solid)
+GroundObstacle.prefab  → Square sprite, BoxCollider2D (trigger), Obstacle.cs
+AirObstacle.prefab     → Square sprite, BoxCollider2D (trigger), Obstacle.cs
+Coin.prefab            → Circle sprite, CircleCollider2D (trigger), Coin.cs
+
+
+⚙️ CAMERA SETTINGS
+------------------
+Position: (0, 2, -10)
+Projection: Orthographic
+Size: 5
+Background: Sky Blue (135, 206, 235)
+
+
+⚙️ PLAYER SETTINGS
+------------------
+Rigidbody2D:
+    - Body Type: Dynamic
+    - Gravity Scale: 3
+    - Collision Detection: Continuous
+    - Freeze Rotation Z: ✓
+
+PlayerController:
+    - Jump Force: 12
+    - Max Jumps: 2
+    - Slide Duration: 0.5
+    - Ground Check Radius: 0.2
+    - Ground Layer: Ground
+
+
+⚙️ GAMEMANAGER SETTINGS
+-----------------------
+Score:
+    - Score Multiplier: 10
+    - Coin Value: 10
+
+Speed:
+    - Start Game Speed: 5
+    - Max Game Speed: 15
+    - Speed Increase Rate: 0.5
+
+Difficulty:
+    - Start Spawn Rate: 2
+    - Min Spawn Rate: 0.8
+    - Spawn Rate Decrease Speed: 0.05
+
+
+⚙️ OBSTACLE SPAWNER SETTINGS
+----------------------------
+- Spawn Distance: 15
+- Ground Obstacle Chance: 0.5
+- Air Obstacle Chance: 0.5
+- Min Distance Between Obstacles: 3
+- Safe Start Delay: 2
+
+
+⚙️ COIN SPAWNER SETTINGS
+------------------------
+- Spawn Interval: 3
+- Spawn Chance: 0.7
+- Min Coins In Row: 1
+- Max Coins In Row: 5
+- Coin Spacing: 1
+- Min Height: 0
+- Max Height: 3
+
+
+⚙️ GROUND SCROLLER SETTINGS
+---------------------------
+- Ground Width: 10
+- Auto Find Tiles: ✓
+
+
+⚙️ PARALLAX BACKGROUND SETTINGS
+-------------------------------
+- Parallax Speed: 0.3
+- Background Width: 20
+- Auto Find Layers: ✓
+
+
+🔍 TROUBLESHOOTING
+------------------
+Player falls through ground
+    → Check Ground layer on tiles
+    → Check PlayerController Ground Layer setting
+    → Verify Physics 2D collision matrix
+
+Player won't jump
+    → Check Rigidbody2D Gravity Scale (should be 2-3)
+    → Check Jump Force (try 12-15)
+    → Verify GroundCheck position
+
+Obstacles don't spawn
+    → Check prefabs assigned in ObstacleSpawner
+    → Wait for Safe Start Delay
+    → Verify GameManager state is Playing
+
+UI doesn't update
+    → Check UIManager references
+    → Verify TextMeshPro imported
+    → Check Canvas render mode
+
+No collisions detected
+    → Verify tags are set correctly
+    → Check colliders are triggers where needed
+    → Verify layers are assigned
+
+
+🧪 TESTING CHECKLIST
+--------------------
+□ Main menu appears
+□ Start button works
+□ Player can jump
+□ Player can double jump
+□ Player can slide
+□ Ground scrolls
+□ Background scrolls with parallax
+□ Obstacles spawn and move
+□ Coins spawn and move
+□ Coin collection works
+□ Score increases
+□ Collision triggers game over
+□ Game over screen shows
+□ Restart button works
+□ High score persists
+
+
+📊 DIFFICULTY PRESETS
+---------------------
+EASY MODE:
+    Start Speed: 4, Max Speed: 10
+    Start Spawn: 2.5, Min Spawn: 1.2
+    Jump Force: 14, Max Jumps: 3
+
+NORMAL MODE (Default):
+    Start Speed: 5, Max Speed: 15
+    Start Spawn: 2, Min Spawn: 0.8
+    Jump Force: 12, Max Jumps: 2
+
+HARD MODE:
+    Start Speed: 6, Max Speed: 20
+    Start Spawn: 1.5, Min Spawn: 0.5
+    Jump Force: 11, Max Jumps: 2
+
+
+🎨 REPLACING GRAPHICS
+---------------------
+1. Import sprite to Assets/Sprites/
+2. Set Texture Type: Sprite (2D and UI)
+3. Drag onto GameObject's Sprite Renderer
+4. Adjust collider size to match
+5. Update animations if needed
+
+
+🔊 ADDING AUDIO
+---------------
+1. Import audio to Assets/Audio/
+2. Select AudioManager in scene
+3. Assign clips in Inspector:
+    - Jump Sound
+    - Coin Sound
+    - Death Sound
+    - Background Music
+4. Adjust volume levels
+5. Test in Play mode
+
+
+💡 QUICK TIPS
+-------------
+- Test incrementally as you build
+- Save scene frequently (Ctrl+S)
+- Check Console for errors
+- Use Setup Helper tool
+- Follow SETUP_GUIDE.md in order
+- Don't skip reference assignments
+- Test before customizing
+- Keep backups of working versions
+
+
+🚀 PERFORMANCE TIPS
+-------------------
+- Enable object pooling for obstacles/coins
+- Use sprite atlases
+- Limit particle effects
+- Optimize collision checks
+- Profile with Unity Profiler
+- Test on target platform
+
+
+📈 CUSTOMIZATION IDEAS
+----------------------
+Easy:
+    - Adjust jump height
+    - Change game speed
+    - Modify spawn rates
+    - Add more obstacle types
+
+Medium:
+    - Add power-ups
+    - Create combo system
+    - Add particle effects
+    - Implement screen shake
+
+Advanced:
+    - Multiple characters
+    - Different environments
+    - Boss encounters
+    - Achievement system
+    - Online leaderboards
+
+
+🎯 NEXT STEPS
+-------------
+1. ✅ Scripts created
+2. ⏳ Open SETUP_GUIDE.md
+3. ⏳ Use Setup Helper tool
+4. ⏳ Create game objects
+5. ⏳ Assign references
+6. ⏳ Test gameplay
+7. ⏳ Replace graphics
+8. ⏳ Add audio
+9. ⏳ Polish and publish
+
+
+📞 GETTING HELP
+---------------
+1. Check Unity Console for errors
+2. Review SETUP_GUIDE.md
+3. Use TESTING_CHECKLIST.md
+4. Verify all references assigned
+5. Check tags and layers
+6. Test in 2D mode
+
+
+⏱️ TIME ESTIMATES
+-----------------
+Setup Helper:           5 min
+Scene Setup:            20-30 min
+Reference Assignment:   10 min
+Testing:                5-10 min
+-----------------------------------
+Total First Time:       40-55 min
+
+
+✅ SUCCESS CRITERIA
+-------------------
+□ No compilation errors
+□ All tags created
+□ All layers created
+□ Camera configured
+□ All prefabs created
+□ All references assigned
+□ Game plays without errors
+□ All controls work
+□ Scoring works
+□ Game over works
+□ Restart works
+
+
+🎉 YOU'RE READY!
+----------------
+Everything is prepared.
+Open SETUP_GUIDE.md and start building!
+
+Good luck! 🚀
+
+
+================================================================================
+                    PRINT THIS FOR QUICK REFERENCE
+================================================================================

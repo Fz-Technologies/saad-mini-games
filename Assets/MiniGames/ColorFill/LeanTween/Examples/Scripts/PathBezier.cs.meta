@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 05e002de9b3716d45a54fa9a86b1b2e5
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scripts/PathBezier.cs
+  uploadId: 469983

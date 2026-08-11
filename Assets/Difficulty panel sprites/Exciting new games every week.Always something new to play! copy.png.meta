@@ -1,0 +1,4277 @@
+fileFormatVersion: 2
+guid: a81f18291adde7745aa20f60cb063417
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -777581465659438568
+    second: Exciting new games every week.Always something new to play! copy_0
+  - first:
+      213: -8459822526577452589
+    second: Exciting new games every week.Always something new to play! copy_1
+  - first:
+      213: 3260009172153015009
+    second: Exciting new games every week.Always something new to play! copy_2
+  - first:
+      213: 4406363108694068996
+    second: Exciting new games every week.Always something new to play! copy_3
+  - first:
+      213: -390906598951144160
+    second: Exciting new games every week.Always something new to play! copy_4
+  - first:
+      213: -151299202696317986
+    second: Exciting new games every week.Always something new to play! copy_5
+  - first:
+      213: 6446031608917136841
+    second: Exciting new games every week.Always something new to play! copy_6
+  - first:
+      213: 1163625258454998738
+    second: Exciting new games every week.Always something new to play! copy_7
+  - first:
+      213: -4559203021371223610
+    second: Exciting new games every week.Always something new to play! copy_8
+  - first:
+      213: -2314469550964797109
+    second: Exciting new games every week.Always something new to play! copy_9
+  - first:
+      213: 6708993916143441318
+    second: Exciting new games every week.Always something new to play! copy_10
+  - first:
+      213: -3628298920521460510
+    second: Exciting new games every week.Always something new to play! copy_11
+  - first:
+      213: 7811488698291912173
+    second: Exciting new games every week.Always something new to play! copy_12
+  - first:
+      213: 6656827494666646968
+    second: Exciting new games every week.Always something new to play! copy_13
+  - first:
+      213: 7831231844279241315
+    second: Exciting new games every week.Always something new to play! copy_14
+  - first:
+      213: -668829806517174752
+    second: Exciting new games every week.Always something new to play! copy_15
+  - first:
+      213: -7113154117163730343
+    second: Exciting new games every week.Always something new to play! copy_16
+  - first:
+      213: -7925630802673955572
+    second: Exciting new games every week.Always something new to play! copy_17
+  - first:
+      213: -7436465962905950732
+    second: Exciting new games every week.Always something new to play! copy_18
+  - first:
+      213: -2457297131949859609
+    second: Exciting new games every week.Always something new to play! copy_19
+  - first:
+      213: 4804318471925634208
+    second: Exciting new games every week.Always something new to play! copy_20
+  - first:
+      213: -2541768529758667284
+    second: Exciting new games every week.Always something new to play! copy_21
+  - first:
+      213: -7004791569123022913
+    second: Exciting new games every week.Always something new to play! copy_22
+  - first:
+      213: -5191059863651574102
+    second: Exciting new games every week.Always something new to play! copy_23
+  - first:
+      213: 8827605083717803836
+    second: Exciting new games every week.Always something new to play! copy_24
+  - first:
+      213: 2976349047939713492
+    second: Exciting new games every week.Always something new to play! copy_25
+  - first:
+      213: -2890638765971376009
+    second: Exciting new games every week.Always something new to play! copy_26
+  - first:
+      213: -7897285203680166600
+    second: Exciting new games every week.Always something new to play! copy_27
+  - first:
+      213: -3867174069308734595
+    second: Exciting new games every week.Always something new to play! copy_28
+  - first:
+      213: -3096762780331035459
+    second: Exciting new games every week.Always something new to play! copy_29
+  - first:
+      213: -4155624918914938789
+    second: Exciting new games every week.Always something new to play! copy_30
+  - first:
+      213: 96743126117390517
+    second: Exciting new games every week.Always something new to play! copy_31
+  - first:
+      213: -5482947085692190821
+    second: Exciting new games every week.Always something new to play! copy_32
+  - first:
+      213: 24134166018835840
+    second: Exciting new games every week.Always something new to play! copy_33
+  - first:
+      213: 3444323263227802197
+    second: Exciting new games every week.Always something new to play! copy_34
+  - first:
+      213: 643603677422107798
+    second: Exciting new games every week.Always something new to play! copy_35
+  - first:
+      213: -3128969841282299883
+    second: Exciting new games every week.Always something new to play! copy_36
+  - first:
+      213: -6752556550282464292
+    second: Exciting new games every week.Always something new to play! copy_37
+  - first:
+      213: 1926018555049675932
+    second: Exciting new games every week.Always something new to play! copy_38
+  - first:
+      213: -2297901560734655743
+    second: Exciting new games every week.Always something new to play! copy_39
+  - first:
+      213: 235555054007309153
+    second: Exciting new games every week.Always something new to play! copy_40
+  - first:
+      213: 1865882308266967374
+    second: Exciting new games every week.Always something new to play! copy_41
+  - first:
+      213: 2346957211635624989
+    second: Exciting new games every week.Always something new to play! copy_42
+  - first:
+      213: -7704815079553845831
+    second: Exciting new games every week.Always something new to play! copy_43
+  - first:
+      213: 7604445589157862831
+    second: Exciting new games every week.Always something new to play! copy_44
+  - first:
+      213: 6983518536298738175
+    second: Exciting new games every week.Always something new to play! copy_45
+  - first:
+      213: 5223976416918305241
+    second: Exciting new games every week.Always something new to play! copy_46
+  - first:
+      213: 901352232523281996
+    second: Exciting new games every week.Always something new to play! copy_47
+  - first:
+      213: -4839101504251516176
+    second: Exciting new games every week.Always something new to play! copy_48
+  - first:
+      213: 8224500190720010499
+    second: Exciting new games every week.Always something new to play! copy_49
+  - first:
+      213: 8959371784479907932
+    second: Exciting new games every week.Always something new to play! copy_50
+  - first:
+      213: 9092911280165957040
+    second: Exciting new games every week.Always something new to play! copy_51
+  - first:
+      213: -3788430586180625640
+    second: Exciting new games every week.Always something new to play! copy_52
+  - first:
+      213: 6967995876639511277
+    second: Exciting new games every week.Always something new to play! copy_53
+  - first:
+      213: 6043810485565195806
+    second: Exciting new games every week.Always something new to play! copy_54
+  - first:
+      213: 7354544947057864597
+    second: Exciting new games every week.Always something new to play! copy_55
+  - first:
+      213: 9203460499698554057
+    second: Exciting new games every week.Always something new to play! copy_56
+  - first:
+      213: 5155617560164150173
+    second: Exciting new games every week.Always something new to play! copy_57
+  - first:
+      213: 8309424693030086162
+    second: Exciting new games every week.Always something new to play! copy_58
+  - first:
+      213: -4329367540824233250
+    second: Exciting new games every week.Always something new to play! copy_59
+  - first:
+      213: 214255457239977377
+    second: Exciting new games every week.Always something new to play! copy_60
+  - first:
+      213: -6416737629447426496
+    second: Exciting new games every week.Always something new to play! copy_61
+  - first:
+      213: 2711860237662302091
+    second: Exciting new games every week.Always something new to play! copy_62
+  - first:
+      213: 3998812929121392539
+    second: Exciting new games every week.Always something new to play! copy_63
+  - first:
+      213: -7626236553919120595
+    second: Exciting new games every week.Always something new to play! copy_64
+  - first:
+      213: 4671889386241095779
+    second: Exciting new games every week.Always something new to play! copy_65
+  - first:
+      213: 1218060603809740666
+    second: Exciting new games every week.Always something new to play! copy_66
+  - first:
+      213: 2430478076064224061
+    second: Exciting new games every week.Always something new to play! copy_67
+  - first:
+      213: -4843987734643672795
+    second: Exciting new games every week.Always something new to play! copy_68
+  - first:
+      213: -2940046481023957747
+    second: Exciting new games every week.Always something new to play! copy_69
+  - first:
+      213: 6600549777704909221
+    second: Exciting new games every week.Always something new to play! copy_70
+  - first:
+      213: -5015301044779768556
+    second: Exciting new games every week.Always something new to play! copy_71
+  - first:
+      213: -8620549511962143664
+    second: Exciting new games every week.Always something new to play! copy_72
+  - first:
+      213: 5644586896992154364
+    second: Exciting new games every week.Always something new to play! copy_73
+  - first:
+      213: 1420275174378096834
+    second: Exciting new games every week.Always something new to play! copy_74
+  - first:
+      213: -8697207538829258718
+    second: Exciting new games every week.Always something new to play! copy_75
+  - first:
+      213: 6137800732335168399
+    second: Exciting new games every week.Always something new to play! copy_76
+  - first:
+      213: -7924009778209375543
+    second: Exciting new games every week.Always something new to play! copy_77
+  - first:
+      213: -7773892743218942999
+    second: Exciting new games every week.Always something new to play! copy_78
+  - first:
+      213: -7420069007513268755
+    second: Exciting new games every week.Always something new to play! copy_79
+  - first:
+      213: 706881351184482568
+    second: Exciting new games every week.Always something new to play! copy_80
+  - first:
+      213: -2544539584354484751
+    second: Exciting new games every week.Always something new to play! copy_81
+  - first:
+      213: -2798791823087797590
+    second: Exciting new games every week.Always something new to play! copy_82
+  - first:
+      213: -7262156900901116653
+    second: Exciting new games every week.Always something new to play! copy_83
+  - first:
+      213: -8287139256041894665
+    second: Exciting new games every week.Always something new to play! copy_84
+  - first:
+      213: -6494071937658370971
+    second: Exciting new games every week.Always something new to play! copy_85
+  - first:
+      213: -9135559993276261133
+    second: Exciting new games every week.Always something new to play! copy_86
+  - first:
+      213: -6294341679535163342
+    second: Exciting new games every week.Always something new to play! copy_87
+  - first:
+      213: -860394297903489836
+    second: Exciting new games every week.Always something new to play! copy_88
+  - first:
+      213: 6601480046754340872
+    second: Exciting new games every week.Always something new to play! copy_89
+  - first:
+      213: 3132138961909994847
+    second: Exciting new games every week.Always something new to play! copy_90
+  - first:
+      213: 1561131749348665944
+    second: Exciting new games every week.Always something new to play! copy_91
+  - first:
+      213: -5959968042026294532
+    second: Exciting new games every week.Always something new to play! copy_92
+  - first:
+      213: 8915829790686269445
+    second: Exciting new games every week.Always something new to play! copy_93
+  - first:
+      213: 5632726344429579882
+    second: Exciting new games every week.Always something new to play! copy_94
+  - first:
+      213: -8059779065729181600
+    second: Exciting new games every week.Always something new to play! copy_95
+  - first:
+      213: 1415769016794146013
+    second: Exciting new games every week.Always something new to play! copy_96
+  - first:
+      213: -4050839694370157571
+    second: Exciting new games every week.Always something new to play! copy_97
+  - first:
+      213: -2622214754554852724
+    second: Exciting new games every week.Always something new to play! copy_98
+  - first:
+      213: -6191002729545549423
+    second: Exciting new games every week.Always something new to play! copy_99
+  - first:
+      213: 1529916558465532193
+    second: Exciting new games every week.Always something new to play! copy_100
+  - first:
+      213: 1100736961942193312
+    second: Exciting new games every week.Always something new to play! copy_101
+  - first:
+      213: 1764564183382943712
+    second: Exciting new games every week.Always something new to play! copy_102
+  - first:
+      213: -1387289862475737126
+    second: Exciting new games every week.Always something new to play! copy_103
+  - first:
+      213: -5086144112039276435
+    second: Exciting new games every week.Always something new to play! copy_104
+  - first:
+      213: -2970657720450838023
+    second: Exciting new games every week.Always something new to play! copy_105
+  - first:
+      213: -3527938909808579896
+    second: Exciting new games every week.Always something new to play! copy_106
+  - first:
+      213: -8377586206259674661
+    second: Exciting new games every week.Always something new to play! copy_107
+  - first:
+      213: 3875462656240357721
+    second: Exciting new games every week.Always something new to play! copy_108
+  - first:
+      213: 2995781644203608043
+    second: Exciting new games every week.Always something new to play! copy_109
+  - first:
+      213: 6002372858279361766
+    second: Exciting new games every week.Always something new to play! copy_110
+  - first:
+      213: 6672183287347513890
+    second: Exciting new games every week.Always something new to play! copy_111
+  - first:
+      213: 9117163819538609481
+    second: Exciting new games every week.Always something new to play! copy_112
+  - first:
+      213: 6556004442220967266
+    second: Exciting new games every week.Always something new to play! copy_113
+  - first:
+      213: 8682240898727539225
+    second: Exciting new games every week.Always something new to play! copy_114
+  - first:
+      213: 8782332075954048554
+    second: Exciting new games every week.Always something new to play! copy_115
+  - first:
+      213: -1816513254828442181
+    second: Exciting new games every week.Always something new to play! copy_116
+  - first:
+      213: 7768468617017251099
+    second: Exciting new games every week.Always something new to play! copy_117
+  - first:
+      213: 6168039535271056537
+    second: Exciting new games every week.Always something new to play! copy_118
+  - first:
+      213: -8749802923902253121
+    second: Exciting new games every week.Always something new to play! copy_119
+  - first:
+      213: -7883237039131029846
+    second: Exciting new games every week.Always something new to play! copy_120
+  - first:
+      213: 3167966340299097835
+    second: Exciting new games every week.Always something new to play! copy_121
+  - first:
+      213: -6482889140128577941
+    second: Exciting new games every week.Always something new to play! copy_122
+  - first:
+      213: -409569126071193522
+    second: Exciting new games every week.Always something new to play! copy_123
+  - first:
+      213: -1994181040920161001
+    second: Exciting new games every week.Always something new to play! copy_124
+  - first:
+      213: 2887294758669264747
+    second: Exciting new games every week.Always something new to play! copy_125
+  - first:
+      213: -6165432681694410070
+    second: Exciting new games every week.Always something new to play! copy_126
+  - first:
+      213: -1430902325391825381
+    second: Exciting new games every week.Always something new to play! copy_127
+  - first:
+      213: -4105034558011129025
+    second: Exciting new games every week.Always something new to play! copy_128
+  - first:
+      213: 4337160314886782997
+    second: Exciting new games every week.Always something new to play! copy_129
+  - first:
+      213: -6196912565132486058
+    second: Exciting new games every week.Always something new to play! copy_130
+  - first:
+      213: 4321276859209014487
+    second: Exciting new games every week.Always something new to play! copy_131
+  - first:
+      213: 5710679441996340612
+    second: Exciting new games every week.Always something new to play! copy_132
+  - first:
+      213: -4221131511638489506
+    second: Exciting new games every week.Always something new to play! copy_133
+  - first:
+      213: -3909350631404538355
+    second: Exciting new games every week.Always something new to play! copy_134
+  - first:
+      213: 2773413855940384987
+    second: Exciting new games every week.Always something new to play! copy_135
+  - first:
+      213: -5671466292491102772
+    second: Exciting new games every week.Always something new to play! copy_136
+  - first:
+      213: -2427511281015855969
+    second: Exciting new games every week.Always something new to play! copy_137
+  - first:
+      213: 5879142825851616580
+    second: Exciting new games every week.Always something new to play! copy_138
+  - first:
+      213: -4119250571212034686
+    second: Exciting new games every week.Always something new to play! copy_139
+  - first:
+      213: 7823451577496497018
+    second: Exciting new games every week.Always something new to play! copy_140
+  - first:
+      213: 8044600573972777226
+    second: Exciting new games every week.Always something new to play! copy_141
+  - first:
+      213: 4833133398310318940
+    second: Exciting new games every week.Always something new to play! copy_142
+  - first:
+      213: 4159666454996999701
+    second: Exciting new games every week.Always something new to play! copy_143
+  - first:
+      213: -1689593790761868612
+    second: Exciting new games every week.Always something new to play! copy_144
+  - first:
+      213: 2272653196789956116
+    second: Exciting new games every week.Always something new to play! copy_145
+  - first:
+      213: -6291493284186676751
+    second: Exciting new games every week.Always something new to play! copy_146
+  - first:
+      213: -3122427389182607494
+    second: Exciting new games every week.Always something new to play! copy_147
+  - first:
+      213: 9000216391629703980
+    second: Exciting new games every week.Always something new to play! copy_148
+  - first:
+      213: 1012733192477221048
+    second: Exciting new games every week.Always something new to play! copy_149
+  - first:
+      213: 6576550184322293922
+    second: Exciting new games every week.Always something new to play! copy_150
+  - first:
+      213: 1209859125137432432
+    second: Exciting new games every week.Always something new to play! copy_151
+  - first:
+      213: -7971037812459242391
+    second: Exciting new games every week.Always something new to play! copy_152
+  - first:
+      213: -4326956666761573119
+    second: Exciting new games every week.Always something new to play! copy_153
+  - first:
+      213: 6061700152186708093
+    second: Exciting new games every week.Always something new to play! copy_154
+  - first:
+      213: -2379136249062672972
+    second: Exciting new games every week.Always something new to play! copy_155
+  - first:
+      213: -6033745103652163731
+    second: Exciting new games every week.Always something new to play! copy_156
+  - first:
+      213: 787524358276705222
+    second: Exciting new games every week.Always something new to play! copy_157
+  - first:
+      213: -6038605957462942318
+    second: Exciting new games every week.Always something new to play! copy_158
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a017bd6c97535f0800000000000000
+      internalID: -777581465659438568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 304
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9d080fb3ca89a80800000000000000
+      internalID: -8459822526577452589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_2
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 304
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea12bed111ed3d20800000000000000
+      internalID: 3260009172153015009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_3
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 304
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f8815c6eb862d30800000000000000
+      internalID: 4406363108694068996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 304
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0253925f488339af0800000000000000
+      internalID: -390906598951144160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_5
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 304
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed37c704d2a76edf0800000000000000
+      internalID: -151299202696317986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_6
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 304
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c512748897e47950800000000000000
+      internalID: 6446031608917136841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 304
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ded1e5e107062010800000000000000
+      internalID: 1163625258454998738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_8
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 304
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1d74cf1057ab0c0800000000000000
+      internalID: -4559203021371223610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 304
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41194bb43a51efd0800000000000000
+      internalID: -2314469550964797109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_10
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 304
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a59cf3cb622b1d50800000000000000
+      internalID: 6708993916143441318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_11
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 304
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e49267fa51b5adc0800000000000000
+      internalID: -3628298920521460510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 268
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedfaa4859bf76c60800000000000000
+      internalID: 7811488698291912173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_13
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 268
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5b8a6465dc16c50800000000000000
+      internalID: 6656827494666646968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_14
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 263
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36acdf7eedf1eac60800000000000000
+      internalID: 7831231844279241315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 267
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02eb957a5d6d7b6f0800000000000000
+      internalID: -668829806517174752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 263
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a39dd7400094d90800000000000000
+      internalID: -7113154117163730343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_17
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d89b9d6c0820290800000000000000
+      internalID: -7925630802673955572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_18
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 267
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f525b85b9d5cc890800000000000000
+      internalID: -7436465962905950732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_19
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 267
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecda8e174de5edd0800000000000000
+      internalID: -2457297131949859609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_20
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a499f2223e5ca240800000000000000
+      internalID: 4804318471925634208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_21
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 268
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedb7723df2d9bcd0800000000000000
+      internalID: -2541768529758667284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_22
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 267
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb765cc4e2bf9ce90800000000000000
+      internalID: -7004791569123022913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_23
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 267
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae9243be86a5f7b0800000000000000
+      internalID: -5191059863651574102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_24
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 267
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f9e609d04f18a70800000000000000
+      internalID: 8827605083717803836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 267
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9c40290bd1e4920800000000000000
+      internalID: 2976349047939713492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_26
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7787d4c8b5362e7d0800000000000000
+      internalID: -2890638765971376009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_27
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 267
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83df1b8e2f4376290800000000000000
+      internalID: -7897285203680166600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 267
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7340425ca9055ac0800000000000000
+      internalID: -3867174069308734595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_29
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 268
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4b7bc98a61605d0800000000000000
+      internalID: -3096762780331035459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_30
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 272
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58405857214456c0800000000000000
+      internalID: -4155624918914938789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_31
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 267
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b810b25c53b75100800000000000000
+      internalID: 96743126117390517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_32
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 263
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fbd0beca8a8e3b0800000000000000
+      internalID: -5482947085692190821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_33
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085c08865edb55000800000000000000
+      internalID: 24134166018835840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_34
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 268
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552be4452c1bccf20800000000000000
+      internalID: 3444323263227802197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_35
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 268
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c31e8722a8ee800800000000000000
+      internalID: 643603677422107798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_36
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 268
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5184571e18aa394d0800000000000000
+      internalID: -3128969841282299883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_37
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 263
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd33da618991a42a0800000000000000
+      internalID: -6752556550282464292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_38
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c0c8cdba79aba10800000000000000
+      internalID: 1926018555049675932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_39
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 268
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b589f84b63c10e0800000000000000
+      internalID: -2297901560734655743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_40
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 263
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1635727d21cd44300800000000000000
+      internalID: 235555054007309153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_41
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 268
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4140f0d212f4e910800000000000000
+      internalID: 1865882308266967374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_42
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 268
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c25963621129020800000000000000
+      internalID: 2346957211635624989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_43
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5be1bc18ff21590800000000000000
+      internalID: -7704815079553845831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_44
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 268
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad5a8729fa688960800000000000000
+      internalID: 7604445589157862831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_45
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 267
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff13176cb117ae060800000000000000
+      internalID: 6983518536298738175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_46
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 267
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9fe659fda4f7840800000000000000
+      internalID: 5223976416918305241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c463e05741f328c00800000000000000
+      internalID: 901352232523281996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_48
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 192
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faa70f02de08dcb0800000000000000
+      internalID: -4839101504251516176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_49
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309aff2295b432270800000000000000
+      internalID: 8224500190720010499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_50
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 192
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5025905b25165c70800000000000000
+      internalID: 8959371784479907932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_51
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 192
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd2f6c02a2803e70800000000000000
+      internalID: 9092911280165957040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_52
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 192
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b9a7e247acc6bc0800000000000000
+      internalID: -3788430586180625640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_53
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 192
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de21c7fe45b43b060800000000000000
+      internalID: 6967995876639511277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_54
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 192
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1605e97d9defd350800000000000000
+      internalID: 6043810485565195806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_55
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 192
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f270ec9a7901660800000000000000
+      internalID: 7354544947057864597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_56
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 192
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c41fdcff8249bf70800000000000000
+      internalID: 9203460499698554057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_57
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 192
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ba957fade6c8740800000000000000
+      internalID: 5155617560164150173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_58
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 192
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216eaebabb1015370800000000000000
+      internalID: 8309424693030086162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_59
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 192
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaa01bd82ffae3c0800000000000000
+      internalID: -4329367540824233250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_60
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 192
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad4af3043039f200800000000000000
+      internalID: 214255457239977377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_61
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 192
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e67e39f1b23f6a0800000000000000
+      internalID: -6416737629447426496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_62
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f2e52a48672a520800000000000000
+      internalID: 2711860237662302091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_63
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 192
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9715832c23ae7730800000000000000
+      internalID: 3998812929121392539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_64
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 192
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b3d8e724a2a2690800000000000000
+      internalID: -7626236553919120595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_65
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 192
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36871d0e4a2e5d040800000000000000
+      internalID: 4671889386241095779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_66
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 192
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a773af46aab67e010800000000000000
+      internalID: 1218060603809740666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_67
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 192
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33de26deeacab120800000000000000
+      internalID: 2430478076064224061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_68
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 185
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529f634e1d2b6ccb0800000000000000
+      internalID: -4843987734643672795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_69
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 155
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d050e637d4bd237d0800000000000000
+      internalID: -2940046481023957747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_70
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a972663d0dd99b50800000000000000
+      internalID: 6600549777704909221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_71
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 155
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415a140a542166ab0800000000000000
+      internalID: -5015301044779768556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_72
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 156
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05454da74e7ad5880800000000000000
+      internalID: -8620549511962143664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_73
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 156
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2ba0360e9955e40800000000000000
+      internalID: 5644586896992154364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_74
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 155
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8cc140fb4d5b310800000000000000
+      internalID: 1420275174378096834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_75
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 155
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2209b3eb2df4d4780800000000000000
+      internalID: -8697207538829258718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_76
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b58f02f39dd2550800000000000000
+      internalID: 6137800732335168399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_77
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 155
+        width: 62
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cabb150713480290800000000000000
+      internalID: -7924009778209375543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_78
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 155
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eba276ecb59d1490800000000000000
+      internalID: -7773892743218942999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_79
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded49460d8e960990800000000000000
+      internalID: -7420069007513268755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_80
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 156
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80103bbf7d85fc900800000000000000
+      internalID: 706881351184482568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_81
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 156
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd71a5cabaffacd0800000000000000
+      internalID: -2544539584354484751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_82
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 151
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa75906aa1b829d0800000000000000
+      internalID: -2798791823087797590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_83
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 155
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31523a276c2a73b90800000000000000
+      internalID: -7262156900901116653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_84
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 155
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc8d67f0ca2efc80800000000000000
+      internalID: -8287139256041894665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_85
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5644a02dafb60e5a0800000000000000
+      internalID: -6494071937658370971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_86
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 156
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc9f70a698f73180800000000000000
+      internalID: -9135559993276261133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_87
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 156
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238fe50679106a8a0800000000000000
+      internalID: -6294341679535163342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_88
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcd0b2d1f34f04f0800000000000000
+      internalID: -860394297903489836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_89
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 151
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8002f9a502b2d9b50800000000000000
+      internalID: 6601480046754340872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_90
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f555ec38ac7977b20800000000000000
+      internalID: 3132138961909994847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_91
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 156
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ae2870e014aa510800000000000000
+      internalID: 1561131749348665944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_92
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 151
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2a75e94a0f94da0800000000000000
+      internalID: -5959968042026294532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_93
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 156
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50053bfd4f36bbb70800000000000000
+      internalID: 8915829790686269445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_94
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 156
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ea5bc44c67b2e40800000000000000
+      internalID: 5632726344429579882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_95
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 151
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068151b64a9e52090800000000000000
+      internalID: -8059779065729181600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_96
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 152
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4e4027b62d5a310800000000000000
+      internalID: 1415769016794146013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_97
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbc30f92c688c7c0800000000000000
+      internalID: -4050839694370157571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_98
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 156
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a48f5e2950c9bd0800000000000000
+      internalID: -2622214754554852724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_99
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 151
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199b6fd91d3251aa0800000000000000
+      internalID: -6191002729545549423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_100
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 156
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121835b010b5b3510800000000000000
+      internalID: 1529916558465532193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_101
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a405b75f6a964f00800000000000000
+      internalID: 1100736961942193312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_102
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 156
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7eae596cdfc7810800000000000000
+      internalID: 1764564183382943712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_103
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad712a2683b5fbce0800000000000000
+      internalID: -1387289862475737126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_104
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 69
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60547da0e26a69b0800000000000000
+      internalID: -5086144112039276435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_105
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 69
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1914fda8a16c6d0800000000000000
+      internalID: -2970657720450838023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_106
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 69
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caa49bd04e3a0fc0800000000000000
+      internalID: -3527938909808579896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_107
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 69
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd10ea45bb5dcbb80800000000000000
+      internalID: -8377586206259674661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_108
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 69
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9519f75b0c868c530800000000000000
+      internalID: 3875462656240357721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_109
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 69
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be744677887239920800000000000000
+      internalID: 2995781644203608043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_110
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 69
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecff2b0056bc4350800000000000000
+      internalID: 6002372858279361766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_111
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 69
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a85ae595b589c50800000000000000
+      internalID: 6672183287347513890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_112
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 69
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94574a6603ca68e70800000000000000
+      internalID: 9117163819538609481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_113
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 69
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265b6741e4b9bfa50800000000000000
+      internalID: 6556004442220967266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_114
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 69
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912f50fc8148d7870800000000000000
+      internalID: 8682240898727539225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_115
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 69
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e82c60e7c11e970800000000000000
+      internalID: 8782332075954048554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_116
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 62
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd792ca1d27ac6e0800000000000000
+      internalID: -1816513254828442181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_117
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 69
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15551e4c052fcb60800000000000000
+      internalID: 7768468617017251099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_118
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 69
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99495641747499550800000000000000
+      internalID: 6168039535271056537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_119
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 69
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7c1226994729680800000000000000
+      internalID: -8749802923902253121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_120
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 33
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae846a1ead199290800000000000000
+      internalID: -7883237039131029846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_121
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be60ce51a90e6fb20800000000000000
+      internalID: 3167966340299097835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_122
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 32
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b660664cca62806a0800000000000000
+      internalID: -6482889140128577941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_123
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 32
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e403f81cc0be05af0800000000000000
+      internalID: -409569126071193522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_124
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 33
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715922ea8ee3354e0800000000000000
+      internalID: -1994181040920161001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_125
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 33
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b672454194bb11820800000000000000
+      internalID: 2887294758669264747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_126
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 28
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa450154abff6aa0800000000000000
+      internalID: -6165432681694410070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_127
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 33
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b166db29ae9642ce0800000000000000
+      internalID: -1430902325391825381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_128
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 32
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f334b03a1dcf707c0800000000000000
+      internalID: -4105034558011129025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_129
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 28
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5108fbeb350b03c30800000000000000
+      internalID: 4337160314886782997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_130
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a9f1bcad4200aa0800000000000000
+      internalID: -6196912565132486058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_131
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 33
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcd449886248fb30800000000000000
+      internalID: 4321276859209014487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_132
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 32
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d515e22b8604f40800000000000000
+      internalID: 5710679441996340612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_133
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56849231478b65c0800000000000000
+      internalID: -4221131511638489506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_134
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06fea830523fb9c0800000000000000
+      internalID: -3909350631404538355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_135
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8197235352d7620800000000000000
+      internalID: 2773413855940384987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_136
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 28
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc55778a477ea41b0800000000000000
+      internalID: -5671466292491102772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_137
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 32
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94ebc6f95fbf4ed0800000000000000
+      internalID: -2427511281015855969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_138
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 33
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dfba64049e69150800000000000000
+      internalID: 5879142825851616580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_139
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 33
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28de4122e6b75d6c0800000000000000
+      internalID: -4119250571212034686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_140
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 33
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7be52262cb729c60800000000000000
+      internalID: 7823451577496497018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_141
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 32
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a090d83999924af60800000000000000
+      internalID: 8044600573972777226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_142
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 28
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53fc5ef73db21340800000000000000
+      internalID: 4833133398310318940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_143
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e543a1a9a1ab930800000000000000
+      internalID: 4159666454996999701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_144
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2eeee266b5d88e0800000000000000
+      internalID: -1689593790761868612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_145
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 32
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e325c9a061a8f10800000000000000
+      internalID: 2272653196789956116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_146
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f12c49113020b8a0800000000000000
+      internalID: -6291493284186676751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_147
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 32
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ff1d635d8eaa4d0800000000000000
+      internalID: -3122427389182607494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_148
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 33
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b8cbc7f1137ec70800000000000000
+      internalID: 9000216391629703980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_149
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 33
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b02add0973fd0e00800000000000000
+      internalID: 1012733192477221048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_150
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 28
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a06f007c89944b50800000000000000
+      internalID: 6576550184322293922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_151
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 4
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fd416d6784ac010800000000000000
+      internalID: 1209859125137432432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_152
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 4
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cf829875f216190800000000000000
+      internalID: -7971037812459242391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_153
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 4
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d0b2736df83f3c0800000000000000
+      internalID: -4326956666761573119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_154
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7025021c2c7f1450800000000000000
+      internalID: 6061700152186708093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_155
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 4
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53d5acf2c9bfed0800000000000000
+      internalID: -2379136249062672972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_156
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 0
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f6f8fdbc4d34ca0800000000000000
+      internalID: -6033745103652163731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_157
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 9
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbec0b3b39ddea00800000000000000
+      internalID: 787524358276705222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exciting new games every week.Always something new to play! copy_158
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d1dd620ef823ca0800000000000000
+      internalID: -6038605957462942318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Exciting new games every week.Always something new to play! copy_0: -777581465659438568
+      Exciting new games every week.Always something new to play! copy_1: -8459822526577452589
+      Exciting new games every week.Always something new to play! copy_10: 6708993916143441318
+      Exciting new games every week.Always something new to play! copy_100: 1529916558465532193
+      Exciting new games every week.Always something new to play! copy_101: 1100736961942193312
+      Exciting new games every week.Always something new to play! copy_102: 1764564183382943712
+      Exciting new games every week.Always something new to play! copy_103: -1387289862475737126
+      Exciting new games every week.Always something new to play! copy_104: -5086144112039276435
+      Exciting new games every week.Always something new to play! copy_105: -2970657720450838023
+      Exciting new games every week.Always something new to play! copy_106: -3527938909808579896
+      Exciting new games every week.Always something new to play! copy_107: -8377586206259674661
+      Exciting new games every week.Always something new to play! copy_108: 3875462656240357721
+      Exciting new games every week.Always something new to play! copy_109: 2995781644203608043
+      Exciting new games every week.Always something new to play! copy_11: -3628298920521460510
+      Exciting new games every week.Always something new to play! copy_110: 6002372858279361766
+      Exciting new games every week.Always something new to play! copy_111: 6672183287347513890
+      Exciting new games every week.Always something new to play! copy_112: 9117163819538609481
+      Exciting new games every week.Always something new to play! copy_113: 6556004442220967266
+      Exciting new games every week.Always something new to play! copy_114: 8682240898727539225
+      Exciting new games every week.Always something new to play! copy_115: 8782332075954048554
+      Exciting new games every week.Always something new to play! copy_116: -1816513254828442181
+      Exciting new games every week.Always something new to play! copy_117: 7768468617017251099
+      Exciting new games every week.Always something new to play! copy_118: 6168039535271056537
+      Exciting new games every week.Always something new to play! copy_119: -8749802923902253121
+      Exciting new games every week.Always something new to play! copy_12: 7811488698291912173
+      Exciting new games every week.Always something new to play! copy_120: -7883237039131029846
+      Exciting new games every week.Always something new to play! copy_121: 3167966340299097835
+      Exciting new games every week.Always something new to play! copy_122: -6482889140128577941
+      Exciting new games every week.Always something new to play! copy_123: -409569126071193522
+      Exciting new games every week.Always something new to play! copy_124: -1994181040920161001
+      Exciting new games every week.Always something new to play! copy_125: 2887294758669264747
+      Exciting new games every week.Always something new to play! copy_126: -6165432681694410070
+      Exciting new games every week.Always something new to play! copy_127: -1430902325391825381
+      Exciting new games every week.Always something new to play! copy_128: -4105034558011129025
+      Exciting new games every week.Always something new to play! copy_129: 4337160314886782997
+      Exciting new games every week.Always something new to play! copy_13: 6656827494666646968
+      Exciting new games every week.Always something new to play! copy_130: -6196912565132486058
+      Exciting new games every week.Always something new to play! copy_131: 4321276859209014487
+      Exciting new games every week.Always something new to play! copy_132: 5710679441996340612
+      Exciting new games every week.Always something new to play! copy_133: -4221131511638489506
+      Exciting new games every week.Always something new to play! copy_134: -3909350631404538355
+      Exciting new games every week.Always something new to play! copy_135: 2773413855940384987
+      Exciting new games every week.Always something new to play! copy_136: -5671466292491102772
+      Exciting new games every week.Always something new to play! copy_137: -2427511281015855969
+      Exciting new games every week.Always something new to play! copy_138: 5879142825851616580
+      Exciting new games every week.Always something new to play! copy_139: -4119250571212034686
+      Exciting new games every week.Always something new to play! copy_14: 7831231844279241315
+      Exciting new games every week.Always something new to play! copy_140: 7823451577496497018
+      Exciting new games every week.Always something new to play! copy_141: 8044600573972777226
+      Exciting new games every week.Always something new to play! copy_142: 4833133398310318940
+      Exciting new games every week.Always something new to play! copy_143: 4159666454996999701
+      Exciting new games every week.Always something new to play! copy_144: -1689593790761868612
+      Exciting new games every week.Always something new to play! copy_145: 2272653196789956116
+      Exciting new games every week.Always something new to play! copy_146: -6291493284186676751
+      Exciting new games every week.Always something new to play! copy_147: -3122427389182607494
+      Exciting new games every week.Always something new to play! copy_148: 9000216391629703980
+      Exciting new games every week.Always something new to play! copy_149: 1012733192477221048
+      Exciting new games every week.Always something new to play! copy_15: -668829806517174752
+      Exciting new games every week.Always something new to play! copy_150: 6576550184322293922
+      Exciting new games every week.Always something new to play! copy_151: 1209859125137432432
+      Exciting new games every week.Always something new to play! copy_152: -7971037812459242391
+      Exciting new games every week.Always something new to play! copy_153: -4326956666761573119
+      Exciting new games every week.Always something new to play! copy_154: 6061700152186708093
+      Exciting new games every week.Always something new to play! copy_155: -2379136249062672972
+      Exciting new games every week.Always something new to play! copy_156: -6033745103652163731
+      Exciting new games every week.Always something new to play! copy_157: 787524358276705222
+      Exciting new games every week.Always something new to play! copy_158: -6038605957462942318
+      Exciting new games every week.Always something new to play! copy_16: -7113154117163730343
+      Exciting new games every week.Always something new to play! copy_17: -7925630802673955572
+      Exciting new games every week.Always something new to play! copy_18: -7436465962905950732
+      Exciting new games every week.Always something new to play! copy_19: -2457297131949859609
+      Exciting new games every week.Always something new to play! copy_2: 3260009172153015009
+      Exciting new games every week.Always something new to play! copy_20: 4804318471925634208
+      Exciting new games every week.Always something new to play! copy_21: -2541768529758667284
+      Exciting new games every week.Always something new to play! copy_22: -7004791569123022913
+      Exciting new games every week.Always something new to play! copy_23: -5191059863651574102
+      Exciting new games every week.Always something new to play! copy_24: 8827605083717803836
+      Exciting new games every week.Always something new to play! copy_25: 2976349047939713492
+      Exciting new games every week.Always something new to play! copy_26: -2890638765971376009
+      Exciting new games every week.Always something new to play! copy_27: -7897285203680166600
+      Exciting new games every week.Always something new to play! copy_28: -3867174069308734595
+      Exciting new games every week.Always something new to play! copy_29: -3096762780331035459
+      Exciting new games every week.Always something new to play! copy_3: 4406363108694068996
+      Exciting new games every week.Always something new to play! copy_30: -4155624918914938789
+      Exciting new games every week.Always something new to play! copy_31: 96743126117390517
+      Exciting new games every week.Always something new to play! copy_32: -5482947085692190821
+      Exciting new games every week.Always something new to play! copy_33: 24134166018835840
+      Exciting new games every week.Always something new to play! copy_34: 3444323263227802197
+      Exciting new games every week.Always something new to play! copy_35: 643603677422107798
+      Exciting new games every week.Always something new to play! copy_36: -3128969841282299883
+      Exciting new games every week.Always something new to play! copy_37: -6752556550282464292
+      Exciting new games every week.Always something new to play! copy_38: 1926018555049675932
+      Exciting new games every week.Always something new to play! copy_39: -2297901560734655743
+      Exciting new games every week.Always something new to play! copy_4: -390906598951144160
+      Exciting new games every week.Always something new to play! copy_40: 235555054007309153
+      Exciting new games every week.Always something new to play! copy_41: 1865882308266967374
+      Exciting new games every week.Always something new to play! copy_42: 2346957211635624989
+      Exciting new games every week.Always something new to play! copy_43: -7704815079553845831
+      Exciting new games every week.Always something new to play! copy_44: 7604445589157862831
+      Exciting new games every week.Always something new to play! copy_45: 6983518536298738175
+      Exciting new games every week.Always something new to play! copy_46: 5223976416918305241
+      Exciting new games every week.Always something new to play! copy_47: 901352232523281996
+      Exciting new games every week.Always something new to play! copy_48: -4839101504251516176
+      Exciting new games every week.Always something new to play! copy_49: 8224500190720010499
+      Exciting new games every week.Always something new to play! copy_5: -151299202696317986
+      Exciting new games every week.Always something new to play! copy_50: 8959371784479907932
+      Exciting new games every week.Always something new to play! copy_51: 9092911280165957040
+      Exciting new games every week.Always something new to play! copy_52: -3788430586180625640
+      Exciting new games every week.Always something new to play! copy_53: 6967995876639511277
+      Exciting new games every week.Always something new to play! copy_54: 6043810485565195806
+      Exciting new games every week.Always something new to play! copy_55: 7354544947057864597
+      Exciting new games every week.Always something new to play! copy_56: 9203460499698554057
+      Exciting new games every week.Always something new to play! copy_57: 5155617560164150173
+      Exciting new games every week.Always something new to play! copy_58: 8309424693030086162
+      Exciting new games every week.Always something new to play! copy_59: -4329367540824233250
+      Exciting new games every week.Always something new to play! copy_6: 6446031608917136841
+      Exciting new games every week.Always something new to play! copy_60: 214255457239977377
+      Exciting new games every week.Always something new to play! copy_61: -6416737629447426496
+      Exciting new games every week.Always something new to play! copy_62: 2711860237662302091
+      Exciting new games every week.Always something new to play! copy_63: 3998812929121392539
+      Exciting new games every week.Always something new to play! copy_64: -7626236553919120595
+      Exciting new games every week.Always something new to play! copy_65: 4671889386241095779
+      Exciting new games every week.Always something new to play! copy_66: 1218060603809740666
+      Exciting new games every week.Always something new to play! copy_67: 2430478076064224061
+      Exciting new games every week.Always something new to play! copy_68: -4843987734643672795
+      Exciting new games every week.Always something new to play! copy_69: -2940046481023957747
+      Exciting new games every week.Always something new to play! copy_7: 1163625258454998738
+      Exciting new games every week.Always something new to play! copy_70: 6600549777704909221
+      Exciting new games every week.Always something new to play! copy_71: -5015301044779768556
+      Exciting new games every week.Always something new to play! copy_72: -8620549511962143664
+      Exciting new games every week.Always something new to play! copy_73: 5644586896992154364
+      Exciting new games every week.Always something new to play! copy_74: 1420275174378096834
+      Exciting new games every week.Always something new to play! copy_75: -8697207538829258718
+      Exciting new games every week.Always something new to play! copy_76: 6137800732335168399
+      Exciting new games every week.Always something new to play! copy_77: -7924009778209375543
+      Exciting new games every week.Always something new to play! copy_78: -7773892743218942999
+      Exciting new games every week.Always something new to play! copy_79: -7420069007513268755
+      Exciting new games every week.Always something new to play! copy_8: -4559203021371223610
+      Exciting new games every week.Always something new to play! copy_80: 706881351184482568
+      Exciting new games every week.Always something new to play! copy_81: -2544539584354484751
+      Exciting new games every week.Always something new to play! copy_82: -2798791823087797590
+      Exciting new games every week.Always something new to play! copy_83: -7262156900901116653
+      Exciting new games every week.Always something new to play! copy_84: -8287139256041894665
+      Exciting new games every week.Always something new to play! copy_85: -6494071937658370971
+      Exciting new games every week.Always something new to play! copy_86: -9135559993276261133
+      Exciting new games every week.Always something new to play! copy_87: -6294341679535163342
+      Exciting new games every week.Always something new to play! copy_88: -860394297903489836
+      Exciting new games every week.Always something new to play! copy_89: 6601480046754340872
+      Exciting new games every week.Always something new to play! copy_9: -2314469550964797109
+      Exciting new games every week.Always something new to play! copy_90: 3132138961909994847
+      Exciting new games every week.Always something new to play! copy_91: 1561131749348665944
+      Exciting new games every week.Always something new to play! copy_92: -5959968042026294532
+      Exciting new games every week.Always something new to play! copy_93: 8915829790686269445
+      Exciting new games every week.Always something new to play! copy_94: 5632726344429579882
+      Exciting new games every week.Always something new to play! copy_95: -8059779065729181600
+      Exciting new games every week.Always something new to play! copy_96: 1415769016794146013
+      Exciting new games every week.Always something new to play! copy_97: -4050839694370157571
+      Exciting new games every week.Always something new to play! copy_98: -2622214754554852724
+      Exciting new games every week.Always something new to play! copy_99: -6191002729545549423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

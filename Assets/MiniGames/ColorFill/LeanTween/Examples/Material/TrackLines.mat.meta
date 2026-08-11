@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1e69f03c614badc4db14287d90332aa2
+timeCreated: 1460233706
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/TrackLines.mat
+  uploadId: 469983

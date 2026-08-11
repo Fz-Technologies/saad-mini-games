@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5c4b69b0be9a7ed4ab5b627bacf3a1ae
+timeCreated: 1488755637
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Documentation/classes/LTSeq.html
+  uploadId: 469983

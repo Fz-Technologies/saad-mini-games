@@ -1,0 +1,1945 @@
+fileFormatVersion: 2
+guid: 339201058fc930c44ad6bbed1405365d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -781888550109138475
+    second: ROCK BALL ANIMATION_0
+  - first:
+      213: -1685106267156398494
+    second: ROCK BALL ANIMATION_1
+  - first:
+      213: 3624806584472157467
+    second: ROCK BALL ANIMATION_2
+  - first:
+      213: 1488649831084933370
+    second: ROCK BALL ANIMATION_3
+  - first:
+      213: -2305592485124841964
+    second: ROCK BALL ANIMATION_4
+  - first:
+      213: 6641279270024264025
+    second: ROCK BALL ANIMATION_5
+  - first:
+      213: -8603049603326878297
+    second: ROCK BALL ANIMATION_6
+  - first:
+      213: 5782631169962465743
+    second: ROCK BALL ANIMATION_7
+  - first:
+      213: 2700337877962766769
+    second: ROCK BALL ANIMATION_8
+  - first:
+      213: 9110049352568484598
+    second: ROCK BALL ANIMATION_9
+  - first:
+      213: 6947246753362986613
+    second: ROCK BALL ANIMATION_10
+  - first:
+      213: -6878475221605532487
+    second: ROCK BALL ANIMATION_11
+  - first:
+      213: -9091914406691548766
+    second: ROCK BALL ANIMATION_12
+  - first:
+      213: 1207433695081423007
+    second: ROCK BALL ANIMATION_13
+  - first:
+      213: -3784053080078403582
+    second: ROCK BALL ANIMATION_14
+  - first:
+      213: 5578217868012105249
+    second: ROCK BALL ANIMATION_15
+  - first:
+      213: 3265471014689979558
+    second: ROCK BALL ANIMATION_16
+  - first:
+      213: 7827803816675684202
+    second: ROCK BALL ANIMATION_17
+  - first:
+      213: 8325782122596474089
+    second: ROCK BALL ANIMATION_18
+  - first:
+      213: 3498409327535041453
+    second: ROCK BALL ANIMATION_19
+  - first:
+      213: 7431898312265064678
+    second: ROCK BALL ANIMATION_20
+  - first:
+      213: -6837253462816788447
+    second: ROCK BALL ANIMATION_21
+  - first:
+      213: 4333435663001626233
+    second: ROCK BALL ANIMATION_22
+  - first:
+      213: -6489060420791921118
+    second: ROCK BALL ANIMATION_23
+  - first:
+      213: -7253679078401373850
+    second: ROCK BALL ANIMATION_24
+  - first:
+      213: -3566542456433455201
+    second: ROCK BALL ANIMATION_25
+  - first:
+      213: 620028887082605740
+    second: ROCK BALL ANIMATION_26
+  - first:
+      213: -3923790371190407398
+    second: ROCK BALL ANIMATION_27
+  - first:
+      213: -7512259681925778813
+    second: ROCK BALL ANIMATION_28
+  - first:
+      213: -7394090931412670129
+    second: ROCK BALL ANIMATION_29
+  - first:
+      213: -2393727695355783939
+    second: ROCK BALL ANIMATION_30
+  - first:
+      213: 4056033883031335599
+    second: ROCK BALL ANIMATION_31
+  - first:
+      213: -2413505435133888406
+    second: ROCK BALL ANIMATION_32
+  - first:
+      213: 1221316109738649618
+    second: ROCK BALL ANIMATION_33
+  - first:
+      213: -8511943549206479978
+    second: ROCK BALL ANIMATION_34
+  - first:
+      213: 9032419676374904480
+    second: ROCK BALL ANIMATION_35
+  - first:
+      213: 6154954428756162462
+    second: ROCK BALL ANIMATION_36
+  - first:
+      213: -3366708546365669974
+    second: ROCK BALL ANIMATION_37
+  - first:
+      213: 5421054621903654929
+    second: ROCK BALL ANIMATION_38
+  - first:
+      213: 5391848587087281993
+    second: ROCK BALL ANIMATION_39
+  - first:
+      213: -2096392389349799909
+    second: ROCK BALL ANIMATION_40
+  - first:
+      213: -8865398668324336756
+    second: ROCK BALL ANIMATION_41
+  - first:
+      213: 6213986832855904000
+    second: ROCK BALL ANIMATION_42
+  - first:
+      213: -4047103875771916769
+    second: ROCK BALL ANIMATION_43
+  - first:
+      213: -3336185245749880721
+    second: ROCK BALL ANIMATION_44
+  - first:
+      213: -8600718606092011986
+    second: ROCK BALL ANIMATION_45
+  - first:
+      213: -7148262982086623659
+    second: ROCK BALL ANIMATION_46
+  - first:
+      213: 3091564868824164947
+    second: ROCK BALL ANIMATION_47
+  - first:
+      213: 3256006436363374158
+    second: ROCK BALL ANIMATION_48
+  - first:
+      213: 2721651010822493993
+    second: ROCK BALL ANIMATION_49
+  - first:
+      213: 4006687082281323768
+    second: ROCK BALL ANIMATION_50
+  - first:
+      213: -4296480596337346281
+    second: ROCK BALL ANIMATION_51
+  - first:
+      213: -6393468830905886001
+    second: ROCK BALL ANIMATION_52
+  - first:
+      213: 389091803349709501
+    second: ROCK BALL ANIMATION_53
+  - first:
+      213: -3041055612433737846
+    second: ROCK BALL ANIMATION_54
+  - first:
+      213: 3889385647330688089
+    second: ROCK BALL ANIMATION_55
+  - first:
+      213: 7404013918914238870
+    second: ROCK BALL ANIMATION_56
+  - first:
+      213: -2078851650451862157
+    second: ROCK BALL ANIMATION_57
+  - first:
+      213: -474385075302745468
+    second: ROCK BALL ANIMATION_58
+  - first:
+      213: 4629483150101186888
+    second: ROCK BALL ANIMATION_59
+  - first:
+      213: -5266755606881163835
+    second: ROCK BALL ANIMATION_60
+  - first:
+      213: -3895665686867943755
+    second: ROCK BALL ANIMATION_61
+  - first:
+      213: 3618073381080115356
+    second: ROCK BALL ANIMATION_62
+  - first:
+      213: -891803189245726182
+    second: ROCK BALL ANIMATION_63
+  - first:
+      213: -4971352756245999429
+    second: ROCK BALL ANIMATION_64
+  - first:
+      213: -680896623941541372
+    second: ROCK BALL ANIMATION_65
+  - first:
+      213: -8625950280477630213
+    second: ROCK BALL ANIMATION_66
+  - first:
+      213: -5329179214389526284
+    second: ROCK BALL ANIMATION_67
+  - first:
+      213: 6901864704748084741
+    second: ROCK BALL ANIMATION_68
+  - first:
+      213: 8509510661261948753
+    second: ROCK BALL ANIMATION_69
+  - first:
+      213: 7607542626176036776
+    second: ROCK BALL ANIMATION_70
+  - first:
+      213: -8757364021147349211
+    second: ROCK BALL ANIMATION_71
+  - first:
+      213: -7633442393602285436
+    second: ROCK BALL ANIMATION_72
+  - first:
+      213: -5111804803946150064
+    second: ROCK BALL ANIMATION_73
+  - first:
+      213: 7029933314561421070
+    second: ROCK BALL ANIMATION_74
+  - first:
+      213: 3747844504382226806
+    second: ROCK BALL ANIMATION_75
+  - first:
+      213: -7258236097337182883
+    second: ROCK BALL ANIMATION_76
+  - first:
+      213: -8416498130708763721
+    second: ROCK BALL ANIMATION_77
+  - first:
+      213: -9029589862894648253
+    second: ROCK BALL ANIMATION_78
+  - first:
+      213: 2819437974653953461
+    second: ROCK BALL ANIMATION_79
+  - first:
+      213: -818719855909684690
+    second: ROCK BALL ANIMATION_80
+  - first:
+      213: -4281505878380731183
+    second: ROCK BALL ANIMATION_81
+  - first:
+      213: 7612791546881416892
+    second: ROCK BALL ANIMATION_82
+  - first:
+      213: 3827152779425074972
+    second: ROCK BALL ANIMATION_83
+  - first:
+      213: 3382161909259415572
+    second: ROCK BALL ANIMATION_84
+  - first:
+      213: 44734275177124782
+    second: ROCK BALL ANIMATION_85
+  - first:
+      213: 2187948311198137697
+    second: ROCK BALL ANIMATION_86
+  - first:
+      213: -3430725573641158791
+    second: ROCK BALL ANIMATION_87
+  - first:
+      213: -7347321849905409396
+    second: ROCK BALL ANIMATION_88
+  - first:
+      213: -7795441014679572518
+    second: ROCK BALL ANIMATION_89
+  - first:
+      213: -7850085254815368640
+    second: ROCK BALL ANIMATION_90
+  - first:
+      213: -6957238377685952004
+    second: ROCK BALL ANIMATION_91
+  - first:
+      213: 4505036329710187291
+    second: ROCK BALL ANIMATION_92
+  - first:
+      213: 5539400127686234693
+    second: ROCK BALL ANIMATION_93
+  - first:
+      213: 617036638833889760
+    second: ROCK BALL ANIMATION_94
+  - first:
+      213: 4468928024476508824
+    second: ROCK BALL ANIMATION_95
+  - first:
+      213: 75280733935651616
+    second: ROCK BALL ANIMATION_96
+  - first:
+      213: 7794609796743562018
+    second: ROCK BALL ANIMATION_97
+  - first:
+      213: -1917814684601932408
+    second: ROCK BALL ANIMATION_98
+  - first:
+      213: -1831172633039472287
+    second: ROCK BALL ANIMATION_99
+  - first:
+      213: -2711454220746149506
+    second: ROCK BALL ANIMATION_100
+  - first:
+      213: -4316372436597079922
+    second: ROCK BALL ANIMATION_101
+  - first:
+      213: 3550077460572623037
+    second: ROCK BALL ANIMATION_102
+  - first:
+      213: 79907243148717127
+    second: ROCK BALL ANIMATION_103
+  - first:
+      213: 2275310149668184221
+    second: ROCK BALL ANIMATION_104
+  - first:
+      213: 8687893184820480249
+    second: ROCK BALL ANIMATION_105
+  - first:
+      213: -4787528376733320611
+    second: ROCK BALL ANIMATION_106
+  - first:
+      213: 4313486745171279902
+    second: ROCK BALL ANIMATION_107
+  - first:
+      213: 2146033168956541292
+    second: ROCK BALL ANIMATION_108
+  - first:
+      213: -169689148403154121
+    second: ROCK BALL ANIMATION_109
+  - first:
+      213: 7796570165176366913
+    second: ROCK BALL ANIMATION_110
+  - first:
+      213: 5275354779439108194
+    second: ROCK BALL ANIMATION_111
+  - first:
+      213: 1448075105085694311
+    second: ROCK BALL ANIMATION_112
+  - first:
+      213: 7264747806827393626
+    second: ROCK BALL ANIMATION_113
+  - first:
+      213: 6059489126216812937
+    second: ROCK BALL ANIMATION_114
+  - first:
+      213: -5915091817444921688
+    second: ROCK BALL ANIMATION_115
+  - first:
+      213: -4380822787914515310
+    second: ROCK BALL ANIMATION_116
+  - first:
+      213: 7509287920235547857
+    second: ROCK BALL ANIMATION_117
+  - first:
+      213: 6187970918185481522
+    second: ROCK BALL ANIMATION_118
+  - first:
+      213: 659388701730239999
+    second: ROCK BALL ANIMATION_119
+  - first:
+      213: -6622671962270264892
+    second: ROCK BALL ANIMATION_120
+  - first:
+      213: 1120069047586382301
+    second: ROCK BALL ANIMATION_121
+  - first:
+      213: -8982009787004373494
+    second: ROCK BALL ANIMATION_122
+  - first:
+      213: -7034023321021994141
+    second: ROCK BALL ANIMATION_123
+  - first:
+      213: 4700415416661971579
+    second: ROCK BALL ANIMATION_124
+  - first:
+      213: 2148667850624420931
+    second: ROCK BALL ANIMATION_125
+  - first:
+      213: -621456008070548397
+    second: ROCK BALL ANIMATION_126
+  - first:
+      213: -3698372159802788195
+    second: ROCK BALL ANIMATION_127
+  - first:
+      213: -38414106371351878
+    second: ROCK BALL ANIMATION_128
+  - first:
+      213: 4358777439583278088
+    second: ROCK BALL ANIMATION_129
+  - first:
+      213: 1899323057394857164
+    second: ROCK BALL ANIMATION_130
+  - first:
+      213: 7696324091179027875
+    second: ROCK BALL ANIMATION_131
+  - first:
+      213: -644013094232914276
+    second: ROCK BALL ANIMATION_132
+  - first:
+      213: 4921195173894040838
+    second: ROCK BALL ANIMATION_133
+  - first:
+      213: -6846957565207073388
+    second: ROCK BALL ANIMATION_134
+  - first:
+      213: 9031205719028609874
+    second: ROCK BALL ANIMATION_135
+  - first:
+      213: -191335849776054337
+    second: ROCK BALL ANIMATION_136
+  - first:
+      213: -2346988266176118390
+    second: ROCK BALL ANIMATION_137
+  - first:
+      213: -3343642417432760539
+    second: ROCK BALL ANIMATION_138
+  - first:
+      213: 1604681728688827411
+    second: ROCK BALL ANIMATION_139
+  - first:
+      213: 7034709707221938991
+    second: ROCK BALL ANIMATION_140
+  - first:
+      213: 4954910075334003916
+    second: ROCK BALL ANIMATION_141
+  - first:
+      213: 2620528933422411289
+    second: ROCK BALL ANIMATION_142
+  - first:
+      213: 3084256541413611132
+    second: ROCK BALL ANIMATION_143
+  - first:
+      213: 2119508106574849157
+    second: ROCK BALL ANIMATION_144
+  - first:
+      213: 8885278877888954396
+    second: ROCK BALL ANIMATION_145
+  - first:
+      213: 153667380212839175
+    second: ROCK BALL ANIMATION_146
+  - first:
+      213: 5616972733792671840
+    second: ROCK BALL ANIMATION_147
+  - first:
+      213: 5219018202492487447
+    second: ROCK BALL ANIMATION_148
+  - first:
+      213: 3514791544255441956
+    second: ROCK BALL ANIMATION_149
+  - first:
+      213: -2675740930675743367
+    second: ROCK BALL ANIMATION_150
+  - first:
+      213: -5205774970732995239
+    second: ROCK BALL ANIMATION_151
+  - first:
+      213: 1424708931179688370
+    second: ROCK BALL ANIMATION_152
+  - first:
+      213: 4573260717407378010
+    second: ROCK BALL ANIMATION_153
+  - first:
+      213: 6082040354508125322
+    second: ROCK BALL ANIMATION_154
+  - first:
+      213: 3722061623606643901
+    second: ROCK BALL ANIMATION_155
+  - first:
+      213: -5484403086571166965
+    second: ROCK BALL ANIMATION_156
+  - first:
+      213: 4630820935773048464
+    second: ROCK BALL ANIMATION_157
+  - first:
+      213: 5588250924187552105
+    second: ROCK BALL ANIMATION_158
+  - first:
+      213: 1182324396656728661
+    second: ROCK BALL ANIMATION_159
+  - first:
+      213: -5249047461282493814
+    second: ROCK BALL ANIMATION_160
+  - first:
+      213: -3206094105777107583
+    second: ROCK BALL ANIMATION_161
+  - first:
+      213: -6805510265416876723
+    second: ROCK BALL ANIMATION_162
+  - first:
+      213: -6674217776658189093
+    second: ROCK BALL ANIMATION_163
+  - first:
+      213: 6148269084186499924
+    second: ROCK BALL ANIMATION_164
+  - first:
+      213: -2462361446284178447
+    second: ROCK BALL ANIMATION_165
+  - first:
+      213: 3603945091107547769
+    second: ROCK BALL ANIMATION_166
+  - first:
+      213: -3490529698506421742
+    second: ROCK BALL ANIMATION_167
+  - first:
+      213: 1037985537527624558
+    second: ROCK BALL ANIMATION_168
+  - first:
+      213: -5964745543147129831
+    second: ROCK BALL ANIMATION_169
+  - first:
+      213: -4543439840917939141
+    second: ROCK BALL ANIMATION_170
+  - first:
+      213: 3975996093811675727
+    second: ROCK BALL ANIMATION_171
+  - first:
+      213: -7144594143732903495
+    second: ROCK BALL ANIMATION_172
+  - first:
+      213: -4833898496350619941
+    second: ROCK BALL ANIMATION_173
+  - first:
+      213: 7280710993534035874
+    second: ROCK BALL ANIMATION_174
+  - first:
+      213: -205641870831779890
+    second: ROCK BALL ANIMATION_175
+  - first:
+      213: -5006560559402210381
+    second: ROCK BALL ANIMATION_176
+  - first:
+      213: 6402026566327866373
+    second: ROCK BALL ANIMATION_177
+  - first:
+      213: 3687601548489513971
+    second: ROCK BALL ANIMATION_178
+  - first:
+      213: 7383423936722206226
+    second: ROCK BALL ANIMATION_179
+  - first:
+      213: -3650607436480003004
+    second: ROCK BALL ANIMATION_180
+  - first:
+      213: -1867174323061551259
+    second: ROCK BALL ANIMATION_181
+  - first:
+      213: -5173169693342542272
+    second: ROCK BALL ANIMATION_182
+  - first:
+      213: 8864980654994994752
+    second: ROCK BALL ANIMATION_183
+  - first:
+      213: 2880039854159530406
+    second: ROCK BALL ANIMATION_184
+  - first:
+      213: -8946838636065183321
+    second: ROCK BALL ANIMATION_185
+  - first:
+      213: -7202374634470231244
+    second: ROCK BALL ANIMATION_186
+  - first:
+      213: 3854678843571981340
+    second: ROCK BALL ANIMATION_187
+  - first:
+      213: -1048146800453819329
+    second: ROCK BALL ANIMATION_188
+  - first:
+      213: 4991412092850718890
+    second: ROCK BALL ANIMATION_189
+  - first:
+      213: 439389758863736438
+    second: ROCK BALL ANIMATION_190
+  - first:
+      213: -7751099143093261598
+    second: ROCK BALL ANIMATION_191
+  - first:
+      213: -2957530627644336770
+    second: ROCK BALL ANIMATION_192
+  - first:
+      213: -8405713808201939458
+    second: ROCK BALL ANIMATION_193
+  - first:
+      213: -3106836820734627054
+    second: ROCK BALL ANIMATION_194
+  - first:
+      213: -1173585325813174579
+    second: ROCK BALL ANIMATION_195
+  - first:
+      213: 2119765862187321304
+    second: ROCK BALL ANIMATION_196
+  - first:
+      213: 1133579620233036313
+    second: ROCK BALL ANIMATION_197
+  - first:
+      213: -385629274396733720
+    second: ROCK BALL ANIMATION_198
+  - first:
+      213: -6534975214450819073
+    second: ROCK BALL ANIMATION_199
+  - first:
+      213: -2245659214401571321
+    second: ROCK BALL ANIMATION_200
+  - first:
+      213: -5404556330886104783
+    second: ROCK BALL ANIMATION_201
+  - first:
+      213: -308567941579485589
+    second: ROCK BALL ANIMATION_202
+  - first:
+      213: 4349610595295419844
+    second: ROCK BALL ANIMATION_203
+  - first:
+      213: 8146410418380865804
+    second: ROCK BALL ANIMATION_204
+  - first:
+      213: -9091557778828913918
+    second: ROCK BALL ANIMATION_205
+  - first:
+      213: 5297122799470166647
+    second: ROCK BALL ANIMATION_206
+  - first:
+      213: -1626127199715043481
+    second: ROCK BALL ANIMATION_207
+  - first:
+      213: -8365859983560674184
+    second: ROCK BALL ANIMATION_208
+  - first:
+      213: 1288191674361750858
+    second: ROCK BALL ANIMATION_209
+  - first:
+      213: 6729004446599195832
+    second: ROCK BALL ANIMATION_210
+  - first:
+      213: -3962353943812198638
+    second: ROCK BALL ANIMATION_211
+  - first:
+      213: -4384391330388847005
+    second: ROCK BALL ANIMATION_212
+  - first:
+      213: -1785629052151484879
+    second: ROCK BALL ANIMATION_213
+  - first:
+      213: -2410133386379747101
+    second: ROCK BALL ANIMATION_214
+  - first:
+      213: 3975220180051765706
+    second: ROCK BALL ANIMATION_215
+  - first:
+      213: -8742297584667678452
+    second: ROCK BALL ANIMATION_216
+  - first:
+      213: -152664122634280233
+    second: ROCK BALL ANIMATION_217
+  - first:
+      213: -6560403275532850170
+    second: ROCK BALL ANIMATION_218
+  - first:
+      213: 5392533966389419368
+    second: ROCK BALL ANIMATION_219
+  - first:
+      213: 6841832784830086242
+    second: ROCK BALL ANIMATION_220
+  - first:
+      213: -8233960395087100985
+    second: ROCK BALL ANIMATION_221
+  - first:
+      213: -7119107725068526238
+    second: ROCK BALL ANIMATION_222
+  - first:
+      213: 6168324442755183582
+    second: ROCK BALL ANIMATION_223
+  - first:
+      213: -4031403886601664343
+    second: ROCK BALL ANIMATION_224
+  - first:
+      213: 942169677746654699
+    second: ROCK BALL ANIMATION_225
+  - first:
+      213: 4553921249690901141
+    second: ROCK BALL ANIMATION_226
+  - first:
+      213: 1938673838063532698
+    second: ROCK BALL ANIMATION_227
+  - first:
+      213: 3447896073778940177
+    second: ROCK BALL ANIMATION_228
+  - first:
+      213: 8100211513528188557
+    second: ROCK BALL ANIMATION_229
+  - first:
+      213: -1608510337898533435
+    second: ROCK BALL ANIMATION_230
+  - first:
+      213: -6693274142680349990
+    second: ROCK BALL ANIMATION_231
+  - first:
+      213: -6221347637999349260
+    second: ROCK BALL ANIMATION_232
+  - first:
+      213: 4450259429608491755
+    second: ROCK BALL ANIMATION_233
+  - first:
+      213: -7720701314317304240
+    second: ROCK BALL ANIMATION_234
+  - first:
+      213: -3248966813714559351
+    second: ROCK BALL ANIMATION_235
+  - first:
+      213: 4074639290387926630
+    second: ROCK BALL ANIMATION_236
+  - first:
+      213: 2949509034380135865
+    second: ROCK BALL ANIMATION_237
+  - first:
+      213: -8067332039529239609
+    second: ROCK BALL ANIMATION_238
+  - first:
+      213: 7447605229679661301
+    second: ROCK BALL ANIMATION_239
+  - first:
+      213: 1592620008642750478
+    second: ROCK BALL ANIMATION_240
+  - first:
+      213: -1994369991236050027
+    second: ROCK BALL ANIMATION_241
+  - first:
+      213: 5961667917851724774
+    second: ROCK BALL ANIMATION_242
+  - first:
+      213: -4553474858972009876
+    second: ROCK BALL ANIMATION_243
+  - first:
+      213: 199139870442664653
+    second: ROCK BALL ANIMATION_244
+  - first:
+      213: 5997984369951918958
+    second: ROCK BALL ANIMATION_245
+  - first:
+      213: -336864913464661876
+    second: ROCK BALL ANIMATION_246
+  - first:
+      213: 2505558013587524065
+    second: ROCK BALL ANIMATION_247
+  - first:
+      213: 328439908965697455
+    second: ROCK BALL ANIMATION_248
+  - first:
+      213: 7737433024959950864
+    second: ROCK BALL ANIMATION_249
+  - first:
+      213: 4914397036552980900
+    second: ROCK BALL ANIMATION_250
+  - first:
+      213: 5785889527573286442
+    second: ROCK BALL ANIMATION_251
+  - first:
+      213: -2860677126798013423
+    second: ROCK BALL ANIMATION_252
+  - first:
+      213: 5710494749422978393
+    second: ROCK BALL ANIMATION_253
+  - first:
+      213: -1473891009869638136
+    second: ROCK BALL ANIMATION_254
+  - first:
+      213: -8514538377687686873
+    second: ROCK BALL ANIMATION_255
+  - first:
+      213: 1061375872183537241
+    second: ROCK BALL ANIMATION_256
+  - first:
+      213: -3758994332175877572
+    second: ROCK BALL ANIMATION_257
+  - first:
+      213: 2780360829832283486
+    second: ROCK BALL ANIMATION_258
+  - first:
+      213: -3053971083324989598
+    second: ROCK BALL ANIMATION_259
+  - first:
+      213: 2645886010058220852
+    second: ROCK BALL ANIMATION_260
+  - first:
+      213: -6184980342459868972
+    second: ROCK BALL ANIMATION_261
+  - first:
+      213: 8442645936223778047
+    second: ROCK BALL ANIMATION_262
+  - first:
+      213: -4467213858275766511
+    second: ROCK BALL ANIMATION_263
+  - first:
+      213: -7646946995484479702
+    second: ROCK BALL ANIMATION_264
+  - first:
+      213: 2759975021436017252
+    second: ROCK BALL ANIMATION_265
+  - first:
+      213: -8969499814872845806
+    second: ROCK BALL ANIMATION_266
+  - first:
+      213: 2645492117350955383
+    second: ROCK BALL ANIMATION_267
+  - first:
+      213: 2611242689511987787
+    second: ROCK BALL ANIMATION_268
+  - first:
+      213: 632517426661398454
+    second: ROCK BALL ANIMATION_269
+  - first:
+      213: 2536060069013654984
+    second: ROCK BALL ANIMATION_270
+  - first:
+      213: -5839235309383993713
+    second: ROCK BALL ANIMATION_271
+  - first:
+      213: 640400719012830763
+    second: ROCK BALL ANIMATION_272
+  - first:
+      213: -3811332286498828532
+    second: ROCK BALL ANIMATION_273
+  - first:
+      213: 7805915581588712603
+    second: ROCK BALL ANIMATION_274
+  - first:
+      213: 9208117993253336661
+    second: ROCK BALL ANIMATION_275
+  - first:
+      213: 4189677753492251260
+    second: ROCK BALL ANIMATION_276
+  - first:
+      213: 1503280212657461088
+    second: ROCK BALL ANIMATION_277
+  - first:
+      213: -4017538991900681826
+    second: ROCK BALL ANIMATION_278
+  - first:
+      213: 7784877714969546518
+    second: ROCK BALL ANIMATION_279
+  - first:
+      213: -1637166046399652851
+    second: ROCK BALL ANIMATION_280
+  - first:
+      213: -5795979708981131519
+    second: ROCK BALL ANIMATION_281
+  - first:
+      213: -8705606911195680698
+    second: ROCK BALL ANIMATION_282
+  - first:
+      213: -4542922138059317728
+    second: ROCK BALL ANIMATION_283
+  - first:
+      213: -5742268051589406991
+    second: ROCK BALL ANIMATION_284
+  - first:
+      213: 1737840798622797021
+    second: ROCK BALL ANIMATION_285
+  - first:
+      213: -4629247499672122605
+    second: ROCK BALL ANIMATION_286
+  - first:
+      213: 8532836702920173377
+    second: ROCK BALL ANIMATION_287
+  - first:
+      213: 6391224391497268110
+    second: ROCK BALL ANIMATION_288
+  - first:
+      213: -7867896871850802290
+    second: ROCK BALL ANIMATION_289
+  - first:
+      213: -8838037122649681551
+    second: ROCK BALL ANIMATION_290
+  - first:
+      213: -7103063773219989874
+    second: ROCK BALL ANIMATION_291
+  - first:
+      213: -9207184515886334105
+    second: ROCK BALL ANIMATION_292
+  - first:
+      213: -3222873230733282761
+    second: ROCK BALL ANIMATION_293
+  - first:
+      213: -4013872380007429020
+    second: ROCK BALL ANIMATION_294
+  - first:
+      213: 3117191689915211268
+    second: ROCK BALL ANIMATION_295
+  - first:
+      213: 3656717808439678589
+    second: ROCK BALL ANIMATION_296
+  - first:
+      213: 8183795166481379258
+    second: ROCK BALL ANIMATION_297
+  - first:
+      213: -5038849136350041793
+    second: ROCK BALL ANIMATION_298
+  - first:
+      213: 9153781415984926760
+    second: ROCK BALL ANIMATION_299
+  - first:
+      213: -2389610967497864727
+    second: ROCK BALL ANIMATION_300
+  - first:
+      213: 163511736658166495
+    second: ROCK BALL ANIMATION_301
+  - first:
+      213: -5511163491593477761
+    second: ROCK BALL ANIMATION_302
+  - first:
+      213: -2272733708692674010
+    second: ROCK BALL ANIMATION_303
+  - first:
+      213: -8769714868956154394
+    second: ROCK BALL ANIMATION_304
+  - first:
+      213: -2591210278943310459
+    second: ROCK BALL ANIMATION_305
+  - first:
+      213: 2391830671698046485
+    second: ROCK BALL ANIMATION_306
+  - first:
+      213: -3100026933635002426
+    second: ROCK BALL ANIMATION_307
+  - first:
+      213: -8720274302642108237
+    second: ROCK BALL ANIMATION_308
+  - first:
+      213: -4532053573423371729
+    second: ROCK BALL ANIMATION_309
+  - first:
+      213: 1886674081760155856
+    second: ROCK BALL ANIMATION_310
+  - first:
+      213: 3903358994560612405
+    second: ROCK BALL ANIMATION_311
+  - first:
+      213: -8295446398916254777
+    second: ROCK BALL ANIMATION_312
+  - first:
+      213: -1882153521151261397
+    second: ROCK BALL ANIMATION_313
+  - first:
+      213: 8617985762206011308
+    second: ROCK BALL ANIMATION_314
+  - first:
+      213: -4197556934602407288
+    second: ROCK BALL ANIMATION_315
+  - first:
+      213: -7167942323009961095
+    second: ROCK BALL ANIMATION_316
+  - first:
+      213: -5155023274687462565
+    second: ROCK BALL ANIMATION_317
+  - first:
+      213: -5655052225949282502
+    second: ROCK BALL ANIMATION_318
+  - first:
+      213: -2611433803986936153
+    second: ROCK BALL ANIMATION_319
+  - first:
+      213: 878699603181479262
+    second: ROCK BALL ANIMATION_320
+  - first:
+      213: 7592302479011621828
+    second: ROCK BALL ANIMATION_321
+  - first:
+      213: -7742779711395442675
+    second: ROCK BALL ANIMATION_322
+  - first:
+      213: -150526674530950758
+    second: ROCK BALL ANIMATION_323
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1bccc918c2625f0800000000000000
+      internalID: -781888550109138475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_1
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ebb5137cc4d98e0800000000000000
+      internalID: -1685106267156398494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_2
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1db5fe2266ed4230800000000000000
+      internalID: 3624806584472157467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_3
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af043c8522fb8a410800000000000000
+      internalID: 1488649831084933370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_4
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ed25fa9d3e000e0800000000000000
+      internalID: -2305592485124841964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_5
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 923
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95936ff1f409a2c50800000000000000
+      internalID: 6641279270024264025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7add2a877f3db9880800000000000000
+      internalID: -8603049603326878297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_7
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9d6b05968004050800000000000000
+      internalID: 5782631169962465743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_8
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9b0853ef6897520800000000000000
+      internalID: 2700337877962766769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_9
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f23f1a7e956d6e70800000000000000
+      internalID: 9110049352568484598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_10
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576cf253d14996060800000000000000
+      internalID: 6947246753362986613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_11
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 745
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc30ebca3fba80a0800000000000000
+      internalID: -6878475221605532487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1d4e4a40803d180800000000000000
+      internalID: -9091914406691548766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_13
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f906a256c8aa1c010800000000000000
+      internalID: 1207433695081423007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_14
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20834beb5c75c7bc0800000000000000
+      internalID: -3784053080078403582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_15
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e2996a89fc96d40800000000000000
+      internalID: 5578217868012105249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_16
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac3eee2698415d20800000000000000
+      internalID: 3265471014689979558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_17
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 550
+        width: 175
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fa6680912f1ac60800000000000000
+      internalID: 7827803816675684202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec19a68abe1b8370800000000000000
+      internalID: 8325782122596474089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daba3ae7fb8dc8030800000000000000
+      internalID: 3498409327535041453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_20
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0626d9328632760800000000000000
+      internalID: 7431898312265064678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_21
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120fe7d63323d11a0800000000000000
+      internalID: -6837253462816788447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_22
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976a836a6c4732c30800000000000000
+      internalID: 4333435663001626233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_23
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 351
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22696a48de932f5a0800000000000000
+      internalID: -6489060420791921118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66904315f41c55b90800000000000000
+      internalID: -7253679078401373850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_25
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f4fef3888118ec0800000000000000
+      internalID: -3566542456433455201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_26
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac1a0ddcf8ca9800800000000000000
+      internalID: 620028887082605740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_27
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ff8105275eb89c0800000000000000
+      internalID: -3923790371190407398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_28
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823356fe971fb790800000000000000
+      internalID: -7512259681925778813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_29
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 172
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49e5343979e26990800000000000000
+      internalID: -7394090931412670129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4dd45f755c7ced0800000000000000
+      internalID: -2393727695355783939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_31
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2f70ba35de94830800000000000000
+      internalID: 4056033883031335599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_32
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68be531891818ed0800000000000000
+      internalID: -2413505435133888406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_33
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2182f6fe78cf2f010800000000000000
+      internalID: 1221316109738649618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_34
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bbe51b0708fd980800000000000000
+      internalID: -8511943549206479978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROCK BALL ANIMATION_35
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 0
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae239007d9995d70800000000000000
+      internalID: 9032419676374904480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6a2c95535e6d4346ab58bcb32b757ca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":175.0,"y":169.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ROCK BALL ANIMATION_0: -781888550109138475
+      ROCK BALL ANIMATION_1: -1685106267156398494
+      ROCK BALL ANIMATION_10: 6947246753362986613
+      ROCK BALL ANIMATION_11: -6878475221605532487
+      ROCK BALL ANIMATION_12: -9091914406691548766
+      ROCK BALL ANIMATION_13: 1207433695081423007
+      ROCK BALL ANIMATION_14: -3784053080078403582
+      ROCK BALL ANIMATION_15: 5578217868012105249
+      ROCK BALL ANIMATION_16: 3265471014689979558
+      ROCK BALL ANIMATION_17: 7827803816675684202
+      ROCK BALL ANIMATION_18: 8325782122596474089
+      ROCK BALL ANIMATION_19: 3498409327535041453
+      ROCK BALL ANIMATION_2: 3624806584472157467
+      ROCK BALL ANIMATION_20: 7431898312265064678
+      ROCK BALL ANIMATION_21: -6837253462816788447
+      ROCK BALL ANIMATION_22: 4333435663001626233
+      ROCK BALL ANIMATION_23: -6489060420791921118
+      ROCK BALL ANIMATION_24: -7253679078401373850
+      ROCK BALL ANIMATION_25: -3566542456433455201
+      ROCK BALL ANIMATION_26: 620028887082605740
+      ROCK BALL ANIMATION_27: -3923790371190407398
+      ROCK BALL ANIMATION_28: -7512259681925778813
+      ROCK BALL ANIMATION_29: -7394090931412670129
+      ROCK BALL ANIMATION_3: 1488649831084933370
+      ROCK BALL ANIMATION_30: -2393727695355783939
+      ROCK BALL ANIMATION_31: 4056033883031335599
+      ROCK BALL ANIMATION_32: -2413505435133888406
+      ROCK BALL ANIMATION_33: 1221316109738649618
+      ROCK BALL ANIMATION_34: -8511943549206479978
+      ROCK BALL ANIMATION_35: 9032419676374904480
+      ROCK BALL ANIMATION_4: -2305592485124841964
+      ROCK BALL ANIMATION_5: 6641279270024264025
+      ROCK BALL ANIMATION_6: -8603049603326878297
+      ROCK BALL ANIMATION_7: 5782631169962465743
+      ROCK BALL ANIMATION_8: 2700337877962766769
+      ROCK BALL ANIMATION_9: 9110049352568484598
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

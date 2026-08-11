@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8de44456ad2b01f48b1c20c15dce01c5
+timeCreated: 1460232340
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/TrackGlowMaterial.mat
+  uploadId: 469983

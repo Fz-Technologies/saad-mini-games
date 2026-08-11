@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef4e4ea20ea353947b9039ec8c222e28
+timeCreated: 1460208221
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scenes/PathSplineTrack.unity
+  uploadId: 469983

@@ -1,0 +1,467 @@
+================================================================================
+                    ENDLESS RUNNER - ARCHITECTURE DIAGRAM
+================================================================================
+
+GAME FLOW:
+==========
+
+    [Main Menu] 
+         |
+         | (Click Start)
+         v
+    [Playing State]
+         |
+         |---> Player runs in place
+         |---> World scrolls left
+         |---> Obstacles spawn
+         |---> Coins spawn
+         |---> Score increases
+         |
+         | (Collision with obstacle)
+         v
+    [Game Over]
+         |
+         | (Click Restart)
+         v
+    [Scene Reload] --> [Playing State]
+
+
+SCRIPT RELATIONSHIPS:
+=====================
+
+GameManager (Singleton)
+    |
+    |---> Controls game state (Menu, Playing, GameOver)
+    |---> Manages score and high score
+    |---> Controls difficulty progression
+    |---> Provides CurrentGameSpeed to all systems
+    |
+    +---> UIManager (Singleton)
+    |         |
+    |         +---> Updates score display
+    |         +---> Shows/hides UI panels
+    |         +---> Handles button clicks
+    |
+    +---> AudioManager (Singleton)
+              |
+              +---> Plays sound effects
+              +---> Manages background music
+
+
+PlayerController
+    |
+    |---> Reads input (Space, Down Arrow)
+    |---> Applies jump force
+    |---> Handles slide mechanic
+    |---> Detects ground
+    |---> Detects collisions
+    |
+    +---> Triggers GameManager.GameOver() on death
+    +---> Triggers GameManager.AddCoin() on coin collection
+
+
+ObstacleSpawner
+    |
+    |---> Reads GameManager.CurrentSpawnRate
+    |---> Spawns obstacles at intervals
+    |---> Randomizes obstacle types
+    |
+    +---> Creates Obstacle instances
+              |
+              +---> Obstacle moves left using GameManager.CurrentGameSpeed
+              +---> Obstacle destroys self when off-screen
+
+
+CoinSpawner
+    |
+    |---> Spawns coins at intervals
+    |---> Creates coin patterns
+    |
+    +---> Creates Coin instances
+              |
+              +---> Coin moves left using GameManager.CurrentGameSpeed
+              +---> Coin rotates for visual effect
+              +---> Coin calls GameManager.AddCoin() when collected
+
+
+GroundScroller
+    |
+    |---> Moves ground tiles left using GameManager.CurrentGameSpeed
+    |---> Repositions tiles when off-screen
+    +---> Creates infinite loop
+
+
+ParallaxBackground
+    |
+    |---> Moves background layers using GameManager.CurrentGameSpeed
+    |---> Applies parallax multiplier
+    +---> Creates depth effect
+
+
+SCENE HIERARCHY:
+================
+
+Scene Root
+│
+├── Main Camera
+│   └── (Orthographic, Size: 5)
+│
+├── GameManager
+│   └── GameManager.cs
+│
+├── AudioManager
+│   ├── AudioManager.cs
+│   ├── AudioSource (Music)
+│   └── AudioSource (SFX)
+│
+├── UIManager
+│   └── UIManager.cs
+│
+├── Canvas
+│   ├── GameplayUI
+│   │   ├── ScoreText
+│   │   └── CoinsText
+│   │
+│   ├── MainMenuUI
+│   │   ├── TitleText
+│   │   └── StartButton
+│   │
+│   └── GameOverUI
+│       ├── GameOverText
+│       ├── FinalScoreText
+│       ├── HighScoreText
+│       └── RestartButton
+│
+├── EventSystem
+│
+├── Player
+│   ├── PlayerController.cs
+│   ├── Rigidbody2D
+│   ├── BoxCollider2D
+│   ├── SpriteRenderer
+│   └── GroundCheck (child)
+│
+├── GroundSystem
+│   ├── GroundScroller.cs
+│   ├── GroundTile (1)
+│   ├── GroundTile (2)
+│   └── GroundTile (3)
+│
+├── ParallaxBackground
+│   ├── ParallaxBackground.cs
+│   ├── BackgroundLayer1
+│   └── BackgroundLayer2
+│
+├── ObstacleSpawner
+│   └── ObstacleSpawner.cs
+│       └── (Spawns obstacles dynamically)
+│
+└── CoinSpawner
+    └── CoinSpawner.cs
+        └── (Spawns coins dynamically)
+
+
+DATA FLOW:
+==========
+
+Time Passes
+    |
+    v
+GameManager.Update()
+    |
+    +---> Increases score
+    +---> Increases CurrentGameSpeed
+    +---> Decreases CurrentSpawnRate
+    +---> Updates UIManager
+    |
+    v
+All Systems Read GameManager.CurrentGameSpeed
+    |
+    +---> GroundScroller moves tiles
+    +---> ParallaxBackground moves layers
+    +---> Obstacles move left
+    +---> Coins move left
+    |
+    v
+ObstacleSpawner Reads GameManager.CurrentSpawnRate
+    |
+    +---> Spawns obstacles more frequently
+    |
+    v
+Game Gets Harder Over Time
+
+
+COLLISION DETECTION:
+====================
+
+Player BoxCollider2D (Trigger)
+    |
+    +---> OnTriggerEnter2D()
+            |
+            +---> If tag == "Obstacle"
+            |       └---> PlayerController.Die()
+            |               └---> GameManager.GameOver()
+            |
+            +---> If tag == "Coin"
+                    └---> Coin.Collect()
+                            └---> GameManager.AddCoin()
+
+
+SINGLETON PATTERN:
+==================
+
+GameManager.Instance
+    |
+    +---> Accessed by: PlayerController, ObstacleSpawner, CoinSpawner,
+    |                  GroundScroller, ParallaxBackground, Obstacle, Coin
+    |
+    +---> Provides: CurrentGameSpeed, CurrentSpawnRate, currentState
+    +---> Methods: StartGame(), GameOver(), RestartGame(), AddCoin()
+
+UIManager.Instance
+    |
+    +---> Accessed by: GameManager
+    +---> Methods: ShowGameplayUI(), ShowGameOverUI(), UpdateScore()
+
+AudioManager.Instance
+    |
+    +---> Accessed by: GameManager, PlayerController, Coin
+    +---> Methods: PlayJumpSound(), PlayCoinSound(), PlayDeathSound()
+
+
+GAME STATE MACHINE:
+===================
+
+    ┌─────────────┐
+    │  MainMenu   │
+    └──────┬──────┘
+           │ StartGame()
+           v
+    ┌─────────────┐
+    │   Playing   │ <──────┐
+    └──────┬──────┘        │
+           │ GameOver()    │ RestartGame()
+           v               │
+    ┌─────────────┐        │
+    │  GameOver   │────────┘
+    └─────────────┘
+
+
+DIFFICULTY SCALING:
+===================
+
+Time → GameManager.Update()
+    |
+    +---> CurrentGameSpeed increases
+    |       |
+    |       +---> Ground scrolls faster
+    |       +---> Obstacles move faster
+    |       +---> Coins move faster
+    |       +---> Background scrolls faster
+    |
+    +---> CurrentSpawnRate decreases
+            |
+            +---> Obstacles spawn more frequently
+            +---> Game becomes harder
+
+
+PERFORMANCE OPTIMIZATIONS:
+===========================
+
+1. Object Pooling (ObjectPool.cs)
+   └---> Reuse obstacles and coins instead of Instantiate/Destroy
+
+2. Efficient Ground Looping
+   └---> Only 3 tiles needed, repositioned when off-screen
+
+3. Automatic Cleanup
+   └---> Obstacles and coins destroy themselves when off-screen
+
+4. Minimal GetComponent Calls
+   └---> Components cached in Awake()
+
+5. No Update() Where Not Needed
+   └---> Only scripts that need per-frame updates have Update()
+
+
+INPUT HANDLING:
+===============
+
+Input.GetKeyDown()
+    |
+    +---> KeyCode.Space / UpArrow / W
+    |       └---> PlayerController.TryJump()
+    |               └---> Rigidbody2D.AddForce()
+    |
+    +---> KeyCode.DownArrow / S
+            └---> PlayerController.StartSlide()
+                    └---> Modify BoxCollider2D size
+
+
+PHYSICS SETUP:
+==============
+
+Player:
+    Rigidbody2D (Dynamic)
+        └---> Gravity Scale: 3
+        └---> Collision Detection: Continuous
+        └---> Freeze Rotation Z: ✓
+
+Ground:
+    BoxCollider2D (Static)
+        └---> Is Trigger: ✗
+        └---> Layer: Ground
+
+Obstacles:
+    BoxCollider2D (Static)
+        └---> Is Trigger: ✓
+        └---> Layer: Obstacle
+
+Coins:
+    CircleCollider2D (Static)
+        └---> Is Trigger: ✓
+        └---> Layer: Coin
+
+
+SCORE CALCULATION:
+==================
+
+Total Score = Time Score + Coin Score
+
+Time Score:
+    score += scoreMultiplier * Time.deltaTime
+    (Increases every frame)
+
+Coin Score:
+    score += coinValue
+    (Added when coin collected)
+
+Display:
+    UIManager.UpdateScore(Mathf.FloorToInt(score))
+
+
+TAGS AND LAYERS:
+================
+
+Tags:
+    - Player    → Player GameObject
+    - Ground    → Ground tiles
+    - Obstacle  → All obstacles
+    - Coin      → All coins
+
+Layers:
+    - Default   → Player
+    - Ground    → Ground tiles (Layer 6)
+    - Obstacle  → Obstacles (Layer 7)
+    - Coin      → Coins (Layer 8)
+
+
+PREFAB STRUCTURE:
+=================
+
+GroundObstacle.prefab
+    ├── SpriteRenderer (Red square)
+    ├── BoxCollider2D (Trigger)
+    └── Obstacle.cs
+
+AirObstacle.prefab
+    ├── SpriteRenderer (Orange square)
+    ├── BoxCollider2D (Trigger)
+    └── Obstacle.cs
+
+Coin.prefab
+    ├── SpriteRenderer (Yellow circle)
+    ├── CircleCollider2D (Trigger)
+    └── Coin.cs
+
+GroundTile.prefab
+    ├── SpriteRenderer (Brown/green)
+    └── BoxCollider2D (Solid)
+
+
+EXTENSION POINTS:
+=================
+
+Easy to Add:
+    - New obstacle types (create prefab, add to spawner)
+    - Power-ups (similar to coins)
+    - Particle effects (on coin collection, death)
+    - Screen shake (in GameManager.GameOver())
+    - More background layers (add to ParallaxBackground)
+    - Sound effects (assign in AudioManager)
+    - Player animations (add Animator to Player)
+
+Medium Difficulty:
+    - Multiple characters (character selection system)
+    - Different environments (swap background/ground prefabs)
+    - Boss encounters (special obstacle with health)
+    - Combo system (track consecutive coins)
+
+Advanced:
+    - Procedural level generation
+    - Online leaderboards
+    - Achievement system
+    - Daily challenges
+    - Shop/upgrade system
+
+
+TESTING FLOW:
+=============
+
+1. Pre-Play Checks
+    └---> Verify all references assigned
+    └---> Check tags and layers
+    └---> Confirm prefabs created
+
+2. Play Mode Tests
+    └---> Test player controls
+    └---> Test obstacle collision
+    └---> Test coin collection
+    └---> Test scoring
+    └---> Test game over
+    └---> Test restart
+
+3. Performance Tests
+    └---> Check frame rate
+    └---> Monitor memory usage
+    └---> Test long play sessions
+
+4. Edge Case Tests
+    └---> Rapid input
+    └---> Multiple collisions
+    └---> Extended gameplay
+
+
+CUSTOMIZATION POINTS:
+=====================
+
+GameManager:
+    - scoreMultiplier → How fast score increases
+    - coinValue → Points per coin
+    - startGameSpeed → Initial speed
+    - maxGameSpeed → Maximum speed
+    - speedIncreaseRate → How fast speed increases
+    - startSpawnRate → Initial spawn interval
+    - minSpawnRate → Minimum spawn interval
+
+PlayerController:
+    - jumpForce → Jump height
+    - maxJumps → Number of jumps allowed
+    - slideDuration → How long slide lasts
+    - groundCheckRadius → Ground detection sensitivity
+
+ObstacleSpawner:
+    - groundObstacleChance → Probability of ground obstacle
+    - airObstacleChance → Probability of air obstacle
+    - minDistanceBetweenObstacles → Safety spacing
+
+CoinSpawner:
+    - spawnInterval → Time between coin spawns
+    - spawnChance → Probability of spawning
+    - maxCoinsInRow → Maximum coins in a pattern
+    - minHeight/maxHeight → Vertical spawn range
+
+
+================================================================================
+                            END OF DIAGRAM
+================================================================================

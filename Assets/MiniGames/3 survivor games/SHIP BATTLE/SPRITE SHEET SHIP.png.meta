@@ -1,0 +1,1158 @@
+fileFormatVersion: 2
+guid: 2c22edca864374c49be39bfbda5e0fe0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1389410457773067589
+    second: SPRITE SHEET SHIP_0
+  - first:
+      213: -1974486002280790322
+    second: SPRITE SHEET SHIP_1
+  - first:
+      213: 8946821118214883415
+    second: SPRITE SHEET SHIP_2
+  - first:
+      213: -8615428750184965128
+    second: SPRITE SHEET SHIP_3
+  - first:
+      213: 150287691098547963
+    second: SPRITE SHEET SHIP_4
+  - first:
+      213: 8138031609718993291
+    second: SPRITE SHEET SHIP_5
+  - first:
+      213: 7227418615594487439
+    second: SPRITE SHEET SHIP_6
+  - first:
+      213: -5331831975165329870
+    second: SPRITE SHEET SHIP_7
+  - first:
+      213: 6920618623435671390
+    second: SPRITE SHEET SHIP_8
+  - first:
+      213: -7260836993647748624
+    second: SPRITE SHEET SHIP_9
+  - first:
+      213: 4538654429603054613
+    second: SPRITE SHEET SHIP_10
+  - first:
+      213: 5019065877059353660
+    second: SPRITE SHEET SHIP_11
+  - first:
+      213: -6436188256685410072
+    second: SPRITE SHEET SHIP_12
+  - first:
+      213: 5298170324738798580
+    second: SPRITE SHEET SHIP_13
+  - first:
+      213: -9152486570599613031
+    second: SPRITE SHEET SHIP_14
+  - first:
+      213: -618293258013619576
+    second: SPRITE SHEET SHIP_15
+  - first:
+      213: 1348956513421715151
+    second: SPRITE SHEET SHIP_16
+  - first:
+      213: -1111290819009469960
+    second: SPRITE SHEET SHIP_17
+  - first:
+      213: 7985684470978464866
+    second: SPRITE SHEET SHIP_18
+  - first:
+      213: -360252337922878861
+    second: SPRITE SHEET SHIP_19
+  - first:
+      213: -6487670571094403250
+    second: SPRITE SHEET SHIP_20
+  - first:
+      213: -2273373426011946662
+    second: SPRITE SHEET SHIP_21
+  - first:
+      213: 4193716330298775350
+    second: SPRITE SHEET SHIP_22
+  - first:
+      213: 7669683103523482524
+    second: SPRITE SHEET SHIP_23
+  - first:
+      213: 7399617588285096873
+    second: SPRITE SHEET SHIP_24
+  - first:
+      213: -9087157254895106525
+    second: SPRITE SHEET SHIP_25
+  - first:
+      213: 939587516560444477
+    second: SPRITE SHEET SHIP_26
+  - first:
+      213: 5275367957493291206
+    second: SPRITE SHEET SHIP_27
+  - first:
+      213: -8578703333334272610
+    second: SPRITE SHEET SHIP_28
+  - first:
+      213: -7191398235493042080
+    second: SPRITE SHEET SHIP_29
+  - first:
+      213: -7969935642158811987
+    second: SPRITE SHEET SHIP_30
+  - first:
+      213: -4607957717937261853
+    second: SPRITE SHEET SHIP_31
+  - first:
+      213: 3682383963394090722
+    second: SPRITE SHEET SHIP_32
+  - first:
+      213: -6538323650138379549
+    second: SPRITE SHEET SHIP_33
+  - first:
+      213: -5687129334925944023
+    second: SPRITE SHEET SHIP_34
+  - first:
+      213: 2976425209748771815
+    second: SPRITE SHEET SHIP_35
+  - first:
+      213: -8023943016530188456
+    second: SPRITE SHEET SHIP_36
+  - first:
+      213: 4718969265776444464
+    second: SPRITE SHEET SHIP_37
+  - first:
+      213: -5131205191870827579
+    second: SPRITE SHEET SHIP_38
+  - first:
+      213: -6057132953573214518
+    second: SPRITE SHEET SHIP_39
+  - first:
+      213: -6380990077651825191
+    second: SPRITE SHEET SHIP_40
+  - first:
+      213: 4382786839932658055
+    second: SPRITE SHEET SHIP_41
+  - first:
+      213: 5480988284995124080
+    second: SPRITE SHEET SHIP_42
+  - first:
+      213: 5101824130420581591
+    second: SPRITE SHEET SHIP_43
+  - first:
+      213: 1044542517102705073
+    second: SPRITE SHEET SHIP_44
+  - first:
+      213: -7517948501720388453
+    second: SPRITE SHEET SHIP_45
+  - first:
+      213: -2114044080173285603
+    second: SPRITE SHEET SHIP_46
+  - first:
+      213: -5068546278892498249
+    second: SPRITE SHEET SHIP_47
+  - first:
+      213: -5643401969516205585
+    second: SPRITE SHEET SHIP_48
+  - first:
+      213: -292978821597309722
+    second: SPRITE SHEET SHIP_49
+  - first:
+      213: -5634531626536626733
+    second: SPRITE SHEET SHIP_50
+  - first:
+      213: -1891429170961236993
+    second: SPRITE SHEET SHIP_51
+  - first:
+      213: 7915876613580093867
+    second: SPRITE SHEET SHIP_52
+  - first:
+      213: -738929575561118934
+    second: SPRITE SHEET SHIP_53
+  - first:
+      213: 8313309816750001045
+    second: SPRITE SHEET SHIP_54
+  - first:
+      213: -9014604133328717169
+    second: SPRITE SHEET SHIP_55
+  - first:
+      213: -352761773428416208
+    second: SPRITE SHEET SHIP_56
+  - first:
+      213: 4665622674645194772
+    second: SPRITE SHEET SHIP_57
+  - first:
+      213: 6289598503762690753
+    second: SPRITE SHEET SHIP_58
+  - first:
+      213: -1267650044653423533
+    second: SPRITE SHEET SHIP_59
+  - first:
+      213: -4329743340393973071
+    second: SPRITE SHEET SHIP_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 892
+        width: 349
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb23931dc82d7bce0800000000000000
+      internalID: -1389410457773067589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 892
+        width: 345
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6821431773994e0800000000000000
+      internalID: -1974486002280790322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_2
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 892
+        width: 349
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758492c976e792c70800000000000000
+      internalID: 8946821118214883415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_3
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 892
+        width: 346
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb998db239df6880800000000000000
+      internalID: -8615428750184965128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_4
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 892
+        width: 346
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6ea0adbdde51200800000000000000
+      internalID: 150287691098547963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_5
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 892
+        width: 282
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b817334c1a810f070800000000000000
+      internalID: 8138031609718993291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 706
+        width: 349
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e0e8930f2fc4460800000000000000
+      internalID: 7227418615594487439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_7
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 706
+        width: 346
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e733e51178106b0800000000000000
+      internalID: -5331831975165329870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_8
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 706
+        width: 348
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5706d398f9fa0060800000000000000
+      internalID: 6920618623435671390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_9
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 706
+        width: 346
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f95c9d49335c3b90800000000000000
+      internalID: -7260836993647748624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_10
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 706
+        width: 346
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5144eba282a8cfe30800000000000000
+      internalID: 4538654429603054613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_11
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 706
+        width: 282
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c3862b2dd47a540800000000000000
+      internalID: 5019065877059353660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 508
+        width: 349
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8b9b481e01ea6a0800000000000000
+      internalID: -6436188256685410072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_13
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 507
+        width: 344
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f37295e6d1e68940800000000000000
+      internalID: 5298170324738798580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_14
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 505
+        width: 351
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d70ebb4f5dbf080800000000000000
+      internalID: -9152486570599613031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_15
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 507
+        width: 346
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a4415ce816b67f0800000000000000
+      internalID: -618293258013619576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_16
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 507
+        width: 346
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc663f74dc478b210800000000000000
+      internalID: 1348956513421715151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_17
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 504
+        width: 282
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1a9c253e6e390f0800000000000000
+      internalID: -1111290819009469960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 336
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c460567b9d2de60800000000000000
+      internalID: 7985684470978464866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_19
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 336
+        width: 324
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3725a984860200bf0800000000000000
+      internalID: -360252337922878861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_20
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 336
+        width: 315
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47992e1df927f5a0800000000000000
+      internalID: -6487670571094403250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_21
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 336
+        width: 302
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51ceb4f9ea5370e0800000000000000
+      internalID: -2273373426011946662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_22
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 336
+        width: 291
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637963c78c2133a30800000000000000
+      internalID: 4193716330298775350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_23
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 336
+        width: 282
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b255d9520307a60800000000000000
+      internalID: 7669683103523482524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 179
+        width: 336
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3477fddf8b0b660800000000000000
+      internalID: 7399617588285096873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_25
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 179
+        width: 344
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3260ddb5f9ee3e180800000000000000
+      internalID: -9087157254895106525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_26
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 179
+        width: 350
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c0aff3ed51a0d00800000000000000
+      internalID: 939587516560444477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_27
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 179
+        width: 347
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c89ddd053fd53940800000000000000
+      internalID: 5275367957493291206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_28
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 179
+        width: 345
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95b62f25c252f880800000000000000
+      internalID: -8578703333334272610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_29
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 179
+        width: 282
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068f01f0865033c90800000000000000
+      internalID: -7191398235493042080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 349
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4366e82c9156190800000000000000
+      internalID: -7969935642158811987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_31
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 344
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2745a9ede3d00c0800000000000000
+      internalID: -4607957717937261853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_32
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 0
+        width: 349
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e623b064b47a1330800000000000000
+      internalID: 3682383963394090722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_33
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 0
+        width: 344
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea67fe18453345a0800000000000000
+      internalID: -6538323650138379549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_34
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 0
+        width: 346
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b190860024311b0800000000000000
+      internalID: -5687129334925944023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET SHIP_35
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 0
+        width: 282
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3d79f55f26e4920800000000000000
+      internalID: 2976425209748771815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 83e845c9c2135d84eb395c6a73caf8bb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":336.0,"y":168.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SPRITE SHEET SHIP_0: -1389410457773067589
+      SPRITE SHEET SHIP_1: -1974486002280790322
+      SPRITE SHEET SHIP_10: 4538654429603054613
+      SPRITE SHEET SHIP_11: 5019065877059353660
+      SPRITE SHEET SHIP_12: -6436188256685410072
+      SPRITE SHEET SHIP_13: 5298170324738798580
+      SPRITE SHEET SHIP_14: -9152486570599613031
+      SPRITE SHEET SHIP_15: -618293258013619576
+      SPRITE SHEET SHIP_16: 1348956513421715151
+      SPRITE SHEET SHIP_17: -1111290819009469960
+      SPRITE SHEET SHIP_18: 7985684470978464866
+      SPRITE SHEET SHIP_19: -360252337922878861
+      SPRITE SHEET SHIP_2: 8946821118214883415
+      SPRITE SHEET SHIP_20: -6487670571094403250
+      SPRITE SHEET SHIP_21: -2273373426011946662
+      SPRITE SHEET SHIP_22: 4193716330298775350
+      SPRITE SHEET SHIP_23: 7669683103523482524
+      SPRITE SHEET SHIP_24: 7399617588285096873
+      SPRITE SHEET SHIP_25: -9087157254895106525
+      SPRITE SHEET SHIP_26: 939587516560444477
+      SPRITE SHEET SHIP_27: 5275367957493291206
+      SPRITE SHEET SHIP_28: -8578703333334272610
+      SPRITE SHEET SHIP_29: -7191398235493042080
+      SPRITE SHEET SHIP_3: -8615428750184965128
+      SPRITE SHEET SHIP_30: -7969935642158811987
+      SPRITE SHEET SHIP_31: -4607957717937261853
+      SPRITE SHEET SHIP_32: 3682383963394090722
+      SPRITE SHEET SHIP_33: -6538323650138379549
+      SPRITE SHEET SHIP_34: -5687129334925944023
+      SPRITE SHEET SHIP_35: 2976425209748771815
+      SPRITE SHEET SHIP_4: 150287691098547963
+      SPRITE SHEET SHIP_5: 8138031609718993291
+      SPRITE SHEET SHIP_6: 7227418615594487439
+      SPRITE SHEET SHIP_7: -5331831975165329870
+      SPRITE SHEET SHIP_8: 6920618623435671390
+      SPRITE SHEET SHIP_9: -7260836993647748624
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

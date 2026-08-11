@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 76cb62a0c13cbb64b8eb9c173b03ab1c
+NativeFormatImporter:
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/Futoro_SineWave.mat
+  uploadId: 469983

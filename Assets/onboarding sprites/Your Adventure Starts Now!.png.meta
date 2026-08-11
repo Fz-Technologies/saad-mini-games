@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: e7658208e972343a2a319219f2c9e30e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4362928781944923546
+    second: Your Adventure Starts Now!_0
+  - first:
+      213: -6934091239503498357
+    second: Your Adventure Starts Now!_1
+  - first:
+      213: -3757087613351989568
+    second: Your Adventure Starts Now!_2
+  - first:
+      213: -9216125168761303433
+    second: Your Adventure Starts Now!_3
+  - first:
+      213: 3624832586681423118
+    second: Your Adventure Starts Now!_4
+  - first:
+      213: -6322254142629965411
+    second: Your Adventure Starts Now!_5
+  - first:
+      213: 8065682609168384499
+    second: Your Adventure Starts Now!_6
+  - first:
+      213: -3337231254930472271
+    second: Your Adventure Starts Now!_7
+  - first:
+      213: -7141463234615424148
+    second: Your Adventure Starts Now!_8
+  - first:
+      213: -5066698892696450988
+    second: Your Adventure Starts Now!_9
+  - first:
+      213: -3315407318212595472
+    second: Your Adventure Starts Now!_10
+  - first:
+      213: 3560948309757308267
+    second: Your Adventure Starts Now!_11
+  - first:
+      213: -8734199067075993198
+    second: Your Adventure Starts Now!_12
+  - first:
+      213: -658763048255962767
+    second: Your Adventure Starts Now!_13
+  - first:
+      213: -1821141706562225212
+    second: Your Adventure Starts Now!_14
+  - first:
+      213: 8474564654067920793
+    second: Your Adventure Starts Now!_15
+  - first:
+      213: -9013712162370281557
+    second: Your Adventure Starts Now!_16
+  - first:
+      213: 6282236082900058081
+    second: Your Adventure Starts Now!_17
+  - first:
+      213: 7462380156694843098
+    second: Your Adventure Starts Now!_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 230
+        width: 106
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a58db7363c373c0800000000000000
+      internalID: -4362928781944923546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 230
+        width: 94
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83fe3d81c825cf90800000000000000
+      internalID: -6934091239503498357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 230
+        width: 108
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce6228b8b42cdbc0800000000000000
+      internalID: -3757087613351989568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_3
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 346
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e0276fcfeb91080800000000000000
+      internalID: -9216125168761303433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_4
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 230
+        width: 125
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05186b480efd4230800000000000000
+      internalID: 3624832586681423118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_5
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 230
+        width: 185
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d919cc0aa57d248a0800000000000000
+      internalID: -6322254142629965411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_6
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 346
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f10786699f0fef60800000000000000
+      internalID: 8065682609168384499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_7
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 114
+        width: 117
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2c984ead5cfa1d0800000000000000
+      internalID: -3337231254930472271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_8
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 230
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b4c34760d64ec90800000000000000
+      internalID: -7141463234615424148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_9
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 230
+        width: 78
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45886fc93387fa9b0800000000000000
+      internalID: -5066698892696450988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_10
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 114
+        width: 93
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f035302c9e4df1d0800000000000000
+      internalID: -3315407318212595472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_11
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dac9afe970b6130800000000000000
+      internalID: 3560948309757308267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 115
+        width: 90
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29123696934e9c680800000000000000
+      internalID: -8734199067075993198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 115
+        width: 106
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171cc857f7a9bd6f0800000000000000
+      internalID: -658763048255962767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_14
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 0
+        width: 100
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbb5b644410ab6e0800000000000000
+      internalID: -1821141706562225212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_15
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 115
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99facc717a3bb9570800000000000000
+      internalID: 8474564654067920793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_16
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 0
+        width: 151
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf1d468b8cd8e280800000000000000
+      internalID: -9013712162370281557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_17
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 115
+        width: 91
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef3664ce6cfe2750800000000000000
+      internalID: 6282236082900058081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Your Adventure Starts Now!_18
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 0
+        width: 26
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade48b21733bf8760800000000000000
+      internalID: 7462380156694843098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Your Adventure Starts Now!_0: -4362928781944923546
+      Your Adventure Starts Now!_1: -6934091239503498357
+      Your Adventure Starts Now!_10: -3315407318212595472
+      Your Adventure Starts Now!_11: 3560948309757308267
+      Your Adventure Starts Now!_12: -8734199067075993198
+      Your Adventure Starts Now!_13: -658763048255962767
+      Your Adventure Starts Now!_14: -1821141706562225212
+      Your Adventure Starts Now!_15: 8474564654067920793
+      Your Adventure Starts Now!_16: -9013712162370281557
+      Your Adventure Starts Now!_17: 6282236082900058081
+      Your Adventure Starts Now!_18: 7462380156694843098
+      Your Adventure Starts Now!_2: -3757087613351989568
+      Your Adventure Starts Now!_3: -9216125168761303433
+      Your Adventure Starts Now!_4: 3624832586681423118
+      Your Adventure Starts Now!_5: -6322254142629965411
+      Your Adventure Starts Now!_6: 8065682609168384499
+      Your Adventure Starts Now!_7: -3337231254930472271
+      Your Adventure Starts Now!_8: -7141463234615424148
+      Your Adventure Starts Now!_9: -5066698892696450988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

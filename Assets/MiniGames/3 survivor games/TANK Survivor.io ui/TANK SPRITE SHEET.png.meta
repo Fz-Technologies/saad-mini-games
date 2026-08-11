@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: af2ff945ffd6ad6499779f9eb0059fd3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4632339294310950267
+    second: TANK SPRITE SHEET_0
+  - first:
+      213: 23600582698477063
+    second: TANK SPRITE SHEET_1
+  - first:
+      213: 8683029674630935961
+    second: TANK SPRITE SHEET_2
+  - first:
+      213: -4867096409780399808
+    second: TANK SPRITE SHEET_3
+  - first:
+      213: -395173135655485436
+    second: TANK SPRITE SHEET_4
+  - first:
+      213: -3122914400568427052
+    second: TANK SPRITE SHEET_5
+  - first:
+      213: 495423046330768181
+    second: TANK SPRITE SHEET_6
+  - first:
+      213: 2352699268121675490
+    second: TANK SPRITE SHEET_7
+  - first:
+      213: -4256846653149881381
+    second: TANK SPRITE SHEET_8
+  - first:
+      213: -6898921118644187820
+    second: TANK SPRITE SHEET_9
+  - first:
+      213: -7705012331656763780
+    second: TANK SPRITE SHEET_10
+  - first:
+      213: 2410584193874517159
+    second: TANK SPRITE SHEET_11
+  - first:
+      213: -149615615728423909
+    second: TANK SPRITE SHEET_12
+  - first:
+      213: 3326857556794383742
+    second: TANK SPRITE SHEET_13
+  - first:
+      213: -4426662460556499063
+    second: TANK SPRITE SHEET_14
+  - first:
+      213: -5628890629598937776
+    second: TANK SPRITE SHEET_15
+  - first:
+      213: 2599569953636448004
+    second: TANK SPRITE SHEET_16
+  - first:
+      213: -5823865167378990389
+    second: TANK SPRITE SHEET_17
+  - first:
+      213: 3929663298975391308
+    second: TANK SPRITE SHEET_18
+  - first:
+      213: 3866157854228290660
+    second: TANK SPRITE SHEET_19
+  - first:
+      213: 5746346316095395552
+    second: TANK SPRITE SHEET_20
+  - first:
+      213: 5813538849907341052
+    second: TANK SPRITE SHEET_21
+  - first:
+      213: -605734322925080891
+    second: TANK SPRITE SHEET_22
+  - first:
+      213: -7636022805902272662
+    second: TANK SPRITE SHEET_23
+  - first:
+      213: 5144810628167530579
+    second: TANK SPRITE SHEET_24
+  - first:
+      213: 8653167129374887040
+    second: TANK SPRITE SHEET_25
+  - first:
+      213: 7653840679336141806
+    second: TANK SPRITE SHEET_26
+  - first:
+      213: 6450689387896191415
+    second: TANK SPRITE SHEET_27
+  - first:
+      213: -4024226610608906037
+    second: TANK SPRITE SHEET_28
+  - first:
+      213: -5782564055871730009
+    second: TANK SPRITE SHEET_29
+  - first:
+      213: -6717788559793568340
+    second: TANK SPRITE SHEET_30
+  - first:
+      213: 1584485902170740463
+    second: TANK SPRITE SHEET_31
+  - first:
+      213: -7750654849400812513
+    second: TANK SPRITE SHEET_32
+  - first:
+      213: 8650865513663770812
+    second: TANK SPRITE SHEET_33
+  - first:
+      213: -3806048112643017205
+    second: TANK SPRITE SHEET_34
+  - first:
+      213: 2498900834632698129
+    second: TANK SPRITE SHEET_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 746
+        width: 161
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a138b74ff96bfb0800000000000000
+      internalID: -4632339294310950267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 746
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7062c3cda98d35000800000000000000
+      internalID: 23600582698477063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_2
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 746
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9957d820c71508870800000000000000
+      internalID: 8683029674630935961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_3
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 746
+        width: 161
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041d57f2a99947cb0800000000000000
+      internalID: -4867096409780399808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_4
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 746
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4004a787020148af0800000000000000
+      internalID: -395173135655485436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_5
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 746
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddba2a06ed29a4d0800000000000000
+      internalID: -3122914400568427052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 596
+        width: 162
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b5612c2a810e600800000000000000
+      internalID: 495423046330768181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_7
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 596
+        width: 162
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6c6bbe48776a020800000000000000
+      internalID: 2352699268121675490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_8
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 596
+        width: 183
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbd0bfc584ace4c0800000000000000
+      internalID: -4256846653149881381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_9
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 596
+        width: 194
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45dc5cd6bcb1240a0800000000000000
+      internalID: -6898921118644187820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_10
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 596
+        width: 196
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7628957b1c421590800000000000000
+      internalID: -7705012331656763780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_11
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 596
+        width: 196
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acdf017d8d147120800000000000000
+      internalID: 2410584193874517159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 196
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ce7a3e3657cedf0800000000000000
+      internalID: -149615615728423909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 447
+        width: 199
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d9d0b425f5b2e20800000000000000
+      internalID: 3326857556794383742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_14
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 447
+        width: 201
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98729f112f55192c0800000000000000
+      internalID: -4426662460556499063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_15
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 447
+        width: 201
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dfa37abc922e1b0800000000000000
+      internalID: -5628890629598937776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_16
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 447
+        width: 199
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40777478917831420800000000000000
+      internalID: 2599569953636448004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_17
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 447
+        width: 195
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaba968c797d2fa0800000000000000
+      internalID: -5823865167378990389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 297
+        width: 196
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e515e33f7f88630800000000000000
+      internalID: 3929663298975391308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 297
+        width: 196
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c1ddaa51a57a530800000000000000
+      internalID: 3866157854228290660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_20
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 297
+        width: 193
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e69d3f678f1fbf40800000000000000
+      internalID: 5746346316095395552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_21
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 297
+        width: 160
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6f8a458c6dda050800000000000000
+      internalID: 5813538849907341052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_22
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 297
+        width: 160
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cee9c5b7dff797f0800000000000000
+      internalID: -605734322925080891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_23
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 297
+        width: 158
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67d96527b5670690800000000000000
+      internalID: -7636022805902272662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 148
+        width: 157
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3587498020a066740800000000000000
+      internalID: 5144810628167530579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_25
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 148
+        width: 158
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c0a7068a9361870800000000000000
+      internalID: 8653167129374887040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_26
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 148
+        width: 159
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3e34bcb87e73a60800000000000000
+      internalID: 7653840679336141806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_27
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 148
+        width: 159
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b93fe132d3758950800000000000000
+      internalID: 6450689387896191415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_28
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 148
+        width: 160
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc06bfa08331728c0800000000000000
+      internalID: -4024226610608906037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_29
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 148
+        width: 162
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aec2d6e0a430cfa0800000000000000
+      internalID: -5782564055871730009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_30
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca54251b5ee95c2a0800000000000000
+      internalID: -6717788559793568340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_31
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6508678893df510800000000000000
+      internalID: 1584485902170740463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_32
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c4eccaa74207490800000000000000
+      internalID: -7750654849400812513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_33
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb03b95b95c0e0870800000000000000
+      internalID: 8650865513663770812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_34
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06fdd728633e2bc0800000000000000
+      internalID: -3806048112643017205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TANK SPRITE SHEET_35
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1198531c111eda220800000000000000
+      internalID: 2498900834632698129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TANK SPRITE SHEET_0: -4632339294310950267
+      TANK SPRITE SHEET_1: 23600582698477063
+      TANK SPRITE SHEET_10: -7705012331656763780
+      TANK SPRITE SHEET_11: 2410584193874517159
+      TANK SPRITE SHEET_12: -149615615728423909
+      TANK SPRITE SHEET_13: 3326857556794383742
+      TANK SPRITE SHEET_14: -4426662460556499063
+      TANK SPRITE SHEET_15: -5628890629598937776
+      TANK SPRITE SHEET_16: 2599569953636448004
+      TANK SPRITE SHEET_17: -5823865167378990389
+      TANK SPRITE SHEET_18: 3929663298975391308
+      TANK SPRITE SHEET_19: 3866157854228290660
+      TANK SPRITE SHEET_2: 8683029674630935961
+      TANK SPRITE SHEET_20: 5746346316095395552
+      TANK SPRITE SHEET_21: 5813538849907341052
+      TANK SPRITE SHEET_22: -605734322925080891
+      TANK SPRITE SHEET_23: -7636022805902272662
+      TANK SPRITE SHEET_24: 5144810628167530579
+      TANK SPRITE SHEET_25: 8653167129374887040
+      TANK SPRITE SHEET_26: 7653840679336141806
+      TANK SPRITE SHEET_27: 6450689387896191415
+      TANK SPRITE SHEET_28: -4024226610608906037
+      TANK SPRITE SHEET_29: -5782564055871730009
+      TANK SPRITE SHEET_3: -4867096409780399808
+      TANK SPRITE SHEET_30: -6717788559793568340
+      TANK SPRITE SHEET_31: 1584485902170740463
+      TANK SPRITE SHEET_32: -7750654849400812513
+      TANK SPRITE SHEET_33: 8650865513663770812
+      TANK SPRITE SHEET_34: -3806048112643017205
+      TANK SPRITE SHEET_35: 2498900834632698129
+      TANK SPRITE SHEET_4: -395173135655485436
+      TANK SPRITE SHEET_5: -3122914400568427052
+      TANK SPRITE SHEET_6: 495423046330768181
+      TANK SPRITE SHEET_7: 2352699268121675490
+      TANK SPRITE SHEET_8: -4256846653149881381
+      TANK SPRITE SHEET_9: -6898921118644187820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

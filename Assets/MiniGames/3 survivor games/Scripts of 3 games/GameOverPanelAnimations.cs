@@ -1,0 +1,232 @@
+using UnityEngine;
+using UnityEngine.UI;
+using System.Collections;
+using System.Collections.Generic;
+
+namespace MiniGame_SurvivorGames
+{
+    /// <summary>
+    /// Adds slide-in animations to ALL elements in Game Over Panel for Survivor Games
+    /// Animates background, text, buttons, and all child elements
+    /// </summary>
+    public class GameOverPanelAnimations : MonoBehaviour
+    {
+        [Header("Animation Settings")]
+        public float panelFadeDuration = 0.3f;
+        public float elementSlideDuration = 0.4f;
+        public float elementSlideDistance = 1500f;
+        public AnimationCurve slideInCurve = AnimationCurve.EaseInOut(0, 0, 1, 1);
+        
+        [Header("Idle Animation")]
+        public bool enableIdleAnimation = true;
+        public float idleFloatAmount = 8f;
+        public float idleFloatSpeed = 1.2f;
+        
+        [Header("Exclusions")]
+        [Tooltip("GameObject names to exclude from animation (e.g., 'bg', 'Background')")]
+        public string[] excludedNames = new string[] { "bg" };
+        
+        private Image panelBackground;
+        private List<RectTransform> allElements = new List<RectTransform>();
+        private List<Vector3> originalPositions = new List<Vector3>();
+        private List<Vector3> originalScales = new List<Vector3>();
+        private bool isAnimating = false;
+        private bool hasStoredPositions = false;
+        
+        void OnEnable()
+        {
+            // Find references when panel becomes active
+            if (panelBackground == null)
+            {
+                panelBackground = GetComponent<Image>();
+            }
+            
+            // Find ALL child elements to animate (except excluded ones)
+            if (allElements.Count == 0)
+            {
+                foreach (Transform child in transform)
+                {
+                    // Skip excluded elements
+                    if (IsExcluded(child.name))
+                    {
+                        continue;
+                    }
+                    
+                    RectTransform rt = child.GetComponent<RectTransform>();
+                    if (rt != null)
+                    {
+                        allElements.Add(rt);
+                    }
+                }
+            }
+            
+            if (!hasStoredPositions)
+            {
+                StoreOriginalPositions();
+                hasStoredPositions = true;
+            }
+            
+            // Play animation when panel is enabled
+            StopAllCoroutines();
+            StartCoroutine(PlayShowAnimation());
+        }
+        
+        void StoreOriginalPositions()
+        {
+            originalPositions.Clear();
+            originalScales.Clear();
+            
+            foreach (RectTransform element in allElements)
+            {
+                originalPositions.Add(new Vector3(element.anchoredPosition.x, element.anchoredPosition.y, 0));
+                originalScales.Add(element.localScale);
+            }
+            
+            // Adjust slide distance based on canvas scale to ensure consistent animation
+            Canvas canvas = GetComponentInParent<Canvas>();
+            if (canvas != null && canvas.scaleFactor != 1.0f)
+            {
+                // Reduce slide distance proportionally to canvas scale
+                elementSlideDistance = elementSlideDistance / canvas.scaleFactor;
+            }
+        }
+        
+        void Update()
+        {
+            if (enableIdleAnimation && gameObject.activeSelf && !isAnimating && hasStoredPositions)
+            {
+                PlayIdleAnimation();
+            }
+        }
+        
+        void PlayIdleAnimation()
+        {
+            float time = Time.unscaledTime * idleFloatSpeed; // USE UNSCALED TIME
+            
+            for (int i = 0; i < allElements.Count; i++)
+            {
+                if (allElements[i] != null && i < originalPositions.Count)
+                {
+                    float phase = i * 0.3f;
+                    float offsetY = Mathf.Sin(time + phase) * idleFloatAmount;
+                    allElements[i].anchoredPosition = new Vector2(originalPositions[i].x, originalPositions[i].y + offsetY);
+                }
+            }
+        }
+        
+        IEnumerator PlayShowAnimation()
+        {
+            isAnimating = true;
+            
+            // Position all elements off-screen
+            for (int i = 0; i < allElements.Count; i++)
+            {
+                if (allElements[i] != null && i < originalPositions.Count)
+                {
+                    float direction = (i % 2 == 0) ? -1f : 1f;
+                    allElements[i].anchoredPosition = new Vector2(
+                        originalPositions[i].x + (elementSlideDistance * direction), 
+                        originalPositions[i].y
+                    );
+                    allElements[i].localScale = originalScales[i];
+                }
+            }
+            
+            // Start with panel invisible
+            if (panelBackground != null)
+            {
+                Color startColor = panelBackground.color;
+                startColor.a = 0f;
+                panelBackground.color = startColor;
+            }
+            
+            // Fade in background quickly - USE UNSCALED TIME
+            float elapsed = 0f;
+            while (elapsed < panelFadeDuration * 0.5f)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                float t = elapsed / (panelFadeDuration * 0.5f);
+                if (panelBackground != null)
+                {
+                    Color newColor = panelBackground.color;
+                    newColor.a = t;
+                    panelBackground.color = newColor;
+                }
+                yield return null;
+            }
+            
+            // Ensure background is fully visible
+            if (panelBackground != null)
+            {
+                Color finalColor = panelBackground.color;
+                finalColor.a = 1f;
+                panelBackground.color = finalColor;
+            }
+            
+            // Slide in all elements with staggered timing
+            for (int i = 0; i < allElements.Count; i++)
+            {
+                if (allElements[i] != null && i < originalPositions.Count)
+                {
+                    float delay = i * 0.05f;
+                    bool fromLeft = (i % 2 == 0);
+                    StartCoroutine(SlideInElement(allElements[i], originalPositions[i], originalScales[i], delay, fromLeft));
+                }
+            }
+            
+            // Wait for longest animation to complete - USE UNSCALED TIME
+            yield return new WaitForSecondsRealtime(elementSlideDuration + (allElements.Count * 0.05f));
+            
+            isAnimating = false;
+        }
+        
+        IEnumerator SlideInElement(RectTransform element, Vector3 targetPos, Vector3 targetScale, float delay, bool fromLeft)
+        {
+            yield return new WaitForSecondsRealtime(delay);
+            
+            float direction = fromLeft ? -1f : 1f;
+            Vector3 startPos = targetPos + new Vector3(elementSlideDistance * direction, 0, 0);
+            element.anchoredPosition = startPos;
+            element.localScale = targetScale;
+            
+            float elapsed = 0f;
+            while (elapsed < elementSlideDuration)
+            {
+                elapsed += Time.unscaledDeltaTime; // USE UNSCALED TIME for animations when timeScale = 0
+                float t = slideInCurve.Evaluate(elapsed / elementSlideDuration);
+                
+                float bounce = 0f;
+                if (t > 0.9f)
+                {
+                    bounce = Mathf.Sin((t - 0.9f) * Mathf.PI * 10f) * 8f * (1f - t);
+                }
+                
+                Vector3 pos = Vector3.Lerp(startPos, targetPos, t);
+                pos.x += bounce * direction;
+                element.anchoredPosition = pos;
+                
+                yield return null;
+            }
+            
+            element.anchoredPosition = targetPos;
+            element.localScale = targetScale;
+        }
+        
+        /// <summary>
+        /// Check if an element name is in the excluded list
+        /// </summary>
+        private bool IsExcluded(string elementName)
+        {
+            if (excludedNames == null || excludedNames.Length == 0)
+                return false;
+            
+            foreach (string excluded in excludedNames)
+            {
+                if (elementName.Equals(excluded, System.StringComparison.OrdinalIgnoreCase))
+                    return true;
+            }
+            
+            return false;
+        }
+    }
+}

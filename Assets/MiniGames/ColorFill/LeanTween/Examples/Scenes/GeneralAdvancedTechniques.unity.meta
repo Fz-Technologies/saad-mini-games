@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d94e37b0c01a8164c9efad60000df3e6
+timeCreated: 1461066353
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scenes/GeneralAdvancedTechniques.unity
+  uploadId: 469983

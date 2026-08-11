@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0f06f12f7e954f34ea05a86878a257aa
+timeCreated: 1476543857
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/TestingRotate.unity
+  uploadId: 469983

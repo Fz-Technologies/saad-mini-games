@@ -1,0 +1,2275 @@
+fileFormatVersion: 2
+guid: 95d2fdd1678a2264b9890c3b2d50584a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1577803503355288185
+    second: RED_0
+  - first:
+      213: 6822868009456309881
+    second: RED_1
+  - first:
+      213: 8445986984160389037
+    second: RED_2
+  - first:
+      213: -3583957869776594160
+    second: RED_3
+  - first:
+      213: -324263359424769772
+    second: RED_4
+  - first:
+      213: -5612488622776019524
+    second: RED_5
+  - first:
+      213: -8697286693121200390
+    second: RED_6
+  - first:
+      213: -3069899073069224510
+    second: RED_7
+  - first:
+      213: 3461933377876540645
+    second: RED_8
+  - first:
+      213: -6154644945705070613
+    second: RED_9
+  - first:
+      213: 7031057213652692607
+    second: RED_10
+  - first:
+      213: -5303326076435795602
+    second: RED_11
+  - first:
+      213: 4244801007586829338
+    second: RED_12
+  - first:
+      213: -8577366392281522624
+    second: RED_13
+  - first:
+      213: 7180545745428502143
+    second: RED_14
+  - first:
+      213: 6661025477612114006
+    second: RED_15
+  - first:
+      213: 3974855905375627827
+    second: RED_16
+  - first:
+      213: -2192081828821022141
+    second: RED_17
+  - first:
+      213: 7773513460284521676
+    second: RED_18
+  - first:
+      213: 5186132464100716038
+    second: RED_19
+  - first:
+      213: -92593135759690196
+    second: RED_20
+  - first:
+      213: -479061318508280835
+    second: RED_21
+  - first:
+      213: 5665447976184957745
+    second: RED_22
+  - first:
+      213: -3579056223319381813
+    second: RED_23
+  - first:
+      213: 56861588173385609
+    second: RED_24
+  - first:
+      213: -3037484674312684920
+    second: RED_25
+  - first:
+      213: -5991662926169382096
+    second: RED_26
+  - first:
+      213: 7539739721324063086
+    second: RED_27
+  - first:
+      213: -3046805531471326731
+    second: RED_28
+  - first:
+      213: -6494589564487321893
+    second: RED_29
+  - first:
+      213: -4450856378915039846
+    second: RED_30
+  - first:
+      213: -160775570292595643
+    second: RED_31
+  - first:
+      213: 7943758258897023326
+    second: RED_32
+  - first:
+      213: -4852735308240645920
+    second: RED_33
+  - first:
+      213: 1410605930328945180
+    second: RED_34
+  - first:
+      213: -50402141223834788
+    second: RED_35
+  - first:
+      213: -7553540856575615154
+    second: RED_36
+  - first:
+      213: 6955300369277697345
+    second: RED_37
+  - first:
+      213: 4164689443816400178
+    second: RED_38
+  - first:
+      213: 3616112897464807118
+    second: RED_39
+  - first:
+      213: -9203143712297154538
+    second: RED_40
+  - first:
+      213: -440611110177846839
+    second: RED_41
+  - first:
+      213: -1965025323141544781
+    second: RED_42
+  - first:
+      213: 2670148630887989505
+    second: RED_43
+  - first:
+      213: 3096932543963554415
+    second: RED_44
+  - first:
+      213: -7288651002352863149
+    second: RED_45
+  - first:
+      213: 3224223364954127184
+    second: RED_46
+  - first:
+      213: 2615960811641754574
+    second: RED_47
+  - first:
+      213: -3756822065137495451
+    second: RED_48
+  - first:
+      213: -4108454527772846868
+    second: RED_49
+  - first:
+      213: -7994125437374191336
+    second: RED_50
+  - first:
+      213: -1425984461863017967
+    second: RED_51
+  - first:
+      213: -5436938432536403528
+    second: RED_52
+  - first:
+      213: -3913854319123941859
+    second: RED_53
+  - first:
+      213: 1679576854915264227
+    second: RED_54
+  - first:
+      213: 1449136980851238883
+    second: RED_55
+  - first:
+      213: -8493067258560637644
+    second: RED_56
+  - first:
+      213: -2033598981899950719
+    second: RED_57
+  - first:
+      213: 3681784323929593130
+    second: RED_58
+  - first:
+      213: 203308079621176053
+    second: RED_59
+  - first:
+      213: 7791992330681699055
+    second: RED_60
+  - first:
+      213: -1589422776969435742
+    second: RED_61
+  - first:
+      213: -2519030689463301802
+    second: RED_62
+  - first:
+      213: -1491566874517901290
+    second: RED_63
+  - first:
+      213: -3167430610892768284
+    second: RED_64
+  - first:
+      213: 171473160709980209
+    second: RED_65
+  - first:
+      213: -6563597623074676655
+    second: RED_66
+  - first:
+      213: -6453653985813439876
+    second: RED_67
+  - first:
+      213: -673052701926419196
+    second: RED_68
+  - first:
+      213: 3683779794443384616
+    second: RED_69
+  - first:
+      213: -1617959225632229110
+    second: RED_70
+  - first:
+      213: 8303119860763768931
+    second: RED_71
+  - first:
+      213: 2755879829446260189
+    second: RED_72
+  - first:
+      213: 1835280507681442324
+    second: RED_73
+  - first:
+      213: -6933560051388915053
+    second: RED_74
+  - first:
+      213: -2311972795070931396
+    second: RED_75
+  - first:
+      213: 4808522238064660126
+    second: RED_76
+  - first:
+      213: 5849090179684008807
+    second: RED_77
+  - first:
+      213: 2051538119734334771
+    second: RED_78
+  - first:
+      213: 1870236357427461562
+    second: RED_79
+  - first:
+      213: 6762675385073770073
+    second: RED_80
+  - first:
+      213: 6504295617051480314
+    second: RED_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RED_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 564
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97adbde3deb75e510800000000000000
+      internalID: 1577803503355288185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 564
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97615053e42bfae50800000000000000
+      internalID: 6822868009456309881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 564
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7e370d96c263570800000000000000
+      internalID: 8445986984160389037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 564
+        width: 91
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b100a5e49334ec0800000000000000
+      internalID: -3583957869776594160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_4
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 563
+        width: 92
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411dfcf413cff7bf0800000000000000
+      internalID: -324263359424769772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_5
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 560
+        width: 100
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb59385755f6c12b0800000000000000
+      internalID: -5612488622776019524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 452
+        width: 98
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe67c235d70d4780800000000000000
+      internalID: -8697286693121200390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_7
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 452
+        width: 100
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd686dde078565d0800000000000000
+      internalID: -3069899073069224510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec3668a0124b0030800000000000000
+      internalID: 3461933377876540645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_9
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 448
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8894d70f469aa0800000000000000
+      internalID: -6154644945705070613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 448
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e673f9845539160800000000000000
+      internalID: 7031057213652692607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 446
+        width: 110
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e617afd180dc666b0800000000000000
+      internalID: -5303326076435795602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 445
+        width: 112
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14ee67c60098ea30800000000000000
+      internalID: 4244801007586829338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_13
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 482
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e9fa706b217f880800000000000000
+      internalID: -8577366392281522624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_14
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 481
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7655b1bf4c66a360800000000000000
+      internalID: 7180545745428502143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 473
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65095e85167b07c50800000000000000
+      internalID: 6661025477612114006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_16
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a2741e266892730800000000000000
+      internalID: 3974855905375627827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 110
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ac88ad0392491e0800000000000000
+      internalID: -2192081828821022141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_18
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 335
+        width: 113
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccf9f86e4111eb60800000000000000
+      internalID: 7773513460284521676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_19
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 415
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e28d0bff7d8f740800000000000000
+      internalID: 5186132464100716038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_20
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 331
+        width: 103
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26776a980b07bef0800000000000000
+      internalID: -92593135759690196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_21
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 417
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df30facd4480a59f0800000000000000
+      internalID: -479061318508280835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_22
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 333
+        width: 97
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bc5f1eae6bf9e40800000000000000
+      internalID: 5665447976184957745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_23
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 333
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8a5e9d353a45ec0800000000000000
+      internalID: -3579056223319381813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_24
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 333
+        width: 102
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f607c20530ac000800000000000000
+      internalID: 56861588173385609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 368
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a36e038cfa8d5d0800000000000000
+      internalID: -3037484674312684920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_26
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 367
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033ebc7505659dca0800000000000000
+      internalID: -5991662926169382096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_27
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 366
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e696c6c445982a860800000000000000
+      internalID: 7539739721324063086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_28
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1d4f4038297b5d0800000000000000
+      internalID: -3046805531471326731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 351
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd636ce63359ed5a0800000000000000
+      internalID: -6494589564487321893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_30
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95dc7c74b16b32c0800000000000000
+      internalID: -4450856378915039846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_31
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544262c787fc4cdf0800000000000000
+      internalID: -160775570292595643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_32
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51f1237c06ed3e60800000000000000
+      internalID: 7943758258897023326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_33
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 80
+        width: 162
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e01253b2fe97acb0800000000000000
+      internalID: -4852735308240645920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_34
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 332
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12f053be9a739310800000000000000
+      internalID: 1410605930328945180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_35
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b2f64058fec4ff0800000000000000
+      internalID: -50402141223834788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f196f7c9e6c2790800000000000000
+      internalID: -7553540856575615154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 221
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db0f8c5d0368060800000000000000
+      internalID: 6955300369277697345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_38
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 219
+        width: 106
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235ee72dbf2fbc930800000000000000
+      internalID: 4164689443816400178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_39
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 218
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece291175830f2230800000000000000
+      internalID: 3616112897464807118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_40
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 80
+        width: 163
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61888a3dd8dd74080800000000000000
+      internalID: -9203143712297154538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_41
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 218
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c942cd9782a2e9f0800000000000000
+      internalID: -440611110177846839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_42
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 272
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4408731e3dab4e0800000000000000
+      internalID: -1965025323141544781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 94
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101039168064e0520800000000000000
+      internalID: 2670148630887989505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_44
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 79
+        width: 156
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f626b409db38afa20800000000000000
+      internalID: 3096932543963554415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_45
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 79
+        width: 144
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35876f0c78289da90800000000000000
+      internalID: -7288651002352863149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 80
+        width: 142
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bfa98511ebebc20800000000000000
+      internalID: 3224223364954127184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_47
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 163
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3df3c8f72cd4420800000000000000
+      internalID: 2615960811641754574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562512b7c361ddbc0800000000000000
+      internalID: -3756822065137495451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 11
+        width: 43
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce41140ef56dbf6c0800000000000000
+      internalID: -4108454527772846868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_50
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 74
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819a567f4492f0190800000000000000
+      internalID: -7994125437374191336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 51
+        width: 79
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112ad67efa2e53ce0800000000000000
+      internalID: -1425984461863017967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_52
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 11
+        width: 43
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1affe3d4d1c84b0800000000000000
+      internalID: -5436938432536403528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_53
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 74
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d163df5bb323fa9c0800000000000000
+      internalID: -3913854319123941859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_54
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 53
+        width: 78
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee2132304e0f4710800000000000000
+      internalID: 1679576854915264227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_55
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 15
+        width: 54
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7258ef76e5c1410800000000000000
+      internalID: 1449136980851238883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_56
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 76
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4351ef79350922a80800000000000000
+      internalID: -8493067258560637644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_57
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 53
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185e14c108437c3e0800000000000000
+      internalID: -2033598981899950719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_58
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 15
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25dc6fe553581330800000000000000
+      internalID: 3681784323929593130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_59
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 76
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa79c90f9b42d200800000000000000
+      internalID: 203308079621176053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_60
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 53
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feac9d2bdb7b22c60800000000000000
+      internalID: 7791992330681699055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_61
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 15
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a562dcc76c31f9e0800000000000000
+      internalID: -1589422776969435742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_62
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 77
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6598b303fea9a0dd0800000000000000
+      internalID: -2519030689463301802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_63
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 53
+        width: 73
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610fe9d84d3ec4be0800000000000000
+      internalID: -1491566874517901290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_64
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 14
+        width: 45
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebb90324a60b04d0800000000000000
+      internalID: -3167430610892768284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_65
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 78
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130c1a06ee1316200800000000000000
+      internalID: 171473160709980209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_66
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 54
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150290cbcba69e4a0800000000000000
+      internalID: -6563597623074676655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_67
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 51
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a5e4094e30076a0800000000000000
+      internalID: -6453653985813439876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_68
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 83
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4051f823226d8a6f0800000000000000
+      internalID: -673052701926419196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_69
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8273f8e943a6f1330800000000000000
+      internalID: 3683779794443384616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_70
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 51
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09ff1718aadb89e0800000000000000
+      internalID: -1617959225632229110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_71
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368b054858b9a3370800000000000000
+      internalID: 8303119860763768931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_72
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5fec58a1ade3620800000000000000
+      internalID: 2755879829446260189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_73
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a0d83e5e9387910800000000000000
+      internalID: 1835280507681442324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_74
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392ef1c6edb07cf90800000000000000
+      internalID: -6933560051388915053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_75
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 13
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e1e630ef83aefd0800000000000000
+      internalID: -2311972795070931396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_76
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 13
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e0966bf7d4bb240800000000000000
+      internalID: 4808522238064660126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7638a4357842c2150800000000000000
+      internalID: 5849090179684008807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_78
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 0
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33510f5ec07887c10800000000000000
+      internalID: 2051538119734334771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_79
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdfb72ee0a64f910800000000000000
+      internalID: 1870236357427461562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_80
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 0
+        width: 76
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e999abe69d9dd50800000000000000
+      internalID: 6762675385073770073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RED_81
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 4
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0db780766e34a50800000000000000
+      internalID: 6504295617051480314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RED_0: 1577803503355288185
+      RED_1: 6822868009456309881
+      RED_10: 7031057213652692607
+      RED_11: -5303326076435795602
+      RED_12: 4244801007586829338
+      RED_13: -8577366392281522624
+      RED_14: 7180545745428502143
+      RED_15: 6661025477612114006
+      RED_16: 3974855905375627827
+      RED_17: -2192081828821022141
+      RED_18: 7773513460284521676
+      RED_19: 5186132464100716038
+      RED_2: 8445986984160389037
+      RED_20: -92593135759690196
+      RED_21: -479061318508280835
+      RED_22: 5665447976184957745
+      RED_23: -3579056223319381813
+      RED_24: 56861588173385609
+      RED_25: -3037484674312684920
+      RED_26: -5991662926169382096
+      RED_27: 7539739721324063086
+      RED_28: -3046805531471326731
+      RED_29: -6494589564487321893
+      RED_3: -3583957869776594160
+      RED_30: -4450856378915039846
+      RED_31: -160775570292595643
+      RED_32: 7943758258897023326
+      RED_33: -4852735308240645920
+      RED_34: 1410605930328945180
+      RED_35: -50402141223834788
+      RED_36: -7553540856575615154
+      RED_37: 6955300369277697345
+      RED_38: 4164689443816400178
+      RED_39: 3616112897464807118
+      RED_4: -324263359424769772
+      RED_40: -9203143712297154538
+      RED_41: -440611110177846839
+      RED_42: -1965025323141544781
+      RED_43: 2670148630887989505
+      RED_44: 3096932543963554415
+      RED_45: -7288651002352863149
+      RED_46: 3224223364954127184
+      RED_47: 2615960811641754574
+      RED_48: -3756822065137495451
+      RED_49: -4108454527772846868
+      RED_5: -5612488622776019524
+      RED_50: -7994125437374191336
+      RED_51: -1425984461863017967
+      RED_52: -5436938432536403528
+      RED_53: -3913854319123941859
+      RED_54: 1679576854915264227
+      RED_55: 1449136980851238883
+      RED_56: -8493067258560637644
+      RED_57: -2033598981899950719
+      RED_58: 3681784323929593130
+      RED_59: 203308079621176053
+      RED_6: -8697286693121200390
+      RED_60: 7791992330681699055
+      RED_61: -1589422776969435742
+      RED_62: -2519030689463301802
+      RED_63: -1491566874517901290
+      RED_64: -3167430610892768284
+      RED_65: 171473160709980209
+      RED_66: -6563597623074676655
+      RED_67: -6453653985813439876
+      RED_68: -673052701926419196
+      RED_69: 3683779794443384616
+      RED_7: -3069899073069224510
+      RED_70: -1617959225632229110
+      RED_71: 8303119860763768931
+      RED_72: 2755879829446260189
+      RED_73: 1835280507681442324
+      RED_74: -6933560051388915053
+      RED_75: -2311972795070931396
+      RED_76: 4808522238064660126
+      RED_77: 5849090179684008807
+      RED_78: 2051538119734334771
+      RED_79: 1870236357427461562
+      RED_8: 3461933377876540645
+      RED_80: 6762675385073770073
+      RED_81: 6504295617051480314
+      RED_9: -6154644945705070613
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

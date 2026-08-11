@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7a6772dd4f007d74ea9e0b85fd3aaa08
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scripts/GeneralBasic.cs
+  uploadId: 469983

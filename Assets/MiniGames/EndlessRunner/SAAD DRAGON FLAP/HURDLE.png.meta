@@ -1,0 +1,594 @@
+fileFormatVersion: 2
+guid: 4ad41146c5091014bae73bfbe09f1410
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 726836418849205105
+    second: HURDLE_0
+  - first:
+      213: 7316625763360645575
+    second: HURDLE_1
+  - first:
+      213: -760568780264449987
+    second: HURDLE_2
+  - first:
+      213: 7087886612197474483
+    second: HURDLE_3
+  - first:
+      213: -8625205793554633904
+    second: HURDLE_4
+  - first:
+      213: -5987755127007735973
+    second: HURDLE_5
+  - first:
+      213: 3401630694409031982
+    second: HURDLE_6
+  - first:
+      213: -4562402152822080887
+    second: HURDLE_7
+  - first:
+      213: -4004808855933471792
+    second: HURDLE_8
+  - first:
+      213: 8032994344842864402
+    second: HURDLE_9
+  - first:
+      213: -298303272475843725
+    second: HURDLE_10
+  - first:
+      213: -2273450094635610658
+    second: HURDLE_11
+  - first:
+      213: 4723709142972467974
+    second: HURDLE_12
+  - first:
+      213: -3590249087059225005
+    second: HURDLE_13
+  - first:
+      213: -6231519509689827603
+    second: HURDLE_14
+  - first:
+      213: -7801621356943603243
+    second: HURDLE_15
+  - first:
+      213: -3915044668162267194
+    second: HURDLE_16
+  - first:
+      213: -2731286465373259911
+    second: HURDLE_17
+  - first:
+      213: 941286745713336500
+    second: HURDLE_18
+  - first:
+      213: -1457114121536440162
+    second: HURDLE_19
+  - first:
+      213: -4153024753767348732
+    second: HURDLE_20
+  - first:
+      213: -3912465852060151719
+    second: HURDLE_21
+  - first:
+      213: -7514845539629227146
+    second: HURDLE_22
+  - first:
+      213: -3842442525803600869
+    second: HURDLE_23
+  - first:
+      213: 2249973469859988325
+    second: HURDLE_24
+  - first:
+      213: 2144377683638424705
+    second: HURDLE_25
+  - first:
+      213: 1810444335662419155
+    second: HURDLE_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HURDLE_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2530
+        width: 284
+        height: 632
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17be25b3fdd361a00800000000000000
+      internalID: 726836418849205105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_1
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2530
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1259bdd50e98560800000000000000
+      internalID: 7316625763360645575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_2
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2530
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38d51959bae175f0800000000000000
+      internalID: -760568780264449987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_3
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2530
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b00740125b3d5260800000000000000
+      internalID: 7087886612197474483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1897
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05be880770d1d4880800000000000000
+      internalID: -8625205793554633904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_5
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1897
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f0eacbf6837eca0800000000000000
+      internalID: -5987755127007735973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_6
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1897
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21d05d0815053f20800000000000000
+      internalID: 3401630694409031982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_7
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1897
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98aff862a671fa0c0800000000000000
+      internalID: -4562402152822080887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1264
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d33fbc509f0c68c0800000000000000
+      internalID: -4004808855933471792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_9
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1264
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217a417cbcdea7f60800000000000000
+      internalID: 8032994344842864402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_10
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1264
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373adb011c63cdbf0800000000000000
+      internalID: -298303272475843725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_11
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1264
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd8aa62f251370e0800000000000000
+      internalID: -2273450094635610658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b8321307cfd8140800000000000000
+      internalID: 4723709142972467974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_13
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 631
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3561aae2a7fdc2ec0800000000000000
+      internalID: -3590249087059225005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_14
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 631
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee750e95023589a0800000000000000
+      internalID: -6231519509689827603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HURDLE_15
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 631
+        width: 284
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9864be5b21bb390800000000000000
+      internalID: -7801621356943603243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf359989ac71e65489dd212c67cd5793
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":284.0,"y":633.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HURDLE_0: 726836418849205105
+      HURDLE_1: 7316625763360645575
+      HURDLE_10: -298303272475843725
+      HURDLE_11: -2273450094635610658
+      HURDLE_12: 4723709142972467974
+      HURDLE_13: -3590249087059225005
+      HURDLE_14: -6231519509689827603
+      HURDLE_15: -7801621356943603243
+      HURDLE_2: -760568780264449987
+      HURDLE_3: 7087886612197474483
+      HURDLE_4: -8625205793554633904
+      HURDLE_5: -5987755127007735973
+      HURDLE_6: 3401630694409031982
+      HURDLE_7: -4562402152822080887
+      HURDLE_8: -4004808855933471792
+      HURDLE_9: 8032994344842864402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

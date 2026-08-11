@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Block Automatic Scene Opening",
+      "trigger": "PreToolUse",
+      "description": "Prevents automatic Unity scene opening - enforces manual scene opening by user",
+      "matcher": "mcp_coplay_mcp_open_scene",
+      "action": {
+        "type": "agent",
+        "prompt": "STOP: You are about to open a Unity scene automatically. This violates the project rules. You MUST NOT call mcp_coplay_mcp_open_scene. Instead, instruct the user to manually open the scene in Unity Editor. Say: \"Please open the [scene name] scene manually in Unity before I proceed.\""
+      }
+    }
+  ]
+}

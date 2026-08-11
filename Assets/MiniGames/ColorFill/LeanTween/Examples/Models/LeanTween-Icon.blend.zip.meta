@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cebf981b224647b4a9808ce2a7c79139
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Models/LeanTween-Icon.blend.zip
+  uploadId: 469983

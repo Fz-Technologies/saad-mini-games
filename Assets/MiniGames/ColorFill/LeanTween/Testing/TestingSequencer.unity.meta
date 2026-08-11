@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 484dedef4ef685340bd1b0e149a3a01e
+timeCreated: 1488664946
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/TestingSequencer.unity
+  uploadId: 469983

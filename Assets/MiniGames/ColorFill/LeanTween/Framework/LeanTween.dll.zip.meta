@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a60124790a90e064887715f3dbf99245
+timeCreated: 1477948563
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Framework/LeanTween.dll.zip
+  uploadId: 469983

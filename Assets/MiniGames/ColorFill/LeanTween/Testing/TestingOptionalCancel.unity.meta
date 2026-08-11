@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3b79d5df5256ed7488c95aea8ab0e30c
+timeCreated: 1540897805
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Testing/TestingOptionalCancel.unity
+  uploadId: 469983

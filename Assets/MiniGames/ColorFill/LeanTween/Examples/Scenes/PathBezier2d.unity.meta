@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ec0db9b878f20764c8057e437dd344f4
+timeCreated: 1493585933
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scenes/PathBezier2d.unity
+  uploadId: 469983

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3fbe1db668847cc4287360c24838acde
+timeCreated: 1488749437
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Prefabs/DustCloud.prefab
+  uploadId: 469983

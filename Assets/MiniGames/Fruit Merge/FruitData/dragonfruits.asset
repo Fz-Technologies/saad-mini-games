@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 001cee66149b271498e0ce1d54028551, type: 3}
+  m_Name: dragonfruits
+  m_EditorClassIdentifier: Assembly-CSharp::FruitMerge.FruitData
+  fruitName: dragonfruits
+  fruitSprite: {fileID: 21300000, guid: 8d97f5f3cf6c4ff459812dfbc904e0cc, type: 3}
+  fruitLevel: 8
+  radius: 0.5
+  scoreValue: 300
+  nextFruit: {fileID: 11400000, guid: 1350a584e7d2dcb41997effca7422057, type: 2}
+  fruitPrefab: {fileID: 8092293630593043769, guid: 12a4bc6f2e2b73541ad02645b0ce86a7, type: 3}
+  particleColor: {r: 1, g: 0.3, b: 0.6, a: 1}

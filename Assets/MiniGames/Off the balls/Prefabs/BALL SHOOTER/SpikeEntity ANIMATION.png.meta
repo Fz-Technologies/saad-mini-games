@@ -1,0 +1,1858 @@
+fileFormatVersion: 2
+guid: 4b7118d0fc9c973489e04c61f227a432
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2712403254927514944
+    second: LAVA BALL ANIMATION_0
+  - first:
+      213: 8274464572935853780
+    second: LAVA BALL ANIMATION_1
+  - first:
+      213: 493748032683910237
+    second: LAVA BALL ANIMATION_2
+  - first:
+      213: -6714103777727754382
+    second: LAVA BALL ANIMATION_3
+  - first:
+      213: 8670347378416258253
+    second: LAVA BALL ANIMATION_4
+  - first:
+      213: -1362812266683730342
+    second: LAVA BALL ANIMATION_5
+  - first:
+      213: 8190263786938377542
+    second: LAVA BALL ANIMATION_6
+  - first:
+      213: 4269429270221609197
+    second: LAVA BALL ANIMATION_7
+  - first:
+      213: -7866191355476460442
+    second: LAVA BALL ANIMATION_8
+  - first:
+      213: -2212574712854021411
+    second: LAVA BALL ANIMATION_9
+  - first:
+      213: 7168456706870196629
+    second: LAVA BALL ANIMATION_10
+  - first:
+      213: -1162941028635129599
+    second: LAVA BALL ANIMATION_11
+  - first:
+      213: -8486207304245632541
+    second: LAVA BALL ANIMATION_12
+  - first:
+      213: -7272522398536456511
+    second: LAVA BALL ANIMATION_13
+  - first:
+      213: 130526346306295526
+    second: LAVA BALL ANIMATION_14
+  - first:
+      213: -5159499963821932973
+    second: LAVA BALL ANIMATION_15
+  - first:
+      213: -5521257535785759132
+    second: LAVA BALL ANIMATION_16
+  - first:
+      213: 7738806924004503044
+    second: LAVA BALL ANIMATION_17
+  - first:
+      213: -8108375433819279805
+    second: LAVA BALL ANIMATION_18
+  - first:
+      213: -5168318814573326808
+    second: LAVA BALL ANIMATION_19
+  - first:
+      213: 4812912415414301779
+    second: LAVA BALL ANIMATION_20
+  - first:
+      213: 6856516535118429976
+    second: LAVA BALL ANIMATION_21
+  - first:
+      213: -4328727118585194701
+    second: LAVA BALL ANIMATION_22
+  - first:
+      213: 8907433398494630630
+    second: LAVA BALL ANIMATION_23
+  - first:
+      213: -574239299146716444
+    second: LAVA BALL ANIMATION_24
+  - first:
+      213: -6385064151643893025
+    second: LAVA BALL ANIMATION_25
+  - first:
+      213: 3713591063385523840
+    second: LAVA BALL ANIMATION_26
+  - first:
+      213: -8615799773498976530
+    second: LAVA BALL ANIMATION_27
+  - first:
+      213: 4822091730127565216
+    second: LAVA BALL ANIMATION_28
+  - first:
+      213: 29224778965977257
+    second: LAVA BALL ANIMATION_29
+  - first:
+      213: 3357661517520999221
+    second: LAVA BALL ANIMATION_30
+  - first:
+      213: -5369069362827893469
+    second: LAVA BALL ANIMATION_31
+  - first:
+      213: -6154920689253616050
+    second: LAVA BALL ANIMATION_32
+  - first:
+      213: 5187712212066579952
+    second: LAVA BALL ANIMATION_33
+  - first:
+      213: 9120147982033210392
+    second: LAVA BALL ANIMATION_34
+  - first:
+      213: 5448524141816758378
+    second: LAVA BALL ANIMATION_35
+  - first:
+      213: 476263013501667992
+    second: LAVA BALL ANIMATION_36
+  - first:
+      213: -4106938048134497075
+    second: LAVA BALL ANIMATION_37
+  - first:
+      213: 6629836138293185918
+    second: LAVA BALL ANIMATION_38
+  - first:
+      213: 3254395280203141585
+    second: LAVA BALL ANIMATION_39
+  - first:
+      213: 6862420915581810525
+    second: LAVA BALL ANIMATION_40
+  - first:
+      213: -5984017484826023953
+    second: LAVA BALL ANIMATION_41
+  - first:
+      213: 4972403003201754312
+    second: LAVA BALL ANIMATION_42
+  - first:
+      213: -433743323360559609
+    second: LAVA BALL ANIMATION_43
+  - first:
+      213: 2053623745543593414
+    second: LAVA BALL ANIMATION_44
+  - first:
+      213: 7690038592831666149
+    second: LAVA BALL ANIMATION_45
+  - first:
+      213: -1457210743864222361
+    second: LAVA BALL ANIMATION_46
+  - first:
+      213: 6683977319852563988
+    second: LAVA BALL ANIMATION_47
+  - first:
+      213: 5653391106659115086
+    second: LAVA BALL ANIMATION_48
+  - first:
+      213: 5312484358791886779
+    second: LAVA BALL ANIMATION_49
+  - first:
+      213: -8318544425314089111
+    second: LAVA BALL ANIMATION_50
+  - first:
+      213: 1195956161311175600
+    second: LAVA BALL ANIMATION_51
+  - first:
+      213: -650606443469589013
+    second: LAVA BALL ANIMATION_52
+  - first:
+      213: 233197249720645807
+    second: LAVA BALL ANIMATION_53
+  - first:
+      213: -6936844665530892940
+    second: LAVA BALL ANIMATION_54
+  - first:
+      213: -627095900598593053
+    second: LAVA BALL ANIMATION_55
+  - first:
+      213: 2124203167297568484
+    second: LAVA BALL ANIMATION_56
+  - first:
+      213: -2990505309761703390
+    second: LAVA BALL ANIMATION_57
+  - first:
+      213: -9139433607643298357
+    second: LAVA BALL ANIMATION_58
+  - first:
+      213: -7535667767093979745
+    second: LAVA BALL ANIMATION_59
+  - first:
+      213: 2084462461116476000
+    second: LAVA BALL ANIMATION_60
+  - first:
+      213: -6717526525789853771
+    second: LAVA BALL ANIMATION_61
+  - first:
+      213: 348735746744028011
+    second: LAVA BALL ANIMATION_62
+  - first:
+      213: 2475960625808433979
+    second: LAVA BALL ANIMATION_63
+  - first:
+      213: -6181620203329211903
+    second: LAVA BALL ANIMATION_64
+  - first:
+      213: 6203036367456435970
+    second: LAVA BALL ANIMATION_65
+  - first:
+      213: 6207390766864630878
+    second: LAVA BALL ANIMATION_66
+  - first:
+      213: -1497276685718784648
+    second: LAVA BALL ANIMATION_67
+  - first:
+      213: 4481979980405269119
+    second: LAVA BALL ANIMATION_68
+  - first:
+      213: -6785066600934947598
+    second: LAVA BALL ANIMATION_69
+  - first:
+      213: 8192873441775183220
+    second: LAVA BALL ANIMATION_70
+  - first:
+      213: -7016589930221140344
+    second: LAVA BALL ANIMATION_71
+  - first:
+      213: 6153274144204660836
+    second: LAVA BALL ANIMATION_72
+  - first:
+      213: 5602937547405708570
+    second: LAVA BALL ANIMATION_73
+  - first:
+      213: 7296607463031563264
+    second: LAVA BALL ANIMATION_74
+  - first:
+      213: 679588431928654194
+    second: LAVA BALL ANIMATION_75
+  - first:
+      213: -6798889878817317085
+    second: LAVA BALL ANIMATION_76
+  - first:
+      213: -499627700563922568
+    second: LAVA BALL ANIMATION_77
+  - first:
+      213: 1431321797068086184
+    second: LAVA BALL ANIMATION_78
+  - first:
+      213: -5158587236321016503
+    second: LAVA BALL ANIMATION_79
+  - first:
+      213: 7030978636401766045
+    second: LAVA BALL ANIMATION_80
+  - first:
+      213: 11471389933893028
+    second: LAVA BALL ANIMATION_81
+  - first:
+      213: -6077124239608652408
+    second: LAVA BALL ANIMATION_82
+  - first:
+      213: -7077376693497792837
+    second: LAVA BALL ANIMATION_83
+  - first:
+      213: 6457436022197924484
+    second: LAVA BALL ANIMATION_84
+  - first:
+      213: -6151124412593049669
+    second: LAVA BALL ANIMATION_85
+  - first:
+      213: -3276050241954698183
+    second: LAVA BALL ANIMATION_86
+  - first:
+      213: 5485779581442545235
+    second: LAVA BALL ANIMATION_87
+  - first:
+      213: 461530733583523191
+    second: LAVA BALL ANIMATION_88
+  - first:
+      213: 6296934468115086028
+    second: LAVA BALL ANIMATION_89
+  - first:
+      213: -2170437365918696696
+    second: LAVA BALL ANIMATION_90
+  - first:
+      213: 5238805374020332974
+    second: LAVA BALL ANIMATION_91
+  - first:
+      213: 547760601246141949
+    second: LAVA BALL ANIMATION_92
+  - first:
+      213: 2049616393855535528
+    second: LAVA BALL ANIMATION_93
+  - first:
+      213: -5923914416499645551
+    second: LAVA BALL ANIMATION_94
+  - first:
+      213: 1894445890179400262
+    second: LAVA BALL ANIMATION_95
+  - first:
+      213: -2719574382559667632
+    second: LAVA BALL ANIMATION_96
+  - first:
+      213: -1241028394404296477
+    second: LAVA BALL ANIMATION_97
+  - first:
+      213: 272240191431838486
+    second: LAVA BALL ANIMATION_98
+  - first:
+      213: -6284870829216946274
+    second: LAVA BALL ANIMATION_99
+  - first:
+      213: 2558803987896114301
+    second: LAVA BALL ANIMATION_100
+  - first:
+      213: 7846744814019922175
+    second: LAVA BALL ANIMATION_101
+  - first:
+      213: -4069471677311180544
+    second: LAVA BALL ANIMATION_102
+  - first:
+      213: 7637450130651694010
+    second: LAVA BALL ANIMATION_103
+  - first:
+      213: -2556383707744603794
+    second: LAVA BALL ANIMATION_104
+  - first:
+      213: -9045330538119790605
+    second: LAVA BALL ANIMATION_105
+  - first:
+      213: 7475801100691331707
+    second: LAVA BALL ANIMATION_106
+  - first:
+      213: 4055926261444859752
+    second: LAVA BALL ANIMATION_107
+  - first:
+      213: 6846674657397464464
+    second: LAVA BALL ANIMATION_108
+  - first:
+      213: 5286688321474431278
+    second: LAVA BALL ANIMATION_109
+  - first:
+      213: 8508693701325050050
+    second: LAVA BALL ANIMATION_110
+  - first:
+      213: -383839622978496075
+    second: LAVA BALL ANIMATION_111
+  - first:
+      213: -4696204922395448472
+    second: LAVA BALL ANIMATION_112
+  - first:
+      213: 1014108957495927302
+    second: LAVA BALL ANIMATION_113
+  - first:
+      213: -5225230635131999629
+    second: LAVA BALL ANIMATION_114
+  - first:
+      213: 1234731235061013646
+    second: LAVA BALL ANIMATION_115
+  - first:
+      213: -4298681102756326955
+    second: LAVA BALL ANIMATION_116
+  - first:
+      213: 5622930476508539786
+    second: LAVA BALL ANIMATION_117
+  - first:
+      213: 3880806029923698753
+    second: LAVA BALL ANIMATION_118
+  - first:
+      213: -5512372073247166891
+    second: LAVA BALL ANIMATION_119
+  - first:
+      213: 1356334360279913142
+    second: LAVA BALL ANIMATION_120
+  - first:
+      213: 3085443452472769610
+    second: LAVA BALL ANIMATION_121
+  - first:
+      213: -8725654976652170616
+    second: LAVA BALL ANIMATION_122
+  - first:
+      213: 146496763479549465
+    second: LAVA BALL ANIMATION_123
+  - first:
+      213: 5362284779571723801
+    second: LAVA BALL ANIMATION_124
+  - first:
+      213: -1375348031111489219
+    second: LAVA BALL ANIMATION_125
+  - first:
+      213: 822232443210509195
+    second: LAVA BALL ANIMATION_126
+  - first:
+      213: 6014921930695130568
+    second: LAVA BALL ANIMATION_127
+  - first:
+      213: -7248926103224567113
+    second: LAVA BALL ANIMATION_128
+  - first:
+      213: -5248790758777545128
+    second: LAVA BALL ANIMATION_129
+  - first:
+      213: -2953926143420865927
+    second: LAVA BALL ANIMATION_130
+  - first:
+      213: -6434459518576757289
+    second: LAVA BALL ANIMATION_131
+  - first:
+      213: -6163794898786637788
+    second: LAVA BALL ANIMATION_132
+  - first:
+      213: -5634928893575150575
+    second: LAVA BALL ANIMATION_133
+  - first:
+      213: -5601692622458651036
+    second: LAVA BALL ANIMATION_134
+  - first:
+      213: 6792887796516572943
+    second: LAVA BALL ANIMATION_135
+  - first:
+      213: 6963637437707129545
+    second: LAVA BALL ANIMATION_136
+  - first:
+      213: 4969651539073169731
+    second: LAVA BALL ANIMATION_137
+  - first:
+      213: 6121410484603198622
+    second: LAVA BALL ANIMATION_138
+  - first:
+      213: 5821033546389192064
+    second: LAVA BALL ANIMATION_139
+  - first:
+      213: 1286897570183781956
+    second: LAVA BALL ANIMATION_140
+  - first:
+      213: -1620630476633058434
+    second: LAVA BALL ANIMATION_141
+  - first:
+      213: -6785073323097561025
+    second: LAVA BALL ANIMATION_142
+  - first:
+      213: 2153095959480728288
+    second: LAVA BALL ANIMATION_143
+  - first:
+      213: 4549691129161383928
+    second: LAVA BALL ANIMATION_144
+  - first:
+      213: -7497083399238392290
+    second: LAVA BALL ANIMATION_145
+  - first:
+      213: -4309260151940148875
+    second: LAVA BALL ANIMATION_146
+  - first:
+      213: -7530437069709911099
+    second: LAVA BALL ANIMATION_147
+  - first:
+      213: -6784989407892830773
+    second: LAVA BALL ANIMATION_148
+  - first:
+      213: 4044213184346140119
+    second: LAVA BALL ANIMATION_149
+  - first:
+      213: 5685397112711086221
+    second: LAVA BALL ANIMATION_150
+  - first:
+      213: 1306837794871365825
+    second: LAVA BALL ANIMATION_151
+  - first:
+      213: -4057010459780677839
+    second: LAVA BALL ANIMATION_152
+  - first:
+      213: 7655770441878981907
+    second: LAVA BALL ANIMATION_153
+  - first:
+      213: 6980387067635104270
+    second: LAVA BALL ANIMATION_154
+  - first:
+      213: 1443418871331288455
+    second: LAVA BALL ANIMATION_155
+  - first:
+      213: 2944152041606159566
+    second: LAVA BALL ANIMATION_156
+  - first:
+      213: 1619473045526420848
+    second: LAVA BALL ANIMATION_157
+  - first:
+      213: -2899992776157380663
+    second: LAVA BALL ANIMATION_158
+  - first:
+      213: -8644526454314010415
+    second: LAVA BALL ANIMATION_159
+  - first:
+      213: -7065229569102993580
+    second: LAVA BALL ANIMATION_160
+  - first:
+      213: 221427697247483685
+    second: LAVA BALL ANIMATION_161
+  - first:
+      213: -4657997123750053650
+    second: LAVA BALL ANIMATION_162
+  - first:
+      213: -4610287759532043513
+    second: LAVA BALL ANIMATION_163
+  - first:
+      213: -446136362818723896
+    second: LAVA BALL ANIMATION_164
+  - first:
+      213: -3366026122261959884
+    second: LAVA BALL ANIMATION_165
+  - first:
+      213: -688445402080075135
+    second: LAVA BALL ANIMATION_166
+  - first:
+      213: -3109206625647383671
+    second: LAVA BALL ANIMATION_167
+  - first:
+      213: -4818551860392828023
+    second: LAVA BALL ANIMATION_168
+  - first:
+      213: -7866088107323278064
+    second: LAVA BALL ANIMATION_169
+  - first:
+      213: -843047929691832217
+    second: LAVA BALL ANIMATION_170
+  - first:
+      213: -7970348507882790466
+    second: LAVA BALL ANIMATION_171
+  - first:
+      213: 2060378986147686395
+    second: LAVA BALL ANIMATION_172
+  - first:
+      213: 1824733235432085837
+    second: LAVA BALL ANIMATION_173
+  - first:
+      213: 2769327476930675148
+    second: LAVA BALL ANIMATION_174
+  - first:
+      213: -6308710734885743572
+    second: LAVA BALL ANIMATION_175
+  - first:
+      213: -3314949570430233946
+    second: LAVA BALL ANIMATION_176
+  - first:
+      213: -5309655568413609690
+    second: LAVA BALL ANIMATION_177
+  - first:
+      213: -5174245283391363129
+    second: LAVA BALL ANIMATION_178
+  - first:
+      213: -4089776115182461360
+    second: LAVA BALL ANIMATION_179
+  - first:
+      213: 4335534561100428764
+    second: LAVA BALL ANIMATION_180
+  - first:
+      213: -1122585598893099024
+    second: LAVA BALL ANIMATION_181
+  - first:
+      213: 6698534108109621279
+    second: LAVA BALL ANIMATION_182
+  - first:
+      213: 1880131961207693988
+    second: LAVA BALL ANIMATION_183
+  - first:
+      213: -3585631797836604471
+    second: LAVA BALL ANIMATION_184
+  - first:
+      213: -4728488946517391993
+    second: LAVA BALL ANIMATION_185
+  - first:
+      213: -7706026584230939045
+    second: LAVA BALL ANIMATION_186
+  - first:
+      213: -2414014302709415307
+    second: LAVA BALL ANIMATION_187
+  - first:
+      213: -3724552457418381087
+    second: LAVA BALL ANIMATION_188
+  - first:
+      213: 6104050680934657242
+    second: LAVA BALL ANIMATION_189
+  - first:
+      213: 5389974659610901365
+    second: LAVA BALL ANIMATION_190
+  - first:
+      213: 7438291187070163486
+    second: LAVA BALL ANIMATION_191
+  - first:
+      213: 6946336221190145706
+    second: LAVA BALL ANIMATION_192
+  - first:
+      213: -3759601154800780405
+    second: LAVA BALL ANIMATION_193
+  - first:
+      213: 8039589547983280527
+    second: LAVA BALL ANIMATION_194
+  - first:
+      213: 8938692118955666838
+    second: LAVA BALL ANIMATION_195
+  - first:
+      213: -5882978125751737162
+    second: LAVA BALL ANIMATION_196
+  - first:
+      213: 731907212579321917
+    second: LAVA BALL ANIMATION_197
+  - first:
+      213: 6555621662974977396
+    second: LAVA BALL ANIMATION_198
+  - first:
+      213: -1989059349713391230
+    second: LAVA BALL ANIMATION_199
+  - first:
+      213: -4572903926001466434
+    second: LAVA BALL ANIMATION_200
+  - first:
+      213: -3869320736110828898
+    second: LAVA BALL ANIMATION_201
+  - first:
+      213: -2221634961534305704
+    second: LAVA BALL ANIMATION_202
+  - first:
+      213: 7140644722268850368
+    second: LAVA BALL ANIMATION_203
+  - first:
+      213: 8657236040639822619
+    second: LAVA BALL ANIMATION_204
+  - first:
+      213: 2620729100366129542
+    second: LAVA BALL ANIMATION_205
+  - first:
+      213: 3158497832132143522
+    second: LAVA BALL ANIMATION_206
+  - first:
+      213: 4283148896431701379
+    second: LAVA BALL ANIMATION_207
+  - first:
+      213: -3160268797489818431
+    second: LAVA BALL ANIMATION_208
+  - first:
+      213: 2503449380753229873
+    second: LAVA BALL ANIMATION_209
+  - first:
+      213: 6428055343193532019
+    second: LAVA BALL ANIMATION_210
+  - first:
+      213: -855552607883490427
+    second: LAVA BALL ANIMATION_211
+  - first:
+      213: -780194618598385993
+    second: LAVA BALL ANIMATION_212
+  - first:
+      213: -8307006076095743803
+    second: LAVA BALL ANIMATION_213
+  - first:
+      213: 2165120659968160151
+    second: LAVA BALL ANIMATION_214
+  - first:
+      213: 5817583718481121625
+    second: LAVA BALL ANIMATION_215
+  - first:
+      213: -51869078881628058
+    second: LAVA BALL ANIMATION_216
+  - first:
+      213: 2600130947661368100
+    second: LAVA BALL ANIMATION_217
+  - first:
+      213: -6825956148632133409
+    second: LAVA BALL ANIMATION_218
+  - first:
+      213: 1264589542397928606
+    second: LAVA BALL ANIMATION_219
+  - first:
+      213: -9183937996157915112
+    second: LAVA BALL ANIMATION_220
+  - first:
+      213: -8027215202267712778
+    second: LAVA BALL ANIMATION_221
+  - first:
+      213: -1336118494580961585
+    second: LAVA BALL ANIMATION_222
+  - first:
+      213: -385786272210659640
+    second: LAVA BALL ANIMATION_223
+  - first:
+      213: 7659629228496279741
+    second: LAVA BALL ANIMATION_224
+  - first:
+      213: -277035208814625987
+    second: LAVA BALL ANIMATION_225
+  - first:
+      213: -5999218422812117262
+    second: LAVA BALL ANIMATION_226
+  - first:
+      213: 3548369152968294851
+    second: LAVA BALL ANIMATION_227
+  - first:
+      213: 2939690090571558980
+    second: LAVA BALL ANIMATION_228
+  - first:
+      213: -1868661872625104333
+    second: LAVA BALL ANIMATION_229
+  - first:
+      213: -344884119033625750
+    second: LAVA BALL ANIMATION_230
+  - first:
+      213: 4752963526750418726
+    second: LAVA BALL ANIMATION_231
+  - first:
+      213: -2108718420958837192
+    second: LAVA BALL ANIMATION_232
+  - first:
+      213: -5957385426058044527
+    second: LAVA BALL ANIMATION_233
+  - first:
+      213: 1880760962368438336
+    second: LAVA BALL ANIMATION_234
+  - first:
+      213: -7588612139970388507
+    second: LAVA BALL ANIMATION_235
+  - first:
+      213: -6253723727803415480
+    second: LAVA BALL ANIMATION_236
+  - first:
+      213: -3043668084347168999
+    second: LAVA BALL ANIMATION_237
+  - first:
+      213: -7974877481736316995
+    second: LAVA BALL ANIMATION_238
+  - first:
+      213: -4576937999123243972
+    second: LAVA BALL ANIMATION_239
+  - first:
+      213: 4238365615675354091
+    second: LAVA BALL ANIMATION_240
+  - first:
+      213: -8628419288958933048
+    second: LAVA BALL ANIMATION_241
+  - first:
+      213: 6991239824374030844
+    second: LAVA BALL ANIMATION_242
+  - first:
+      213: -6034190844284948445
+    second: LAVA BALL ANIMATION_243
+  - first:
+      213: 8135307579382750068
+    second: LAVA BALL ANIMATION_244
+  - first:
+      213: 96286106316003064
+    second: LAVA BALL ANIMATION_245
+  - first:
+      213: -1563981038696829329
+    second: LAVA BALL ANIMATION_246
+  - first:
+      213: 1133524370202430229
+    second: LAVA BALL ANIMATION_247
+  - first:
+      213: -2070559820057384554
+    second: LAVA BALL ANIMATION_248
+  - first:
+      213: -7596566606327950748
+    second: LAVA BALL ANIMATION_249
+  - first:
+      213: -5919883886855513255
+    second: LAVA BALL ANIMATION_250
+  - first:
+      213: 3749601183291713622
+    second: LAVA BALL ANIMATION_251
+  - first:
+      213: -5203204363020393733
+    second: LAVA BALL ANIMATION_252
+  - first:
+      213: -5915962309937749097
+    second: LAVA BALL ANIMATION_253
+  - first:
+      213: 9130258979679190804
+    second: LAVA BALL ANIMATION_254
+  - first:
+      213: -1526309507547505226
+    second: LAVA BALL ANIMATION_255
+  - first:
+      213: -4286516335088118778
+    second: LAVA BALL ANIMATION_256
+  - first:
+      213: -1477037453587225653
+    second: LAVA BALL ANIMATION_257
+  - first:
+      213: -8909894455270962008
+    second: LAVA BALL ANIMATION_258
+  - first:
+      213: -6540450789338424468
+    second: LAVA BALL ANIMATION_259
+  - first:
+      213: 7146425441762582325
+    second: LAVA BALL ANIMATION_260
+  - first:
+      213: -946795926698027368
+    second: LAVA BALL ANIMATION_261
+  - first:
+      213: -7784705478346325437
+    second: LAVA BALL ANIMATION_262
+  - first:
+      213: 7056951639587310049
+    second: LAVA BALL ANIMATION_263
+  - first:
+      213: -259747813457273277
+    second: LAVA BALL ANIMATION_264
+  - first:
+      213: 322123276337513846
+    second: LAVA BALL ANIMATION_265
+  - first:
+      213: -412955131217047351
+    second: LAVA BALL ANIMATION_266
+  - first:
+      213: -2987799379095989759
+    second: LAVA BALL ANIMATION_267
+  - first:
+      213: 1060886057760346958
+    second: LAVA BALL ANIMATION_268
+  - first:
+      213: 7875688611766459960
+    second: LAVA BALL ANIMATION_269
+  - first:
+      213: -6025153607165891312
+    second: LAVA BALL ANIMATION_270
+  - first:
+      213: -9042318297795893854
+    second: LAVA BALL ANIMATION_271
+  - first:
+      213: 5677090656897237858
+    second: LAVA BALL ANIMATION_272
+  - first:
+      213: 2311894988747437552
+    second: LAVA BALL ANIMATION_273
+  - first:
+      213: -1892512107775346975
+    second: LAVA BALL ANIMATION_274
+  - first:
+      213: -475659772449410663
+    second: LAVA BALL ANIMATION_275
+  - first:
+      213: -8229319619958964084
+    second: LAVA BALL ANIMATION_276
+  - first:
+      213: -8786671137366162807
+    second: LAVA BALL ANIMATION_277
+  - first:
+      213: -38067780267085239
+    second: LAVA BALL ANIMATION_278
+  - first:
+      213: -3765951272849928602
+    second: LAVA BALL ANIMATION_279
+  - first:
+      213: 3828751375027093598
+    second: LAVA BALL ANIMATION_280
+  - first:
+      213: -5989940735346708792
+    second: LAVA BALL ANIMATION_281
+  - first:
+      213: -8537146896741513703
+    second: LAVA BALL ANIMATION_282
+  - first:
+      213: 2887675002014082107
+    second: LAVA BALL ANIMATION_283
+  - first:
+      213: 6631765088018127077
+    second: LAVA BALL ANIMATION_284
+  - first:
+      213: 5277644541554838228
+    second: LAVA BALL ANIMATION_285
+  - first:
+      213: -3797786558373470743
+    second: LAVA BALL ANIMATION_286
+  - first:
+      213: -2757331272218303372
+    second: LAVA BALL ANIMATION_287
+  - first:
+      213: -8546728373983286798
+    second: LAVA BALL ANIMATION_288
+  - first:
+      213: 3134516120283231729
+    second: LAVA BALL ANIMATION_289
+  - first:
+      213: -6456786176384759226
+    second: LAVA BALL ANIMATION_290
+  - first:
+      213: 4625528221303530439
+    second: LAVA BALL ANIMATION_291
+  - first:
+      213: -5422904237124056126
+    second: LAVA BALL ANIMATION_292
+  - first:
+      213: -8725873279279761716
+    second: LAVA BALL ANIMATION_293
+  - first:
+      213: 2480642976221266119
+    second: LAVA BALL ANIMATION_294
+  - first:
+      213: -7227177584100828206
+    second: LAVA BALL ANIMATION_295
+  - first:
+      213: -6802175369839109780
+    second: LAVA BALL ANIMATION_296
+  - first:
+      213: 5652335799166167594
+    second: LAVA BALL ANIMATION_297
+  - first:
+      213: -3438177485154532641
+    second: LAVA BALL ANIMATION_298
+  - first:
+      213: -9191891941170364364
+    second: LAVA BALL ANIMATION_299
+  - first:
+      213: 1582716708231824682
+    second: LAVA BALL ANIMATION_300
+  - first:
+      213: -1263525288296424661
+    second: LAVA BALL ANIMATION_301
+  - first:
+      213: 2428272368555657372
+    second: LAVA BALL ANIMATION_302
+  - first:
+      213: -3004852533131785810
+    second: LAVA BALL ANIMATION_303
+  - first:
+      213: -7831495500695156018
+    second: LAVA BALL ANIMATION_304
+  - first:
+      213: 6287417602599902021
+    second: LAVA BALL ANIMATION_305
+  - first:
+      213: -4241998454342644233
+    second: LAVA BALL ANIMATION_306
+  - first:
+      213: 8913378783995008732
+    second: LAVA BALL ANIMATION_307
+  - first:
+      213: 4810255289464169681
+    second: LAVA BALL ANIMATION_308
+  - first:
+      213: -4742043371620425412
+    second: LAVA BALL ANIMATION_309
+  - first:
+      213: -3232056019670936539
+    second: LAVA BALL ANIMATION_310
+  - first:
+      213: -6909411561035371315
+    second: LAVA BALL ANIMATION_311
+  - first:
+      213: 7581763849141734189
+    second: LAVA BALL ANIMATION_312
+  - first:
+      213: 8377890036258066868
+    second: LAVA BALL ANIMATION_313
+  - first:
+      213: -1196401883929086997
+    second: LAVA BALL ANIMATION_314
+  - first:
+      213: 7188112106370115263
+    second: LAVA BALL ANIMATION_315
+  - first:
+      213: -7561260464319275446
+    second: LAVA BALL ANIMATION_316
+  - first:
+      213: 7896766461484877898
+    second: LAVA BALL ANIMATION_317
+  - first:
+      213: -6292201365211501657
+    second: LAVA BALL ANIMATION_318
+  - first:
+      213: 8611313790479106335
+    second: LAVA BALL ANIMATION_319
+  - first:
+      213: -7802839809407393565
+    second: LAVA BALL ANIMATION_320
+  - first:
+      213: 1650840589144925165
+    second: LAVA BALL ANIMATION_321
+  - first:
+      213: -342157835308473122
+    second: LAVA BALL ANIMATION_322
+  - first:
+      213: 4514370887800010188
+    second: LAVA BALL ANIMATION_323
+  - first:
+      213: 5945875342928963755
+    second: LAVA BALL ANIMATION_324
+  - first:
+      213: -5665130189195377810
+    second: LAVA BALL ANIMATION_325
+  - first:
+      213: -3802809218000483415
+    second: LAVA BALL ANIMATION_326
+  - first:
+      213: -2226270518768320801
+    second: LAVA BALL ANIMATION_327
+  - first:
+      213: 5486693231163576212
+    second: LAVA BALL ANIMATION_328
+  - first:
+      213: -7768003002210653109
+    second: LAVA BALL ANIMATION_329
+  - first:
+      213: -6692656774543543233
+    second: LAVA BALL ANIMATION_330
+  - first:
+      213: 7861959768940109916
+    second: LAVA BALL ANIMATION_331
+  - first:
+      213: 297240688429906580
+    second: LAVA BALL ANIMATION_332
+  - first:
+      213: -4767460846046596387
+    second: LAVA BALL ANIMATION_333
+  - first:
+      213: -6419794894977517921
+    second: LAVA BALL ANIMATION_334
+  - first:
+      213: 6088845026160694761
+    second: LAVA BALL ANIMATION_335
+  - first:
+      213: 2502335252274621338
+    second: LAVA BALL ANIMATION_336
+  - first:
+      213: -4583677362044801504
+    second: LAVA BALL ANIMATION_337
+  - first:
+      213: -1250161135060393905
+    second: LAVA BALL ANIMATION_338
+  - first:
+      213: 8429311694482273633
+    second: LAVA BALL ANIMATION_339
+  - first:
+      213: -3285758475056485285
+    second: LAVA BALL ANIMATION_340
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2ae6e4c9b9b5ad0800000000000000
+      internalID: -2712403254927514944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6556860bdc4d270800000000000000
+      internalID: 8274464572935853780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d542ca048352ad600800000000000000
+      internalID: 493748032683910237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_3
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fcd6fdf26b2d2a0800000000000000
+      internalID: -6714103777727754382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_4
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc8db1d003435870800000000000000
+      internalID: 8670347378416258253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_5
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 988
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5675c4c671561de0800000000000000
+      internalID: -1362812266683730342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64525353589a9a170800000000000000
+      internalID: 8190263786938377542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d6350d4f004b30800000000000000
+      internalID: 4269429270221609197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cb39993aca5d290800000000000000
+      internalID: -7866191355476460442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_9
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddaf259750b5b41e0800000000000000
+      internalID: -2212574712854021411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_10
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599b3c015697b7360800000000000000
+      internalID: 7168456706870196629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_11
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 783
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109c975cb476cdfe0800000000000000
+      internalID: -1162941028635129599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e12d1c2b6fea3a80800000000000000
+      internalID: -8486207304245632541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_13
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6a926f86fc21b90800000000000000
+      internalID: -7272522398536456511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_14
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e69a693509bfc100800000000000000
+      internalID: 130526346306295526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_15
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eb0cd7e16c568b0800000000000000
+      internalID: -5159499963821932973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e8a0a268d8063b0800000000000000
+      internalID: -5521257535785759132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_17
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 578
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e2f9a35e3c56b60800000000000000
+      internalID: 7738806924004503044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ea2b1c083497f80800000000000000
+      internalID: -8108375433819279805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_19
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e836bcb617648b0800000000000000
+      internalID: -5168318814573326808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_20
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35436d78756eac240800000000000000
+      internalID: 4812912415414301779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_21
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f7358167d372f50800000000000000
+      internalID: 6856516535118429976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_22
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3371127ce954de3c0800000000000000
+      internalID: -4328727118585194701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_23
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 373
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e219b97b7f8d9b70800000000000000
+      internalID: 8907433398494630630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7afba725117554849b4b24114febfeca
+      internalID: -574239299146716444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_25
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9cb8aae61e1ef46acad6ae909c4867
+      internalID: -6385064151643893025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_26
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1126d31c167edac4aaab5749bd9afb90
+      internalID: 3713591063385523840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_27
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09e90029c093de478db6581062c12b6
+      internalID: -8615799773498976530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_28
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c758802c37cfdf489aa19319138e16f
+      internalID: 4822091730127565216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAVA BALL ANIMATION_29
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 168
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee67c79c11fbec47b320ec4ce3e18eb
+      internalID: 29224778965977257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5922d00254114a24492a7343a6ef8852
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":207.0,"y":205.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LAVA BALL ANIMATION_0: -2712403254927514944
+      LAVA BALL ANIMATION_1: 8274464572935853780
+      LAVA BALL ANIMATION_10: 7168456706870196629
+      LAVA BALL ANIMATION_11: -1162941028635129599
+      LAVA BALL ANIMATION_12: -8486207304245632541
+      LAVA BALL ANIMATION_13: -7272522398536456511
+      LAVA BALL ANIMATION_14: 130526346306295526
+      LAVA BALL ANIMATION_15: -5159499963821932973
+      LAVA BALL ANIMATION_16: -5521257535785759132
+      LAVA BALL ANIMATION_17: 7738806924004503044
+      LAVA BALL ANIMATION_18: -8108375433819279805
+      LAVA BALL ANIMATION_19: -5168318814573326808
+      LAVA BALL ANIMATION_2: 493748032683910237
+      LAVA BALL ANIMATION_20: 4812912415414301779
+      LAVA BALL ANIMATION_21: 6856516535118429976
+      LAVA BALL ANIMATION_22: -4328727118585194701
+      LAVA BALL ANIMATION_23: 8907433398494630630
+      LAVA BALL ANIMATION_24: -574239299146716444
+      LAVA BALL ANIMATION_25: -6385064151643893025
+      LAVA BALL ANIMATION_26: 3713591063385523840
+      LAVA BALL ANIMATION_27: -8615799773498976530
+      LAVA BALL ANIMATION_28: 4822091730127565216
+      LAVA BALL ANIMATION_29: 29224778965977257
+      LAVA BALL ANIMATION_3: -6714103777727754382
+      LAVA BALL ANIMATION_4: 8670347378416258253
+      LAVA BALL ANIMATION_5: -1362812266683730342
+      LAVA BALL ANIMATION_6: 8190263786938377542
+      LAVA BALL ANIMATION_7: 4269429270221609197
+      LAVA BALL ANIMATION_8: -7866191355476460442
+      LAVA BALL ANIMATION_9: -2212574712854021411
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

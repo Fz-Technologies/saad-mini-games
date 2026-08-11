@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9a6faca83c009f24aa58414453054f51
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/Resources/BillingMode.json
+  uploadId: 469983

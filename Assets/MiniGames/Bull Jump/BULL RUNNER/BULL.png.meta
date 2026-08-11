@@ -1,0 +1,2691 @@
+fileFormatVersion: 2
+guid: 3b49bc3652c0b494abf2f84eaf397e43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3738654456962809107
+    second: BULL_0
+  - first:
+      213: -3809238886376319106
+    second: BULL_1
+  - first:
+      213: -8032235036533778937
+    second: BULL_2
+  - first:
+      213: 3141619480066448581
+    second: BULL_3
+  - first:
+      213: -4934899156959171756
+    second: BULL_4
+  - first:
+      213: -4432260033449703885
+    second: BULL_5
+  - first:
+      213: -7820669377400728106
+    second: BULL_6
+  - first:
+      213: -8990614749689123151
+    second: BULL_7
+  - first:
+      213: 3585296758990182302
+    second: BULL_8
+  - first:
+      213: -3592089507534293197
+    second: BULL_9
+  - first:
+      213: 4255976269070749474
+    second: BULL_10
+  - first:
+      213: -5330092330961116597
+    second: BULL_11
+  - first:
+      213: -1422666728046132260
+    second: BULL_12
+  - first:
+      213: 1894804866336311426
+    second: BULL_13
+  - first:
+      213: -4250921875043640447
+    second: BULL_14
+  - first:
+      213: 1374279915065506572
+    second: BULL_15
+  - first:
+      213: -2335558565967316381
+    second: BULL_16
+  - first:
+      213: -3995275414682792127
+    second: BULL_17
+  - first:
+      213: 1320543670441296560
+    second: BULL_18
+  - first:
+      213: -5074477108847526696
+    second: BULL_19
+  - first:
+      213: 8733551780745716867
+    second: BULL_20
+  - first:
+      213: 7412905902985680915
+    second: BULL_21
+  - first:
+      213: 2108609468997325149
+    second: BULL_22
+  - first:
+      213: -2766829776436124571
+    second: BULL_23
+  - first:
+      213: -8940022002005804486
+    second: BULL_24
+  - first:
+      213: -7781703863585121783
+    second: BULL_25
+  - first:
+      213: -834013401522328342
+    second: BULL_26
+  - first:
+      213: -299739478990179972
+    second: BULL_27
+  - first:
+      213: -1595609450177788260
+    second: BULL_28
+  - first:
+      213: 492388468738040541
+    second: BULL_29
+  - first:
+      213: 5778678807232544938
+    second: BULL_30
+  - first:
+      213: 4538647803764998326
+    second: BULL_31
+  - first:
+      213: -6995178761678612551
+    second: BULL_32
+  - first:
+      213: 5442673525003010026
+    second: BULL_33
+  - first:
+      213: 7317785908927635695
+    second: BULL_34
+  - first:
+      213: -806816750980892858
+    second: BULL_35
+  - first:
+      213: -5022436793286523690
+    second: BULL_36
+  - first:
+      213: 6654420517777418598
+    second: BULL_37
+  - first:
+      213: -322555240313422288
+    second: BULL_38
+  - first:
+      213: 6527763191809127877
+    second: BULL_39
+  - first:
+      213: 4576881890290345353
+    second: BULL_40
+  - first:
+      213: 7424798521722809708
+    second: BULL_41
+  - first:
+      213: 254293898238072287
+    second: BULL_42
+  - first:
+      213: -1388883515656898475
+    second: BULL_43
+  - first:
+      213: 5778431321188745964
+    second: BULL_44
+  - first:
+      213: 3862924885938560438
+    second: BULL_45
+  - first:
+      213: 6039702699827474957
+    second: BULL_46
+  - first:
+      213: 7933242219827715097
+    second: BULL_47
+  - first:
+      213: 3096063240682650069
+    second: BULL_48
+  - first:
+      213: -9148106804695949166
+    second: BULL_49
+  - first:
+      213: -4593966310101131844
+    second: BULL_50
+  - first:
+      213: -320570102966444362
+    second: BULL_51
+  - first:
+      213: 3031143437106632893
+    second: BULL_52
+  - first:
+      213: -8400549715753880354
+    second: BULL_53
+  - first:
+      213: 7956586212795613346
+    second: BULL_54
+  - first:
+      213: -1024494430538944427
+    second: BULL_55
+  - first:
+      213: 8584457438199282019
+    second: BULL_56
+  - first:
+      213: 8570015847456591867
+    second: BULL_57
+  - first:
+      213: -6075627358418636528
+    second: BULL_58
+  - first:
+      213: 3532643269099713191
+    second: BULL_59
+  - first:
+      213: -7665688693325068053
+    second: BULL_60
+  - first:
+      213: -2910883083978361808
+    second: BULL_61
+  - first:
+      213: -8258649074203483458
+    second: BULL_62
+  - first:
+      213: -9216317097858205135
+    second: BULL_63
+  - first:
+      213: -2168162200978497982
+    second: BULL_64
+  - first:
+      213: -2948661838641905781
+    second: BULL_65
+  - first:
+      213: 8738438059966773122
+    second: BULL_66
+  - first:
+      213: -8564555935970658017
+    second: BULL_67
+  - first:
+      213: -3902282130644683672
+    second: BULL_68
+  - first:
+      213: -6981015711926789748
+    second: BULL_69
+  - first:
+      213: -5008421804221873613
+    second: BULL_70
+  - first:
+      213: 8373762303844978082
+    second: BULL_71
+  - first:
+      213: 7178151565420485702
+    second: BULL_72
+  - first:
+      213: 6303406775605094484
+    second: BULL_73
+  - first:
+      213: -4028558983903511666
+    second: BULL_74
+  - first:
+      213: 4364979343363650634
+    second: BULL_75
+  - first:
+      213: -7346438495940002213
+    second: BULL_76
+  - first:
+      213: 268321829292247327
+    second: BULL_77
+  - first:
+      213: 7467483775159041858
+    second: BULL_78
+  - first:
+      213: 4552100419473550223
+    second: BULL_79
+  - first:
+      213: -6784528522702114513
+    second: BULL_80
+  - first:
+      213: -627159132843473438
+    second: BULL_81
+  - first:
+      213: -4372462451719509899
+    second: BULL_82
+  - first:
+      213: -4222699551554229556
+    second: BULL_83
+  - first:
+      213: -2536733758953820130
+    second: BULL_84
+  - first:
+      213: -6711948671317488373
+    second: BULL_85
+  - first:
+      213: -8090808465760341815
+    second: BULL_86
+  - first:
+      213: 3765846713512651829
+    second: BULL_87
+  - first:
+      213: 9201865906360615216
+    second: BULL_88
+  - first:
+      213: -8249014221362852304
+    second: BULL_89
+  - first:
+      213: -7976876004452066093
+    second: BULL_90
+  - first:
+      213: -1330993254733387833
+    second: BULL_91
+  - first:
+      213: -5039329403568317444
+    second: BULL_92
+  - first:
+      213: 1384816076159750259
+    second: BULL_93
+  - first:
+      213: 3161219845465207890
+    second: BULL_94
+  - first:
+      213: 9103347486384980472
+    second: BULL_95
+  - first:
+      213: 1133835570238012486
+    second: BULL_96
+  - first:
+      213: 7694125959947242844
+    second: BULL_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BULL_0
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 742
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31df23d9b6e52e330800000000000000
+      internalID: 3738654456962809107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_1
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 733
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e775fe04a6dd22bc0800000000000000
+      internalID: -3809238886376319106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_2
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 750
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70615f67ac4c78090800000000000000
+      internalID: -8032235036533778937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_3
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 459
+        width: 413
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccdec8a546499b20800000000000000
+      internalID: 3141619480066448581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_4
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 741
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45be21bec57b38bb0800000000000000
+      internalID: -4934899156959171756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_5
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 707
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336c1129bf27d72c0800000000000000
+      internalID: -4432260033449703885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_6
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 697
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5114e03a6677390800000000000000
+      internalID: -7820669377400728106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_7
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 709
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be646cf48bea3380800000000000000
+      internalID: -8990614749689123151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_8
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 418
+        width: 446
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9718f5186881c130800000000000000
+      internalID: 3585296758990182302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_9
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 695
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337b206ef95562ec0800000000000000
+      internalID: -3592089507534293197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_10
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 682
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f447a1ed3401b30800000000000000
+      internalID: 4255976269070749474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_11
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 439
+        width: 410
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b426709d345b706b0800000000000000
+      internalID: -5330092330961116597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_12
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 683
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd30b01062ca14ce0800000000000000
+      internalID: -1422666728046132260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_13
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 674
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28848a0acf2bb4a10800000000000000
+      internalID: 1894804866336311426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 408
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b1616b311b105c0800000000000000
+      internalID: -4250921875043640447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_15
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 665
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bfe6f2d4c621310800000000000000
+      internalID: 1374279915065506572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_16
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 664
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ab56bcbdd669fd0800000000000000
+      internalID: -2335558565967316381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 667
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f0bff9d2eed88c0800000000000000
+      internalID: -3995275414682792127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_18
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 652
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b24b03c873835210800000000000000
+      internalID: 1320543670441296560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 659
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcba4a84f5d399b0800000000000000
+      internalID: -5074477108847526696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_20
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 627
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38424de721fc33970800000000000000
+      internalID: 8733551780745716867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_21
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 613
+        width: 9
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3189bdcb4aeefd660800000000000000
+      internalID: 7412905902985680915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_22
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 573
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d515c91e329434d10800000000000000
+      internalID: 2108609468997325149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_23
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 569
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5642d854afe3a99d0800000000000000
+      internalID: -2766829776436124571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_24
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 584
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a744efa59aee380800000000000000
+      internalID: -8940022002005804486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_25
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 591
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a59b7b095d10490800000000000000
+      internalID: -7781703863585121783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_26
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 542
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeca858ea3dfc64f0800000000000000
+      internalID: -834013401522328342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_27
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 434
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7131ad288c17dbf0800000000000000
+      internalID: -299739478990179972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_28
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 442
+        width: 113
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9685e1b8a14bd9e0800000000000000
+      internalID: -1595609450177788260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_29
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 443
+        width: 68
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd221aa14b055d600800000000000000
+      internalID: 492388468738040541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_30
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 451
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa08c2822cdf13050800000000000000
+      internalID: 5778678807232544938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_31
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 434
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0050871248cfe30800000000000000
+      internalID: 4538647803764998326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_32
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 436
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b71ac17af12cee90800000000000000
+      internalID: -6995178761678612551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 421
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef3a360cb2488b40800000000000000
+      internalID: 5442673525003010026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_34
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 436
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0adfb438ffd8560800000000000000
+      internalID: 7317785908927635695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_35
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 433
+        width: 94
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647f2fe807c9dc4f0800000000000000
+      internalID: -806816750980892858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_36
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 436
+        width: 48
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d40e45b858bc4ab0800000000000000
+      internalID: -5022436793286523690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_37
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 436
+        width: 91
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669a13c4430495c50800000000000000
+      internalID: 6654420517777418598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_38
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 421
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e7da8c7bd068bf0800000000000000
+      internalID: -322555240313422288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 415
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c537a19906479a50800000000000000
+      internalID: 6527763191809127877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_40
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 428
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985aca174d9548f30800000000000000
+      internalID: 4576881890290345353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_41
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 417
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d2220daee2a0760800000000000000
+      internalID: 7424798521722809708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_42
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 385
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5970104fe678300800000000000000
+      internalID: 254293898238072287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_43
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 368
+        width: 58
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ffd61dc1b9bce0800000000000000
+      internalID: -1388883515656898475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_44
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 369
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce24272dbac113050800000000000000
+      internalID: 5778431321188745964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_45
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 303
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd526497bddb9530800000000000000
+      internalID: 3862924885938560438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 402
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d023f241b9551d350800000000000000
+      internalID: 6039702699827474957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_47
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 291
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c56fd44c9881e60800000000000000
+      internalID: 7933242219827715097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_48
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 289
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9b80f1d1d67fa20800000000000000
+      internalID: 3096063240682650069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_49
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 285
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290a3c274556b0180800000000000000
+      internalID: -9148106804695949166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_50
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 28
+        width: 396
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd5f481bf3fe30c0800000000000000
+      internalID: -4593966310101131844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_51
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 283
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be1317903b1d8bf0800000000000000
+      internalID: -320570102966444362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_52
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 279
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db85ff775e8c01a20800000000000000
+      internalID: 3031143437106632893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_53
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 277
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed43b72aa804b6b80800000000000000
+      internalID: -8400549715753880354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_54
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 23
+        width: 386
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0047631097b6e60800000000000000
+      internalID: 7956586212795613346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_55
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 280
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5503c515eb348c1f0800000000000000
+      internalID: -1024494430538944427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_56
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 261
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f351ce8e122770800000000000000
+      internalID: 8584457438199282019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_57
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 280
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff4e13e100dee670800000000000000
+      internalID: 8570015847456591867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_58
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 258
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011ffc98b190faba0800000000000000
+      internalID: -6075627358418636528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_59
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 25
+        width: 388
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2fcd42658760130800000000000000
+      internalID: 3532643269099713191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_60
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 274
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be881ab7fb00e9590800000000000000
+      internalID: -7665688693325068053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_61
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 263
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034b6c4f1477a97d0800000000000000
+      internalID: -2910883083978361808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_62
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 274
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb22e775c62636d80800000000000000
+      internalID: -8258649074203483458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_63
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 202
+        width: 36
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a7dccfd60191080800000000000000
+      internalID: -9216317097858205135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_64
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 263
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e5f3337f329e1e0800000000000000
+      internalID: -2168162200978497982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_65
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 239
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fbff03eaf3417d0800000000000000
+      internalID: -2948661838641905781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_66
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 251
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287b2180e1b254970800000000000000
+      internalID: 8738438059966773122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_67
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 242
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f197181d0c5942980800000000000000
+      internalID: -8564555935970658017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_68
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 216
+        width: 10
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864b19dc31f48d9c0800000000000000
+      internalID: -3902282130644683672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_69
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 222
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89de2f62337e1f90800000000000000
+      internalID: -6981015711926789748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_70
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 209
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332c802a7e28e7ab0800000000000000
+      internalID: -5008421804221873613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_71
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 207
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad8c320374953470800000000000000
+      internalID: 8373762303844978082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_72
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 219
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c5dc831daed9360800000000000000
+      internalID: 7178151565420485702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_73
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 221
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4586bb6c0133a7750800000000000000
+      internalID: 6303406775605094484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_74
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 219
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bf8b7c2fea718c0800000000000000
+      internalID: -4028558983903511666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_75
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 225
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44bb1d0695839c30800000000000000
+      internalID: 4364979343363650634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_76
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 216
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ebd3d6c153c0a90800000000000000
+      internalID: -7346438495940002213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_77
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 196
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f198278384549b300800000000000000
+      internalID: 268321829292247327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_78
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 205
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ff858dde4d1a760800000000000000
+      internalID: 7467483775159041858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_79
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 205
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ba0a4a63f4c2f30800000000000000
+      internalID: 4552100419473550223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_80
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 183
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21b5db214388d1a0800000000000000
+      internalID: -6784528522702114513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_81
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 183
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5093d6712eb47f0800000000000000
+      internalID: -627159132843473438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_82
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 183
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57866830194e153c0800000000000000
+      internalID: -4372462451719509899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_83
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 147
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaa8647125f565c0800000000000000
+      internalID: -4222699551554229556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_84
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 137
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10f0df1616bbccd0800000000000000
+      internalID: -2536733758953820130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_85
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 113
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d477fae3e5ad2a0800000000000000
+      internalID: -6711948671317488373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_86
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 21
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b1ac319ca7bf80800000000000000
+      internalID: -8090808465760341815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_87
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c6e7532a9f24430800000000000000
+      internalID: 3765846713512651829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_88
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 21
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031076bc94893bf70800000000000000
+      internalID: 9201865906360615216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_89
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 25
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e8584554d958d80800000000000000
+      internalID: -8249014221362852304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_90
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc1c4989817c4190800000000000000
+      internalID: -7976876004452066093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_91
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 16
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7ec2dcfac578de0800000000000000
+      internalID: -1330993254733387833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_92
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 10
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb11226b94b01ab0800000000000000
+      internalID: -5039329403568317444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_93
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 19
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37090ca52ead73310800000000000000
+      internalID: 1384816076159750259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_94
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 13
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2547ed953b8eedb20800000000000000
+      internalID: 3161219845465207890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_95
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 18
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f10ce8ae46955e70800000000000000
+      internalID: 9103347486384980472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_96
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c3dbd91713cbf00800000000000000
+      internalID: 1133835570238012486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BULL_97
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d44cb9bc607ca60800000000000000
+      internalID: 7694125959947242844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BULL_0: 3738654456962809107
+      BULL_1: -3809238886376319106
+      BULL_10: 4255976269070749474
+      BULL_11: -5330092330961116597
+      BULL_12: -1422666728046132260
+      BULL_13: 1894804866336311426
+      BULL_14: -4250921875043640447
+      BULL_15: 1374279915065506572
+      BULL_16: -2335558565967316381
+      BULL_17: -3995275414682792127
+      BULL_18: 1320543670441296560
+      BULL_19: -5074477108847526696
+      BULL_2: -8032235036533778937
+      BULL_20: 8733551780745716867
+      BULL_21: 7412905902985680915
+      BULL_22: 2108609468997325149
+      BULL_23: -2766829776436124571
+      BULL_24: -8940022002005804486
+      BULL_25: -7781703863585121783
+      BULL_26: -834013401522328342
+      BULL_27: -299739478990179972
+      BULL_28: -1595609450177788260
+      BULL_29: 492388468738040541
+      BULL_3: 3141619480066448581
+      BULL_30: 5778678807232544938
+      BULL_31: 4538647803764998326
+      BULL_32: -6995178761678612551
+      BULL_33: 5442673525003010026
+      BULL_34: 7317785908927635695
+      BULL_35: -806816750980892858
+      BULL_36: -5022436793286523690
+      BULL_37: 6654420517777418598
+      BULL_38: -322555240313422288
+      BULL_39: 6527763191809127877
+      BULL_4: -4934899156959171756
+      BULL_40: 4576881890290345353
+      BULL_41: 7424798521722809708
+      BULL_42: 254293898238072287
+      BULL_43: -1388883515656898475
+      BULL_44: 5778431321188745964
+      BULL_45: 3862924885938560438
+      BULL_46: 6039702699827474957
+      BULL_47: 7933242219827715097
+      BULL_48: 3096063240682650069
+      BULL_49: -9148106804695949166
+      BULL_5: -4432260033449703885
+      BULL_50: -4593966310101131844
+      BULL_51: -320570102966444362
+      BULL_52: 3031143437106632893
+      BULL_53: -8400549715753880354
+      BULL_54: 7956586212795613346
+      BULL_55: -1024494430538944427
+      BULL_56: 8584457438199282019
+      BULL_57: 8570015847456591867
+      BULL_58: -6075627358418636528
+      BULL_59: 3532643269099713191
+      BULL_6: -7820669377400728106
+      BULL_60: -7665688693325068053
+      BULL_61: -2910883083978361808
+      BULL_62: -8258649074203483458
+      BULL_63: -9216317097858205135
+      BULL_64: -2168162200978497982
+      BULL_65: -2948661838641905781
+      BULL_66: 8738438059966773122
+      BULL_67: -8564555935970658017
+      BULL_68: -3902282130644683672
+      BULL_69: -6981015711926789748
+      BULL_7: -8990614749689123151
+      BULL_70: -5008421804221873613
+      BULL_71: 8373762303844978082
+      BULL_72: 7178151565420485702
+      BULL_73: 6303406775605094484
+      BULL_74: -4028558983903511666
+      BULL_75: 4364979343363650634
+      BULL_76: -7346438495940002213
+      BULL_77: 268321829292247327
+      BULL_78: 7467483775159041858
+      BULL_79: 4552100419473550223
+      BULL_8: 3585296758990182302
+      BULL_80: -6784528522702114513
+      BULL_81: -627159132843473438
+      BULL_82: -4372462451719509899
+      BULL_83: -4222699551554229556
+      BULL_84: -2536733758953820130
+      BULL_85: -6711948671317488373
+      BULL_86: -8090808465760341815
+      BULL_87: 3765846713512651829
+      BULL_88: 9201865906360615216
+      BULL_89: -8249014221362852304
+      BULL_9: -3592089507534293197
+      BULL_90: -7976876004452066093
+      BULL_91: -1330993254733387833
+      BULL_92: -5039329403568317444
+      BULL_93: 1384816076159750259
+      BULL_94: 3161219845465207890
+      BULL_95: 9103347486384980472
+      BULL_96: 1133835570238012486
+      BULL_97: 7694125959947242844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

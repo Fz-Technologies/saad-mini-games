@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 6ff649fe22995304b991dd3b0480aaf6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7828240008930825144
+    second: SPRITE SHEET ENEMY SHIP_0
+  - first:
+      213: -1876638022616369804
+    second: SPRITE SHEET ENEMY SHIP_1
+  - first:
+      213: -3930125060333059203
+    second: SPRITE SHEET ENEMY SHIP_2
+  - first:
+      213: 7216557067202772603
+    second: SPRITE SHEET ENEMY SHIP_3
+  - first:
+      213: 1332871401755955169
+    second: SPRITE SHEET ENEMY SHIP_4
+  - first:
+      213: -5217076420130922024
+    second: SPRITE SHEET ENEMY SHIP_5
+  - first:
+      213: 3417308008290324999
+    second: SPRITE SHEET ENEMY SHIP_6
+  - first:
+      213: 1979398858808757041
+    second: SPRITE SHEET ENEMY SHIP_7
+  - first:
+      213: 4203617593837078405
+    second: SPRITE SHEET ENEMY SHIP_8
+  - first:
+      213: 4705984964231129845
+    second: SPRITE SHEET ENEMY SHIP_9
+  - first:
+      213: -6489589812833450695
+    second: SPRITE SHEET ENEMY SHIP_10
+  - first:
+      213: 5878606449925245148
+    second: SPRITE SHEET ENEMY SHIP_11
+  - first:
+      213: -119625648968644322
+    second: SPRITE SHEET ENEMY SHIP_12
+  - first:
+      213: -3221815342945709562
+    second: SPRITE SHEET ENEMY SHIP_13
+  - first:
+      213: 1406587302632024843
+    second: SPRITE SHEET ENEMY SHIP_14
+  - first:
+      213: 8363081558725580646
+    second: SPRITE SHEET ENEMY SHIP_15
+  - first:
+      213: 5722690898483198706
+    second: SPRITE SHEET ENEMY SHIP_16
+  - first:
+      213: 5147766440134978614
+    second: SPRITE SHEET ENEMY SHIP_17
+  - first:
+      213: 6749130482177902478
+    second: SPRITE SHEET ENEMY SHIP_18
+  - first:
+      213: 5102986659748853329
+    second: SPRITE SHEET ENEMY SHIP_19
+  - first:
+      213: -5842125215495482077
+    second: SPRITE SHEET ENEMY SHIP_20
+  - first:
+      213: 5211270768360837562
+    second: SPRITE SHEET ENEMY SHIP_21
+  - first:
+      213: 656006632801792848
+    second: SPRITE SHEET ENEMY SHIP_22
+  - first:
+      213: 518227866815726371
+    second: SPRITE SHEET ENEMY SHIP_23
+  - first:
+      213: 1504705534876001902
+    second: SPRITE SHEET ENEMY SHIP_24
+  - first:
+      213: 8297756114835356690
+    second: SPRITE SHEET ENEMY SHIP_25
+  - first:
+      213: -1381660516385485316
+    second: SPRITE SHEET ENEMY SHIP_26
+  - first:
+      213: -4190989941152494061
+    second: SPRITE SHEET ENEMY SHIP_27
+  - first:
+      213: -7407355188418144913
+    second: SPRITE SHEET ENEMY SHIP_28
+  - first:
+      213: 8978203933807623465
+    second: SPRITE SHEET ENEMY SHIP_29
+  - first:
+      213: -8378392176201673955
+    second: SPRITE SHEET ENEMY SHIP_30
+  - first:
+      213: -5834045948765206875
+    second: SPRITE SHEET ENEMY SHIP_31
+  - first:
+      213: 373674394392830301
+    second: SPRITE SHEET ENEMY SHIP_32
+  - first:
+      213: -3882359715606775054
+    second: SPRITE SHEET ENEMY SHIP_33
+  - first:
+      213: -6329596247895038131
+    second: SPRITE SHEET ENEMY SHIP_34
+  - first:
+      213: 2862846127093323060
+    second: SPRITE SHEET ENEMY SHIP_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 611
+        width: 285
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c6d2b00318c5390800000000000000
+      internalID: -7828240008930825144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 763
+        width: 284
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475b5f949a7d4f5e0800000000000000
+      internalID: -1876638022616369804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 611
+        width: 284
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73ccff84146579c0800000000000000
+      internalID: -3930125060333059203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 763
+        width: 284
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb4fbea6c562460800000000000000
+      internalID: 7216557067202772603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_4
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 611
+        width: 285
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efc0f06a7f4f7210800000000000000
+      internalID: 1332871401755955169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_5
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 763
+        width: 284
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1a70c13a83997b0800000000000000
+      internalID: -5217076420130922024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_6
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 611
+        width: 285
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7021e322787bc6f20800000000000000
+      internalID: 3417308008290324999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_7
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 764
+        width: 284
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b0c1856cc387b10800000000000000
+      internalID: 1979398858808757041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_8
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 611
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587cd3c0eef365a30800000000000000
+      internalID: 4203617593837078405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_9
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 764
+        width: 284
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa635f34640f4140800000000000000
+      internalID: 4705984964231129845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_10
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 611
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358114d27850f5a0800000000000000
+      internalID: -6489589812833450695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_11
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 764
+        width: 284
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd84d168b61059150800000000000000
+      internalID: 5878606449925245148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 284
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19c2372b11075ef0800000000000000
+      internalID: -119625648968644322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 306
+        width: 285
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60251d7f300d943d0800000000000000
+      internalID: -3221815342945709562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 459
+        width: 286
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0be4f603b3358310800000000000000
+      internalID: 1406587302632024843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 306
+        width: 286
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667557f3e52af0470800000000000000
+      internalID: 8363081558725580646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_16
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 459
+        width: 287
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fab3735d051b6f40800000000000000
+      internalID: 5722690898483198706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_17
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 306
+        width: 287
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c2ce2ad4a807740800000000000000
+      internalID: 5147766440134978614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 459
+        width: 287
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8789f44a6ab9ad50800000000000000
+      internalID: 6749130482177902478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_19
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 305
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15633eb845371d640800000000000000
+      internalID: 5102986659748853329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_20
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 459
+        width: 287
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3251a05c11a9ceea0800000000000000
+      internalID: -5842125215495482077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_21
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 305
+        width: 287
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab156804727225840800000000000000
+      internalID: 5211270768360837562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_22
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 459
+        width: 288
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053737e8e8a9a1900800000000000000
+      internalID: 656006632801792848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_23
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 152
+        width: 286
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323824acf7d113700800000000000000
+      internalID: 518227866815726371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_24
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 152
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6629d136b9c1e410800000000000000
+      internalID: 1504705534876001902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_25
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 152
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c3699193d872370800000000000000
+      internalID: 8297756114835356690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_26
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 152
+        width: 286
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd09a8a41b53dce0800000000000000
+      internalID: -1381660516385485316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_27
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 152
+        width: 285
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ece547adc96d5c0800000000000000
+      internalID: -4190989941152494061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_28
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 305
+        width: 286
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f659035b3b9c33990800000000000000
+      internalID: -7407355188418144913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_29
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 152
+        width: 284
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d3e93c8ecf89c70800000000000000
+      internalID: 8978203933807623465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_30
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 285
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d135694d4b8f9bb80800000000000000
+      internalID: -8378392176201673955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_31
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 284
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a60b84ae1e490fa0800000000000000
+      internalID: -5834045948765206875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_32
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 284
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51a173c1ee8f2500800000000000000
+      internalID: 373674394392830301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_33
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 0
+        width: 283
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fab8f488661f1ac0800000000000000
+      internalID: -3882359715606775054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_34
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 0
+        width: 283
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4722988fb1c828a0800000000000000
+      internalID: -6329596247895038131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE SHEET ENEMY SHIP_35
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 0
+        width: 283
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4351004726fdab720800000000000000
+      internalID: 2862846127093323060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPRITE SHEET ENEMY SHIP_0: -7828240008930825144
+      SPRITE SHEET ENEMY SHIP_1: -1876638022616369804
+      SPRITE SHEET ENEMY SHIP_10: -6489589812833450695
+      SPRITE SHEET ENEMY SHIP_11: 5878606449925245148
+      SPRITE SHEET ENEMY SHIP_12: -119625648968644322
+      SPRITE SHEET ENEMY SHIP_13: -3221815342945709562
+      SPRITE SHEET ENEMY SHIP_14: 1406587302632024843
+      SPRITE SHEET ENEMY SHIP_15: 8363081558725580646
+      SPRITE SHEET ENEMY SHIP_16: 5722690898483198706
+      SPRITE SHEET ENEMY SHIP_17: 5147766440134978614
+      SPRITE SHEET ENEMY SHIP_18: 6749130482177902478
+      SPRITE SHEET ENEMY SHIP_19: 5102986659748853329
+      SPRITE SHEET ENEMY SHIP_2: -3930125060333059203
+      SPRITE SHEET ENEMY SHIP_20: -5842125215495482077
+      SPRITE SHEET ENEMY SHIP_21: 5211270768360837562
+      SPRITE SHEET ENEMY SHIP_22: 656006632801792848
+      SPRITE SHEET ENEMY SHIP_23: 518227866815726371
+      SPRITE SHEET ENEMY SHIP_24: 1504705534876001902
+      SPRITE SHEET ENEMY SHIP_25: 8297756114835356690
+      SPRITE SHEET ENEMY SHIP_26: -1381660516385485316
+      SPRITE SHEET ENEMY SHIP_27: -4190989941152494061
+      SPRITE SHEET ENEMY SHIP_28: -7407355188418144913
+      SPRITE SHEET ENEMY SHIP_29: 8978203933807623465
+      SPRITE SHEET ENEMY SHIP_3: 7216557067202772603
+      SPRITE SHEET ENEMY SHIP_30: -8378392176201673955
+      SPRITE SHEET ENEMY SHIP_31: -5834045948765206875
+      SPRITE SHEET ENEMY SHIP_32: 373674394392830301
+      SPRITE SHEET ENEMY SHIP_33: -3882359715606775054
+      SPRITE SHEET ENEMY SHIP_34: -6329596247895038131
+      SPRITE SHEET ENEMY SHIP_35: 2862846127093323060
+      SPRITE SHEET ENEMY SHIP_4: 1332871401755955169
+      SPRITE SHEET ENEMY SHIP_5: -5217076420130922024
+      SPRITE SHEET ENEMY SHIP_6: 3417308008290324999
+      SPRITE SHEET ENEMY SHIP_7: 1979398858808757041
+      SPRITE SHEET ENEMY SHIP_8: 4203617593837078405
+      SPRITE SHEET ENEMY SHIP_9: 4705984964231129845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

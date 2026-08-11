@@ -1,0 +1,900 @@
+fileFormatVersion: 2
+guid: c656bff6a35764144aab921b95e8e92f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5544769629261673873
+    second: FIRE BALL idle_0
+  - first:
+      213: 7258322587797786443
+    second: FIRE BALL idle_1
+  - first:
+      213: 408818190236570937
+    second: FIRE BALL idle_2
+  - first:
+      213: 5693834754249469412
+    second: FIRE BALL idle_3
+  - first:
+      213: -6336315235055742245
+    second: FIRE BALL idle_4
+  - first:
+      213: 8362247854772126225
+    second: FIRE BALL idle_5
+  - first:
+      213: 4999051329521141727
+    second: FIRE BALL idle_6
+  - first:
+      213: 1953726483295933616
+    second: FIRE BALL idle_7
+  - first:
+      213: 7928224034694830512
+    second: FIRE BALL idle_8
+  - first:
+      213: 4088175968564525680
+    second: FIRE BALL idle_9
+  - first:
+      213: -670510817216114695
+    second: FIRE BALL idle_10
+  - first:
+      213: -766446340688386675
+    second: FIRE BALL idle_11
+  - first:
+      213: 565812020407136614
+    second: FIRE BALL idle_12
+  - first:
+      213: -3785969686898087770
+    second: FIRE BALL idle_13
+  - first:
+      213: -7742174872585247673
+    second: FIRE BALL idle_14
+  - first:
+      213: 230940674825617340
+    second: FIRE BALL idle_15
+  - first:
+      213: 206267609667876886
+    second: FIRE BALL idle_16
+  - first:
+      213: -4455666910885299202
+    second: FIRE BALL idle_17
+  - first:
+      213: 4082713614988894392
+    second: FIRE BALL idle_18
+  - first:
+      213: -1357366766643738609
+    second: FIRE BALL idle_19
+  - first:
+      213: -138349110638083021
+    second: FIRE BALL idle_20
+  - first:
+      213: 608195471517273524
+    second: FIRE BALL idle_21
+  - first:
+      213: -2020842064653017988
+    second: FIRE BALL idle_22
+  - first:
+      213: 5965787535223247099
+    second: FIRE BALL idle_23
+  - first:
+      213: 6644391505115509040
+    second: FIRE BALL idle_24
+  - first:
+      213: 3034030835505559318
+    second: FIRE BALL idle_25
+  - first:
+      213: -4276243994150185903
+    second: FIRE BALL idle_26
+  - first:
+      213: -4887753234982008912
+    second: FIRE BALL idle_27
+  - first:
+      213: 432858365884553437
+    second: FIRE BALL idle_28
+  - first:
+      213: 95994545204117107
+    second: FIRE BALL idle_29
+  - first:
+      213: -3416838437105353787
+    second: FIRE BALL idle_30
+  - first:
+      213: -6897822216355701764
+    second: FIRE BALL idle_31
+  - first:
+      213: 4379213951332272623
+    second: FIRE BALL idle_32
+  - first:
+      213: -5004226968541568413
+    second: FIRE BALL idle_33
+  - first:
+      213: -2022279849121807584
+    second: FIRE BALL idle_34
+  - first:
+      213: 6941223202607669749
+    second: FIRE BALL idle_35
+  - first:
+      213: 7798452252915291977
+    second: FIRE BALL idle_36
+  - first:
+      213: 2909785896534041856
+    second: FIRE BALL idle_37
+  - first:
+      213: 178555594771686843
+    second: FIRE BALL idle_38
+  - first:
+      213: 2469202852056651835
+    second: FIRE BALL idle_39
+  - first:
+      213: -6941432795959093772
+    second: FIRE BALL idle_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FIRE BALL idle_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 113
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6acb7e46650d03b0800000000000000
+      internalID: -5544769629261673873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_1
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 114
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f81e6ffedbab460800000000000000
+      internalID: 7258322587797786443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_3
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 114
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed20d0ba80940f40800000000000000
+      internalID: 5693834754249469412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_5
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 115
+        width: 102
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112077b6e1cac0470800000000000000
+      internalID: 8362247854772126225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_6
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd74d06b2b2306540800000000000000
+      internalID: 4999051329521141727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_7
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 113
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b49021a2e70d1b10800000000000000
+      internalID: 1953726483295933616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_8
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 111
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b913b701c5b60e60800000000000000
+      internalID: 7928224034694830512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_9
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 134
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ab391226e1cb830800000000000000
+      internalID: 4088175968564525680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_10
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 105
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffc6c9d6fdd1b6f0800000000000000
+      internalID: -670510817216114695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 107
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cb5cf39a37be5a49a5f829b71617560
+      internalID: -868500409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 108
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f602f43e70bf44f9cbdea382a8ce7a
+      internalID: 1007936683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_19
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1
+        width: 107
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d824b692f7bd17049b808c4f9fc24cfc
+      internalID: 1805082946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_20
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 38
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c501e8950287064397cf41753eaf0d8
+      internalID: 541371428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_21
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 54
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32392628332a137448cc338ca61a8638
+      internalID: -767318134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_22
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1
+        width: 104
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe96de073d5f00c4f9ea87f1d9881934
+      internalID: -90602114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_23
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 41
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498b17c932f8d1243871d7ff75c46605
+      internalID: 1679217999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_24
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 35
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 377fb1137286baa4b9afdb5fd7ffd76f
+      internalID: -1616279086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_25
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 53
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d44018e601532c46b3867bf7df201bc
+      internalID: 790695111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_26
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 41
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553e7daf4ccfa6c4fb91630362dea25e
+      internalID: -937439376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_27
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d574f408731c344981671394f15efc
+      internalID: -290271060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_29
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 30
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70b578390dcb6047baa53ca92d41bb5
+      internalID: 2062250157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_30
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 26
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8485a04eb5dfc43b7d104cb6b69e01
+      internalID: 397237998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_31
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 31
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6116db4c9d6104889a635abb1809ed
+      internalID: -19952851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb865da1658073f4cb139432830426d8
+      internalID: 1268027428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_35
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 21
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c38c79278d3923478d805441e3572a3
+      internalID: 1119832776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_36
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3b0257bcfd42c4f8596e2701f3061f
+      internalID: 444434923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIRE BALL idle_37
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 17
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16946799f619db14691b2c98387f2b68
+      internalID: -604939617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4eeb86bdd29f557439a0ee5156893cf1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FIRE BALL idle_0: -5544769629261673873
+      FIRE BALL idle_1: 7258322587797786443
+      FIRE BALL idle_10: -670510817216114695
+      FIRE BALL idle_11: -766446340688386675
+      FIRE BALL idle_12: 323740235
+      FIRE BALL idle_13: -868500409
+      FIRE BALL idle_14: 735011653
+      FIRE BALL idle_15: 871693987
+      FIRE BALL idle_16: 1007936683
+      FIRE BALL idle_17: -2022451051
+      FIRE BALL idle_18: 1149697089
+      FIRE BALL idle_19: 1805082946
+      FIRE BALL idle_2: 408818190236570937
+      FIRE BALL idle_20: 541371428
+      FIRE BALL idle_21: -767318134
+      FIRE BALL idle_22: -90602114
+      FIRE BALL idle_23: 1679217999
+      FIRE BALL idle_24: -1616279086
+      FIRE BALL idle_25: 790695111
+      FIRE BALL idle_26: -937439376
+      FIRE BALL idle_27: -290271060
+      FIRE BALL idle_28: 2017052992
+      FIRE BALL idle_29: 2062250157
+      FIRE BALL idle_3: 5693834754249469412
+      FIRE BALL idle_30: 397237998
+      FIRE BALL idle_31: -19952851
+      FIRE BALL idle_32: 1268027428
+      FIRE BALL idle_33: 191327152
+      FIRE BALL idle_34: 22526156
+      FIRE BALL idle_35: 1119832776
+      FIRE BALL idle_36: 444434923
+      FIRE BALL idle_37: -604939617
+      FIRE BALL idle_4: -6336315235055742245
+      FIRE BALL idle_5: 8362247854772126225
+      FIRE BALL idle_6: 4999051329521141727
+      FIRE BALL idle_7: 1953726483295933616
+      FIRE BALL idle_8: 7928224034694830512
+      FIRE BALL idle_9: 4088175968564525680
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 001cee66149b271498e0ce1d54028551, type: 3}
+  m_Name: Brown Coconut
+  m_EditorClassIdentifier: Assembly-CSharp::FruitMerge.FruitData
+  fruitName: Brown Coconut
+  fruitSprite: {fileID: 21300000, guid: 902306442ede2a3468962d9866cf7309, type: 3}
+  fruitLevel: 10
+  radius: 0.5
+  scoreValue: 750
+  nextFruit: {fileID: 11400000, guid: 1d4482c66b86d1a42af70b4d5eb2cd6a, type: 2}
+  fruitPrefab: {fileID: 194238243799824204, guid: 7ace9f285fba068418fd8fedb6d794a3, type: 3}
+  particleColor: {r: 0.6, g: 0.4, b: 0.2, a: 1}

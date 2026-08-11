@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 60537669bc97c414fa2e501a3cc15ff2
+timeCreated: 1471870210
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scenes/GeneralEasingTypes.unity
+  uploadId: 469983

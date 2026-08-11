@@ -1,0 +1,6604 @@
+fileFormatVersion: 2
+guid: 0fb5514759311408bacc76c5bd017dc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6111121676578489280
+    second: TEXT BOX INNER_0
+  - first:
+      213: 923043952775487585
+    second: TEXT BOX INNER_1
+  - first:
+      213: -8848761031325552403
+    second: TEXT BOX INNER_2
+  - first:
+      213: 8548869007213288973
+    second: TEXT BOX INNER_3
+  - first:
+      213: 3348797576011568593
+    second: TEXT BOX INNER_4
+  - first:
+      213: -2867042283980378516
+    second: TEXT BOX INNER_5
+  - first:
+      213: -8879899102206006283
+    second: TEXT BOX INNER_6
+  - first:
+      213: 5972959763059288219
+    second: TEXT BOX INNER_7
+  - first:
+      213: 114406372183763482
+    second: TEXT BOX INNER_8
+  - first:
+      213: -868500555191585612
+    second: TEXT BOX INNER_9
+  - first:
+      213: 2116107740608529664
+    second: TEXT BOX INNER_10
+  - first:
+      213: -2662450518803596733
+    second: TEXT BOX INNER_11
+  - first:
+      213: -2443603029727576104
+    second: TEXT BOX INNER_12
+  - first:
+      213: 5862778338595772333
+    second: TEXT BOX INNER_13
+  - first:
+      213: 764744839651162278
+    second: TEXT BOX INNER_14
+  - first:
+      213: 3852478195294874679
+    second: TEXT BOX INNER_15
+  - first:
+      213: 1046769636637013088
+    second: TEXT BOX INNER_16
+  - first:
+      213: -3414969198992277328
+    second: TEXT BOX INNER_17
+  - first:
+      213: 6661577636790551843
+    second: TEXT BOX INNER_18
+  - first:
+      213: -4515926454353759633
+    second: TEXT BOX INNER_19
+  - first:
+      213: 1675660048039955515
+    second: TEXT BOX INNER_20
+  - first:
+      213: 7179879941524235902
+    second: TEXT BOX INNER_21
+  - first:
+      213: -6986726495024587353
+    second: TEXT BOX INNER_22
+  - first:
+      213: 1629602766613759708
+    second: TEXT BOX INNER_23
+  - first:
+      213: 3701384611587007448
+    second: TEXT BOX INNER_24
+  - first:
+      213: -6217217934994123080
+    second: TEXT BOX INNER_25
+  - first:
+      213: -3169601064397525029
+    second: TEXT BOX INNER_26
+  - first:
+      213: 4977978915427169962
+    second: TEXT BOX INNER_27
+  - first:
+      213: 7350551930074355634
+    second: TEXT BOX INNER_28
+  - first:
+      213: -2058462326750288641
+    second: TEXT BOX INNER_29
+  - first:
+      213: 6180136206672540688
+    second: TEXT BOX INNER_30
+  - first:
+      213: -4486671895262713773
+    second: TEXT BOX INNER_31
+  - first:
+      213: -847850947074625491
+    second: TEXT BOX INNER_32
+  - first:
+      213: -3615743718237920091
+    second: TEXT BOX INNER_33
+  - first:
+      213: -4012911628733258994
+    second: TEXT BOX INNER_34
+  - first:
+      213: -6360267391921497022
+    second: TEXT BOX INNER_35
+  - first:
+      213: 1019373217596988525
+    second: TEXT BOX INNER_36
+  - first:
+      213: 6548360017836413613
+    second: TEXT BOX INNER_37
+  - first:
+      213: -4439451803516922054
+    second: TEXT BOX INNER_38
+  - first:
+      213: 4732031393558958643
+    second: TEXT BOX INNER_39
+  - first:
+      213: -4117008702552960840
+    second: TEXT BOX INNER_40
+  - first:
+      213: 7836250249989088731
+    second: TEXT BOX INNER_41
+  - first:
+      213: 1617030641659701976
+    second: TEXT BOX INNER_42
+  - first:
+      213: -6170799003774190054
+    second: TEXT BOX INNER_43
+  - first:
+      213: 695802383165392757
+    second: TEXT BOX INNER_44
+  - first:
+      213: -5186229450010490866
+    second: TEXT BOX INNER_45
+  - first:
+      213: 5325639010497882711
+    second: TEXT BOX INNER_46
+  - first:
+      213: -6252393205783671491
+    second: TEXT BOX INNER_47
+  - first:
+      213: -670206107975346631
+    second: TEXT BOX INNER_48
+  - first:
+      213: -8398819385578928094
+    second: TEXT BOX INNER_49
+  - first:
+      213: 4173452576383373902
+    second: TEXT BOX INNER_50
+  - first:
+      213: 4278484246039489988
+    second: TEXT BOX INNER_51
+  - first:
+      213: 9135373739352961228
+    second: TEXT BOX INNER_52
+  - first:
+      213: 7810188386731153036
+    second: TEXT BOX INNER_53
+  - first:
+      213: 217459610729290976
+    second: TEXT BOX INNER_54
+  - first:
+      213: -6060054852630133514
+    second: TEXT BOX INNER_55
+  - first:
+      213: 4892996121766040533
+    second: TEXT BOX INNER_56
+  - first:
+      213: 8545946559447299025
+    second: TEXT BOX INNER_57
+  - first:
+      213: 358479608408712273
+    second: TEXT BOX INNER_58
+  - first:
+      213: -7682723544612865298
+    second: TEXT BOX INNER_59
+  - first:
+      213: -6347247882784641180
+    second: TEXT BOX INNER_60
+  - first:
+      213: 3935978178276960374
+    second: TEXT BOX INNER_61
+  - first:
+      213: 2424341432588781406
+    second: TEXT BOX INNER_62
+  - first:
+      213: 3319324835184142948
+    second: TEXT BOX INNER_63
+  - first:
+      213: -7727894911959870341
+    second: TEXT BOX INNER_64
+  - first:
+      213: 7745624390257690753
+    second: TEXT BOX INNER_65
+  - first:
+      213: -2060708297134636427
+    second: TEXT BOX INNER_66
+  - first:
+      213: -953192008806183370
+    second: TEXT BOX INNER_67
+  - first:
+      213: 5707127036453491311
+    second: TEXT BOX INNER_68
+  - first:
+      213: 4818509777866719361
+    second: TEXT BOX INNER_69
+  - first:
+      213: 1709321353496714247
+    second: TEXT BOX INNER_70
+  - first:
+      213: 1898773847936078182
+    second: TEXT BOX INNER_71
+  - first:
+      213: 6609706815756895349
+    second: TEXT BOX INNER_72
+  - first:
+      213: -6201510994286929460
+    second: TEXT BOX INNER_73
+  - first:
+      213: 353632340401092960
+    second: TEXT BOX INNER_74
+  - first:
+      213: -121501206175266001
+    second: TEXT BOX INNER_75
+  - first:
+      213: 4759019251322678011
+    second: TEXT BOX INNER_76
+  - first:
+      213: -1214229878625539401
+    second: TEXT BOX INNER_77
+  - first:
+      213: 6083400835934666089
+    second: TEXT BOX INNER_78
+  - first:
+      213: -7555518970476283111
+    second: TEXT BOX INNER_79
+  - first:
+      213: 5329010358058371680
+    second: TEXT BOX INNER_80
+  - first:
+      213: -7341692710405645345
+    second: TEXT BOX INNER_81
+  - first:
+      213: -8890934291997774966
+    second: TEXT BOX INNER_82
+  - first:
+      213: 4087618032577733414
+    second: TEXT BOX INNER_83
+  - first:
+      213: 7402095596728012549
+    second: TEXT BOX INNER_84
+  - first:
+      213: 8506631586884909905
+    second: TEXT BOX INNER_85
+  - first:
+      213: 7695520244346958416
+    second: TEXT BOX INNER_86
+  - first:
+      213: -8911049943250405827
+    second: TEXT BOX INNER_87
+  - first:
+      213: -5612614265379320205
+    second: TEXT BOX INNER_88
+  - first:
+      213: 2959978176770508987
+    second: TEXT BOX INNER_89
+  - first:
+      213: -7793289160564428653
+    second: TEXT BOX INNER_90
+  - first:
+      213: -8268826373950020854
+    second: TEXT BOX INNER_91
+  - first:
+      213: -6111164454535869268
+    second: TEXT BOX INNER_92
+  - first:
+      213: -8689084810178719096
+    second: TEXT BOX INNER_93
+  - first:
+      213: 2204336796220903622
+    second: TEXT BOX INNER_94
+  - first:
+      213: 1661046612007875268
+    second: TEXT BOX INNER_95
+  - first:
+      213: 2291886098846105003
+    second: TEXT BOX INNER_96
+  - first:
+      213: -668076956755338981
+    second: TEXT BOX INNER_97
+  - first:
+      213: -8204254637790934526
+    second: TEXT BOX INNER_98
+  - first:
+      213: -3459445555162382975
+    second: TEXT BOX INNER_99
+  - first:
+      213: 4367058818546001306
+    second: TEXT BOX INNER_100
+  - first:
+      213: -8901290819968423119
+    second: TEXT BOX INNER_101
+  - first:
+      213: -3727400639556747225
+    second: TEXT BOX INNER_102
+  - first:
+      213: 725308139762508712
+    second: TEXT BOX INNER_103
+  - first:
+      213: 4866851685286421809
+    second: TEXT BOX INNER_104
+  - first:
+      213: -4828533335756544689
+    second: TEXT BOX INNER_105
+  - first:
+      213: -4962597822474041701
+    second: TEXT BOX INNER_106
+  - first:
+      213: 7426577848793505599
+    second: TEXT BOX INNER_107
+  - first:
+      213: 2586655151771336603
+    second: TEXT BOX INNER_108
+  - first:
+      213: 6224647874981851689
+    second: TEXT BOX INNER_109
+  - first:
+      213: 7863258266109628147
+    second: TEXT BOX INNER_110
+  - first:
+      213: -7047684274829423204
+    second: TEXT BOX INNER_111
+  - first:
+      213: 4790991201632073471
+    second: TEXT BOX INNER_112
+  - first:
+      213: 5604126626761813180
+    second: TEXT BOX INNER_113
+  - first:
+      213: -2574910523533545900
+    second: TEXT BOX INNER_114
+  - first:
+      213: -950760988923705248
+    second: TEXT BOX INNER_115
+  - first:
+      213: -8696894341400578649
+    second: TEXT BOX INNER_116
+  - first:
+      213: 934965055878432214
+    second: TEXT BOX INNER_117
+  - first:
+      213: 5967780480684007488
+    second: TEXT BOX INNER_118
+  - first:
+      213: -6970724653251941858
+    second: TEXT BOX INNER_119
+  - first:
+      213: -2529926178075407396
+    second: TEXT BOX INNER_120
+  - first:
+      213: 5866855211194006219
+    second: TEXT BOX INNER_121
+  - first:
+      213: 3133414961633153709
+    second: TEXT BOX INNER_122
+  - first:
+      213: 5769135555792312794
+    second: TEXT BOX INNER_123
+  - first:
+      213: -634450042865225120
+    second: TEXT BOX INNER_124
+  - first:
+      213: -7494034125271340730
+    second: TEXT BOX INNER_125
+  - first:
+      213: -2616312205125853503
+    second: TEXT BOX INNER_126
+  - first:
+      213: -8815931741116687194
+    second: TEXT BOX INNER_127
+  - first:
+      213: 7822211302290233657
+    second: TEXT BOX INNER_128
+  - first:
+      213: -3718340024835619692
+    second: TEXT BOX INNER_129
+  - first:
+      213: -3433350887891372191
+    second: TEXT BOX INNER_130
+  - first:
+      213: 8831393330306578352
+    second: TEXT BOX INNER_131
+  - first:
+      213: 3650477954751203522
+    second: TEXT BOX INNER_132
+  - first:
+      213: -3837560391870511155
+    second: TEXT BOX INNER_133
+  - first:
+      213: -3128836016124437184
+    second: TEXT BOX INNER_134
+  - first:
+      213: -7060857609497498214
+    second: TEXT BOX INNER_135
+  - first:
+      213: -1498437387847074845
+    second: TEXT BOX INNER_136
+  - first:
+      213: 7656758446120845998
+    second: TEXT BOX INNER_137
+  - first:
+      213: 6019280660598335628
+    second: TEXT BOX INNER_138
+  - first:
+      213: 3291808484219270131
+    second: TEXT BOX INNER_139
+  - first:
+      213: -4673628671876136658
+    second: TEXT BOX INNER_140
+  - first:
+      213: -2126107951343515327
+    second: TEXT BOX INNER_141
+  - first:
+      213: -7779681971607592960
+    second: TEXT BOX INNER_142
+  - first:
+      213: -3862800271868244562
+    second: TEXT BOX INNER_143
+  - first:
+      213: -3567796195241981238
+    second: TEXT BOX INNER_144
+  - first:
+      213: 2903407639050731650
+    second: TEXT BOX INNER_145
+  - first:
+      213: -5652195943114381148
+    second: TEXT BOX INNER_146
+  - first:
+      213: 7375824308822678691
+    second: TEXT BOX INNER_147
+  - first:
+      213: -1254017374348492354
+    second: TEXT BOX INNER_148
+  - first:
+      213: -5029040531518838670
+    second: TEXT BOX INNER_149
+  - first:
+      213: -1499272530981983237
+    second: TEXT BOX INNER_150
+  - first:
+      213: 2172485836704966523
+    second: TEXT BOX INNER_151
+  - first:
+      213: 3257754257861484603
+    second: TEXT BOX INNER_152
+  - first:
+      213: 575081273700307122
+    second: TEXT BOX INNER_153
+  - first:
+      213: -2818296827971981007
+    second: TEXT BOX INNER_154
+  - first:
+      213: 5665708422914486280
+    second: TEXT BOX INNER_155
+  - first:
+      213: -3256908058193603270
+    second: TEXT BOX INNER_156
+  - first:
+      213: -1487966679837019545
+    second: TEXT BOX INNER_157
+  - first:
+      213: -6923412672668540089
+    second: TEXT BOX INNER_158
+  - first:
+      213: 4751054420997163483
+    second: TEXT BOX INNER_159
+  - first:
+      213: -8298362612592972664
+    second: TEXT BOX INNER_160
+  - first:
+      213: 9001630074207697661
+    second: TEXT BOX INNER_161
+  - first:
+      213: -3878486492401518483
+    second: TEXT BOX INNER_162
+  - first:
+      213: -1757732020839369242
+    second: TEXT BOX INNER_163
+  - first:
+      213: 2858952805274036696
+    second: TEXT BOX INNER_164
+  - first:
+      213: -391780217605437076
+    second: TEXT BOX INNER_165
+  - first:
+      213: 5421943420867143855
+    second: TEXT BOX INNER_166
+  - first:
+      213: 7679785668341694107
+    second: TEXT BOX INNER_167
+  - first:
+      213: 4398172954271056919
+    second: TEXT BOX INNER_168
+  - first:
+      213: -2967726676034663440
+    second: TEXT BOX INNER_169
+  - first:
+      213: -2424049822521350112
+    second: TEXT BOX INNER_170
+  - first:
+      213: -1992971382881925462
+    second: TEXT BOX INNER_171
+  - first:
+      213: 5714423296585523769
+    second: TEXT BOX INNER_172
+  - first:
+      213: 4452627054684333947
+    second: TEXT BOX INNER_173
+  - first:
+      213: -7486166757275696875
+    second: TEXT BOX INNER_174
+  - first:
+      213: -8643762148939627677
+    second: TEXT BOX INNER_175
+  - first:
+      213: 867341370503862960
+    second: TEXT BOX INNER_176
+  - first:
+      213: -4944015795920309633
+    second: TEXT BOX INNER_177
+  - first:
+      213: 6458948948853256198
+    second: TEXT BOX INNER_178
+  - first:
+      213: 7884525899095201001
+    second: TEXT BOX INNER_179
+  - first:
+      213: 8350672297980218560
+    second: TEXT BOX INNER_180
+  - first:
+      213: -8610935130518313167
+    second: TEXT BOX INNER_181
+  - first:
+      213: 5660509685132961439
+    second: TEXT BOX INNER_182
+  - first:
+      213: -275849149863773903
+    second: TEXT BOX INNER_183
+  - first:
+      213: 919861333057964316
+    second: TEXT BOX INNER_184
+  - first:
+      213: -7271444491327292977
+    second: TEXT BOX INNER_185
+  - first:
+      213: -7494700583209458571
+    second: TEXT BOX INNER_186
+  - first:
+      213: -2396204843922896987
+    second: TEXT BOX INNER_187
+  - first:
+      213: -8355646694826972327
+    second: TEXT BOX INNER_188
+  - first:
+      213: 176156645955931447
+    second: TEXT BOX INNER_189
+  - first:
+      213: -3349770538473448136
+    second: TEXT BOX INNER_190
+  - first:
+      213: 7378156882219590828
+    second: TEXT BOX INNER_191
+  - first:
+      213: 2863822790901386867
+    second: TEXT BOX INNER_192
+  - first:
+      213: 9053156018623840674
+    second: TEXT BOX INNER_193
+  - first:
+      213: 7081876704032209416
+    second: TEXT BOX INNER_194
+  - first:
+      213: 1379489122816687251
+    second: TEXT BOX INNER_195
+  - first:
+      213: -6343482277617096171
+    second: TEXT BOX INNER_196
+  - first:
+      213: 8149798588095026048
+    second: TEXT BOX INNER_197
+  - first:
+      213: 1276067643830308693
+    second: TEXT BOX INNER_198
+  - first:
+      213: 325417700056667787
+    second: TEXT BOX INNER_199
+  - first:
+      213: -4316363378573905981
+    second: TEXT BOX INNER_200
+  - first:
+      213: 6387598690609814868
+    second: TEXT BOX INNER_201
+  - first:
+      213: 1564247931300116328
+    second: TEXT BOX INNER_202
+  - first:
+      213: -6668933298993877947
+    second: TEXT BOX INNER_203
+  - first:
+      213: 865938041678116410
+    second: TEXT BOX INNER_204
+  - first:
+      213: -8335247795059547972
+    second: TEXT BOX INNER_205
+  - first:
+      213: 2873702583791782839
+    second: TEXT BOX INNER_206
+  - first:
+      213: 6968751807385249794
+    second: TEXT BOX INNER_207
+  - first:
+      213: 8285791752117485285
+    second: TEXT BOX INNER_208
+  - first:
+      213: 214996536243818691
+    second: TEXT BOX INNER_209
+  - first:
+      213: -1970948314119360902
+    second: TEXT BOX INNER_210
+  - first:
+      213: 9140885888239343001
+    second: TEXT BOX INNER_211
+  - first:
+      213: 6606592109489983649
+    second: TEXT BOX INNER_212
+  - first:
+      213: -5494419686608455322
+    second: TEXT BOX INNER_213
+  - first:
+      213: 5470759085009243406
+    second: TEXT BOX INNER_214
+  - first:
+      213: 1326252131166601366
+    second: TEXT BOX INNER_215
+  - first:
+      213: -2645676844227134786
+    second: TEXT BOX INNER_216
+  - first:
+      213: 8131624566549785122
+    second: TEXT BOX INNER_217
+  - first:
+      213: 1903774960689907675
+    second: TEXT BOX INNER_218
+  - first:
+      213: -6784313735210963402
+    second: TEXT BOX INNER_219
+  - first:
+      213: 4208866145993594384
+    second: TEXT BOX INNER_220
+  - first:
+      213: 1715781562169963923
+    second: TEXT BOX INNER_221
+  - first:
+      213: -1914627972520961942
+    second: TEXT BOX INNER_222
+  - first:
+      213: -6608201277169639163
+    second: TEXT BOX INNER_223
+  - first:
+      213: -1084370121079274487
+    second: TEXT BOX INNER_224
+  - first:
+      213: -1584417399992647420
+    second: TEXT BOX INNER_225
+  - first:
+      213: -2382799256543018475
+    second: TEXT BOX INNER_226
+  - first:
+      213: 2609268975723676993
+    second: TEXT BOX INNER_227
+  - first:
+      213: 959773339085337314
+    second: TEXT BOX INNER_228
+  - first:
+      213: -2931308895181535928
+    second: TEXT BOX INNER_229
+  - first:
+      213: -3348013171520309539
+    second: TEXT BOX INNER_230
+  - first:
+      213: 2559178886622967993
+    second: TEXT BOX INNER_231
+  - first:
+      213: 5211829875779840313
+    second: TEXT BOX INNER_232
+  - first:
+      213: -598591379023649908
+    second: TEXT BOX INNER_233
+  - first:
+      213: 1672704197372995398
+    second: TEXT BOX INNER_234
+  - first:
+      213: -52785217040020637
+    second: TEXT BOX INNER_235
+  - first:
+      213: -1488978164318674744
+    second: TEXT BOX INNER_236
+  - first:
+      213: 7561745633472896386
+    second: TEXT BOX INNER_237
+  - first:
+      213: -6517062080955219531
+    second: TEXT BOX INNER_238
+  - first:
+      213: -8357605449514171916
+    second: TEXT BOX INNER_239
+  - first:
+      213: 7835753237457463925
+    second: TEXT BOX INNER_240
+  - first:
+      213: 8934215017791109039
+    second: TEXT BOX INNER_241
+  - first:
+      213: -3658746035991096696
+    second: TEXT BOX INNER_242
+  - first:
+      213: -5827710829129070640
+    second: TEXT BOX INNER_243
+  - first:
+      213: 8561921761598369902
+    second: TEXT BOX INNER_244
+  - first:
+      213: 5224100460510637667
+    second: TEXT BOX INNER_245
+  - first:
+      213: 7479258554538560892
+    second: TEXT BOX INNER_246
+  - first:
+      213: 2143763339685571310
+    second: TEXT BOX INNER_247
+  - first:
+      213: -3808778543102383288
+    second: TEXT BOX INNER_248
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TEXT BOX INNER_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 506
+        width: 131
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c7958963fe03ba0800000000000000
+      internalID: -6111121676578489280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_1
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 588
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1606145a59f4fcc00800000000000000
+      internalID: 923043952775487585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 588
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0758989b2e23580800000000000000
+      internalID: -8848761031325552403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_3
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 588
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e5b46711fa3a670800000000000000
+      internalID: 8548869007213288973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_4
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 588
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5dbd617a1597e20800000000000000
+      internalID: 3348797576011568593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_5
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 588
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e2353ab383638d0800000000000000
+      internalID: -2867042283980378516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_6
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 588
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb63b370d244c480800000000000000
+      internalID: -8879899102206006283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_7
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 588
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98a9d6224734e250800000000000000
+      internalID: 5972959763059288219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_8
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 588
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aed064df3769100800000000000000
+      internalID: 114406372183763482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 588
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b47398b85772f3f0800000000000000
+      internalID: -868500555191585612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 588
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0050d6947cced5d10800000000000000
+      internalID: 2116107740608529664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_11
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 588
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a38a20c531d0bd0800000000000000
+      internalID: -2662450518803596733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_12
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 588
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dff401cdf3961ed0800000000000000
+      internalID: -2443603029727576104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_13
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 546
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da71bdc26d5cc5150800000000000000
+      internalID: 5862778338595772333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_14
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8783f316bec9a00800000000000000
+      internalID: 764744839651162278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_15
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 541
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c2d7fd180c67530800000000000000
+      internalID: 3852478195294874679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_16
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 563
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064f961407fd68e00800000000000000
+      internalID: 1046769636637013088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_17
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 546
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b04a275b979b90d0800000000000000
+      internalID: -3414969198992277328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_18
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 541
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325469ce09da27c50800000000000000
+      internalID: 6661577636790551843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_19
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f627470f0d43451c0800000000000000
+      internalID: -4515926454353759633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_20
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c4cb78fe3214710800000000000000
+      internalID: 1675660048039955515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 546
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76218424ce04a360800000000000000
+      internalID: 7179879941524235902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_22
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 546
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7addf3125492a0f90800000000000000
+      internalID: -6986726495024587353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_23
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6c10d05138d9610800000000000000
+      internalID: 1629602766613759708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_24
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 546
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3adb681b5fd5330800000000000000
+      internalID: 3701384611587007448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_25
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 546
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6dc757a3108b9a0800000000000000
+      internalID: -6217217934994123080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_26
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 563
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfa2ec00a05304d0800000000000000
+      internalID: -3169601064397525029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_27
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 546
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6bb69f275551540800000000000000
+      internalID: 4977978915427169962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_28
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7d4271908620660800000000000000
+      internalID: 7350551930074355634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_29
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 546
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff466868b6fde63e0800000000000000
+      internalID: -2058462326750288641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_30
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0143f3ed22144c550800000000000000
+      internalID: 6180136206672540688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_31
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 546
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3582323cea32cb1c0800000000000000
+      internalID: -4486671895262713773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_32
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 563
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2073254e04db34f0800000000000000
+      internalID: -847850947074625491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_33
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4249bce3c42ddc0800000000000000
+      internalID: -3615743718237920091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_34
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03e15e82264f48c0800000000000000
+      internalID: -4012911628733258994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_35
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 546
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cd404518acbb7a0800000000000000
+      internalID: -6360267391921497022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_36
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c5a606a8a852e00800000000000000
+      internalID: 1019373217596988525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_37
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 541
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da29284ddb270ea50800000000000000
+      internalID: 6548360017836413613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_38
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3718ed1b16e362c0800000000000000
+      internalID: -4439451803516922054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_39
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 546
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33214172b7d8ba140800000000000000
+      internalID: 4732031393558958643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_40
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 563
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0932bd5627dd6c0800000000000000
+      internalID: -4117008702552960840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_41
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 546
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd56aa98514ffbc60800000000000000
+      internalID: 7836250249989088731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da6c0b1dc8d07610800000000000000
+      internalID: 1617030641659701976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_43
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 541
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e74b7100bec5aa0800000000000000
+      internalID: -6170799003774190054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_44
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577817ab49cf7a900800000000000000
+      internalID: 695802383165392757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_45
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 546
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0884740bcfc608b0800000000000000
+      internalID: -5186229450010490866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_46
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 541
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a60bea67878e940800000000000000
+      internalID: 5325639010497882711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_47
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 546
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dc23581890b39a0800000000000000
+      internalID: -6252393205783671491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_48
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 563
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93615df7813f2b6f0800000000000000
+      internalID: -670206107975346631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_49
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22847e58446617b80800000000000000
+      internalID: -8398819385578928094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_50
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 546
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42154e91051be930800000000000000
+      internalID: 4173452576383373902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_51
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 546
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cde94ed0ca306b30800000000000000
+      internalID: 4278484246039489988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_52
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 552
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0b090c30e57ce70800000000000000
+      internalID: 9135373739352961228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341
+        width: 145
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86ddf325fc536c60800000000000000
+      internalID: 7810188386731153036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_54
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 413
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec93822d52940300800000000000000
+      internalID: 217459610729290976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_55
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 417
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f44995183c56eba0800000000000000
+      internalID: -6060054852630133514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_56
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 417
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d39a3d6c0a67e340800000000000000
+      internalID: 4892996121766040533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_57
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 417
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3f3511e1d499670800000000000000
+      internalID: 8545946559447299025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_58
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 417
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1542c66fd4399f400800000000000000
+      internalID: 358479608408712273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_59
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 417
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaf1d714ab716590800000000000000
+      internalID: -7682723544612865298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_60
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 417
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f65450eab0ae7a0800000000000000
+      internalID: -6347247882784641180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_61
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 417
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67823e7ac476f9630800000000000000
+      internalID: 3935978178276960374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_62
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 417
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5747bf20bdf4a120800000000000000
+      internalID: 2424341432588781406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_63
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 417
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a684fd95c901e20800000000000000
+      internalID: 3319324835184142948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_64
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 417
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74551f858001c490800000000000000
+      internalID: -7727894911959870341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_65
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 417
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18849e8485cfd7b60800000000000000
+      internalID: 7745624390257690753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_66
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 417
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572079bc8b4e663e0800000000000000
+      internalID: -2060708297134636427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_67
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 417
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ecd501be495c2f0800000000000000
+      internalID: -953192008806183370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_68
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 417
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6296df4dc9c33f40800000000000000
+      internalID: 5707127036453491311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_69
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 417
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1800e780d19ced240800000000000000
+      internalID: 4818509777866719361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_70
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 417
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c5922f6bab8b710800000000000000
+      internalID: 1709321353496714247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_71
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 417
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661180b21ccc95a10800000000000000
+      internalID: 1898773847936078182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_72
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 417
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5740ba644556abb50800000000000000
+      internalID: 6609706815756895349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_73
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 417
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc919d29b9ecfe9a0800000000000000
+      internalID: -6201510994286929460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_74
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 417
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06972be6dba58e400800000000000000
+      internalID: 353632340401092960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_75
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 408
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b4426fb47505ef0800000000000000
+      internalID: -121501206175266001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_76
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 375
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa65527bce6b0240800000000000000
+      internalID: 4759019251322678011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_77
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baebd0db50362fe0800000000000000
+      internalID: -1214229878625539401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_78
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 375
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d333c34d49c6450800000000000000
+      internalID: 6083400835934666089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_79
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 391
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b3907f687652790800000000000000
+      internalID: -7555518970476283111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_80
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 375
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a4274bfa274f940800000000000000
+      internalID: 5329010358058371680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_81
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb523ab0611d1a90800000000000000
+      internalID: -7341692710405645345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_82
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b222c1e5e0d9480800000000000000
+      internalID: -8890934291997774966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_83
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 375
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e64981f22ab830800000000000000
+      internalID: 4087618032577733414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_84
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fc47c2ab689b660800000000000000
+      internalID: 7402095596728012549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_85
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 375
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b7463bb50ad0670800000000000000
+      internalID: 8506631586884909905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_86
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052b02eb3eafbca60800000000000000
+      internalID: 7695520244346958416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_87
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d367bc41a47955480800000000000000
+      internalID: -8911049943250405827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_88
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 375
+        width: 57
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e86c2001dfb12b0800000000000000
+      internalID: -5612614265379320205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_89
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 375
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb880591874f31920800000000000000
+      internalID: 2959978176770508987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_90
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390b7a09ccca8d390800000000000000
+      internalID: -7793289160564428653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_91
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 375
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03e357193a3f3d80800000000000000
+      internalID: -8268826373950020854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_92
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 375
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac45639e48c03ba0800000000000000
+      internalID: -6111164454535869268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_93
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 369
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8821e02e66b2a6780800000000000000
+      internalID: -8689084810178719096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_94
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0d11813a0679e10800000000000000
+      internalID: 2204336796220903622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_95
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 375
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c27810d7193d0710800000000000000
+      internalID: 1661046612007875268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_96
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badb063934a6ecf10800000000000000
+      internalID: 2291886098846105003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_97
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1959f52c838ab6f0800000000000000
+      internalID: -668076956755338981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_98
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 375
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ace9bffd1a42e80800000000000000
+      internalID: -8204254637790934526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_99
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 375
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dfdb4b8949dffc0800000000000000
+      internalID: -3459445555162382975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_100
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95eba89bd8ea9c30800000000000000
+      internalID: 4367058818546001306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_101
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 369
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b26590923487480800000000000000
+      internalID: -8901290819968423119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_102
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72008afeddc954cc0800000000000000
+      internalID: -3727400639556747225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_103
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a36e3709efc01a00800000000000000
+      internalID: 725308139762508712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_104
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 369
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135220472d78a8340800000000000000
+      internalID: 4866851685286421809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_105
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f456918838a9dfcb0800000000000000
+      internalID: -4828533335756544689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_106
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 375
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96ce4cc29f412bb0800000000000000
+      internalID: -4962597822474041701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_107
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f1f1ea431801760800000000000000
+      internalID: 7426577848793505599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_108
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 369
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fb3c5e725a5e320800000000000000
+      internalID: 2586655151771336603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_109
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922fe204344626650800000000000000
+      internalID: 6224647874981851689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_110
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe4e905bb7ef1d60800000000000000
+      internalID: 7863258266109628147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_111
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 369
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d8fa50e78913e90800000000000000
+      internalID: -7047684274829423204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_112
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 375
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff63d473d150d7240800000000000000
+      internalID: 4790991201632073471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_113
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc2270a97bd5cd40800000000000000
+      internalID: 5604126626761813180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_114
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 380
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e2e547584144cd0800000000000000
+      internalID: -2574910523533545900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_115
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 375
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06847ecfae73ec2f0800000000000000
+      internalID: -950760988923705248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_116
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 370
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b6b3bcac6e4780800000000000000
+      internalID: -8696894341400578649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_117
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d58901c3c9a9fc00800000000000000
+      internalID: 934965055878432214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_118
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 345
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0402ea08ab0d1d250800000000000000
+      internalID: 5967780480684007488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_119
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 345
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a2cdf3cd2034f90800000000000000
+      internalID: -6970724653251941858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_120
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 346
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb8adf8b85e3ecd0800000000000000
+      internalID: -2529926178075407396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 138
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca3edb0bb14b6150800000000000000
+      internalID: 5866855211194006219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_122
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 270
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2d90a5e402c7b20800000000000000
+      internalID: 3133414961633153709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_123
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 269
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad99318c836101050800000000000000
+      internalID: 5769135555792312794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_124
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 270
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06279472c0bf137f0800000000000000
+      internalID: -634450042865225120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_125
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 269
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649eb8c0ba7dff790800000000000000
+      internalID: -7494034125271340730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_126
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 269
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce54f749edf0bbd0800000000000000
+      internalID: -2616312205125853503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_127
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 270
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac16ae4ac487a580800000000000000
+      internalID: -8815931741116687194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_128
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 269
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9391e0f4cb31e8c60800000000000000
+      internalID: 7822211302290233657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_129
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 269
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4944e81b27dc56cc0800000000000000
+      internalID: -3718340024835619692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_130
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 270
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16776f1ee894a50d0800000000000000
+      internalID: -3433350887891372191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_131
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 269
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b77da471796f8a70800000000000000
+      internalID: 8831393330306578352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_132
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 269
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c80759db5a19a230800000000000000
+      internalID: 3650477954751203522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_133
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 269
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc70376e72f3ebac0800000000000000
+      internalID: -3837560391870511155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_134
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 269
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d547a78342494d0800000000000000
+      internalID: -3128836016124437184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_135
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 270
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9da9480a6bc20e90800000000000000
+      internalID: -7060857609497498214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_136
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 269
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebf533822b743be0800000000000000
+      internalID: -1498437387847074845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_137
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 261
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea241005d35424a60800000000000000
+      internalID: 7656758446120845998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_138
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 270
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88a75a8ed7c88350800000000000000
+      internalID: 6019280660598335628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_139
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 269
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3b18a206adead20800000000000000
+      internalID: 3291808484219270131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_140
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 270
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e210eb02c7fe32fb0800000000000000
+      internalID: -4673628671876136658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_141
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 228
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1494906351c8e72e0800000000000000
+      internalID: -2126107951343515327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_142
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 228
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000a1d02774090490800000000000000
+      internalID: -7779681971607592960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_143
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadc2056e93946ac0800000000000000
+      internalID: -3862800271868244562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_144
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca8c9f6344ac7ec0800000000000000
+      internalID: -3567796195241981238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_145
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 228
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28046c36dd9fa4820800000000000000
+      internalID: 2903407639050731650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_146
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 227
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a863c18cbd5f81b0800000000000000
+      internalID: -5652195943114381148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_147
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 228
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac111d41213c5660800000000000000
+      internalID: 7375824308822678691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_148
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 222
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb14ac397d5d89ee0800000000000000
+      internalID: -1254017374348492354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_149
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 228
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27827c51842453ab0800000000000000
+      internalID: -5029040531518838670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_150
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb61599393813be0800000000000000
+      internalID: -1499272530981983237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_151
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 228
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77ed50bb58362e10800000000000000
+      internalID: 2172485836704966523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_152
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 222
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30a959bc3ed53d20800000000000000
+      internalID: 3257754257861484603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_153
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 227
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0d2eb1f591bf700800000000000000
+      internalID: 575081273700307122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_154
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 228
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131be1987f563e8d0800000000000000
+      internalID: -2818296827971981007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_155
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 227
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800b1ccdac3a0ae40800000000000000
+      internalID: 5665708422914486280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_156
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35534d70632dc2d0800000000000000
+      internalID: -3256908058193603270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_157
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 228
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76272b2303ea95be0800000000000000
+      internalID: -1487966679837019545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_158
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 227
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74367242bd81bef90800000000000000
+      internalID: -6923412672668540089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_159
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 222
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9c510e2d22fe140800000000000000
+      internalID: 4751054420997163483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_160
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 227
+        width: 51
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c6303ab2b46dc80800000000000000
+      internalID: -8298362612592972664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_161
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 228
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa7f9c1cd63cec70800000000000000
+      internalID: 9001630074207697661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_162
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 228
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68b1429519dc2ac0800000000000000
+      internalID: -3878486492401518483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_163
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 228
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e53a873a084b97e0800000000000000
+      internalID: -1757732020839369242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_164
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 227
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d927f3dd6a0da720800000000000000
+      internalID: 2858952805274036696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_165
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 222
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c694a93c7fd109af0800000000000000
+      internalID: -391780217605437076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_166
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa86d0980dc9e3b40800000000000000
+      internalID: 5421943420867143855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_167
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e74a84064149a60800000000000000
+      internalID: 7679785668341694107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_168
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 227
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7148e08dff2790d30800000000000000
+      internalID: 4398172954271056919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_169
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 228
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbc084df4480d6d0800000000000000
+      internalID: -2967726676034663440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_170
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 227
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02824c2978b0c5ed0800000000000000
+      internalID: -2424049822521350112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_171
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 227
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6cdc3261b8754e0800000000000000
+      internalID: -1992971382881925462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_172
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932623146b5bd4f40800000000000000
+      internalID: 5714423296585523769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_173
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 228
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77e0c717b8eacd30800000000000000
+      internalID: 4452627054684333947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_174
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 228
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5118e376ffacb1890800000000000000
+      internalID: -7486166757275696875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_175
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 222
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3638c754f103b0880800000000000000
+      internalID: -8643762148939627677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_176
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 195
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba12ef816a690c00800000000000000
+      internalID: 867341370503862960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_177
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 195
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72ff3004d3536bb0800000000000000
+      internalID: -4944015795920309633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_178
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 195
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600f7c619dbc2a950800000000000000
+      internalID: 6458948948853256198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_179
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 195
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4dfedf7867b6d60800000000000000
+      internalID: 7884525899095201001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_180
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 190
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc4ec4163c83e370800000000000000
+      internalID: 8350672297980218560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_181
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 195
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13726891f10df7880800000000000000
+      internalID: -8610935130518313167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_182
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 195
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f962206619b2e8e40800000000000000
+      internalID: 5660509685132961439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_183
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 190
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139b6c2e8acfb2cf0800000000000000
+      internalID: -275849149863773903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_184
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 195
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19898f320104cc00800000000000000
+      internalID: 919861333057964316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_185
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9377ac2c3a61b90800000000000000
+      internalID: -7271444491327292977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_186
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 163
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57423e737897df790800000000000000
+      internalID: -7494700583209458571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_187
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 133
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7c7ecd368febed0800000000000000
+      internalID: -2396204843922896987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_188
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95beb26e997ca0c80800000000000000
+      internalID: -8355646694826972327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_189
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 87
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d07034985d17200800000000000000
+      internalID: 176156645955931447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_190
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 86
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d983f61793381d0800000000000000
+      internalID: -3349770538473448136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_191
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 87
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca46dcdd79a746660800000000000000
+      internalID: 7378156882219590828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_192
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 86
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e4857b7a75eb720800000000000000
+      internalID: 2863822790901386867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_193
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 86
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1834aee6543ad70800000000000000
+      internalID: 9053156018623840674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_194
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 106
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a34f64751e74260800000000000000
+      internalID: 7081876704032209416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_195
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 87
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cf0016c0ee42310800000000000000
+      internalID: 1379489122816687251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_196
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 87
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aa5ab4a7c67f7a0800000000000000
+      internalID: -6343482277617096171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_197
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 86
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083526ae2a6e91170800000000000000
+      internalID: 8149798588095026048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_198
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 87
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f00ebd2c085b110800000000000000
+      internalID: 1276067643830308693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_199
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 87
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86908f8cad148400800000000000000
+      internalID: 325417700056667787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_200
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 87
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfe89250623914c0800000000000000
+      internalID: -4316363378573905981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_201
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 86
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d5c898a2f45a850800000000000000
+      internalID: 6387598690609814868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_202
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 87
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86778cda43355b510800000000000000
+      internalID: 1564247931300116328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_203
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 86
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c22b28f703373a0800000000000000
+      internalID: -6668933298993877947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_204
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 87
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36b8bb9f0e640c00800000000000000
+      internalID: 865938041678116410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_205
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 86
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb02e9cda40435c80800000000000000
+      internalID: -8335247795059547972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_206
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 45
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb0801464171e720800000000000000
+      internalID: 2873702583791782839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_207
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2082f07c8daf5b060800000000000000
+      internalID: 6968751807385249794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_208
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 45
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eef2d3d2bb0df270800000000000000
+      internalID: 8285791752117485285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_209
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 39
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c090cae532dbf200800000000000000
+      internalID: 214996536243818691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_210
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ea24a63f8c5a4e0800000000000000
+      internalID: -1970948314119360902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_211
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99513ece843fade70800000000000000
+      internalID: 9140885888239343001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_212
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a09c0635845fab50800000000000000
+      internalID: 6606592109489983649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_213
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6693accd766efb3b0800000000000000
+      internalID: -5494419686608455322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_214
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d87b9076a0ceb40800000000000000
+      internalID: 5470759085009243406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_215
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6904ac8594bc76210800000000000000
+      internalID: 1326252131166601366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_216
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 44
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba7d557deaa84bd0800000000000000
+      internalID: -2645676844227134786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_217
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 44
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a2a08c57559d070800000000000000
+      internalID: 8131624566549785122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_218
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 45
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd784387d319b6a10800000000000000
+      internalID: 1903774960689907675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_219
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e62f74a9649d1a0800000000000000
+      internalID: -6784313735210963402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_220
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 45
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0169d13d575e86a30800000000000000
+      internalID: 4208866145993594384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_221
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3953e4d7d3eafc710800000000000000
+      internalID: 1715781562169963923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_222
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 39
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a689cdcc000ed65e0800000000000000
+      internalID: -1914627972520961942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_223
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 44
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501650e33f3fa44a0800000000000000
+      internalID: -6608201277169639163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_224
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904c500ce1b83f0f0800000000000000
+      internalID: -1084370121079274487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_225
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 44
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4018d71f4c4030ae0800000000000000
+      internalID: -1584417399992647420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_226
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51240b663b89eeed0800000000000000
+      internalID: -2382799256543018475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_227
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 45
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14505751f4cf53420800000000000000
+      internalID: 2609268975723676993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_228
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2721d44ccc15d00800000000000000
+      internalID: 959773339085337314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_229
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 45
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84503cf2716e157d0800000000000000
+      internalID: -2931308895181535928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_230
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6f33052c77981d0800000000000000
+      internalID: -3348013171520309539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_231
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b877d563a7048320800000000000000
+      internalID: 2559178886622967993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_232
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93920a798a3245840800000000000000
+      internalID: 5211829875779840313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_233
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 45
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c832fafef4061b7f0800000000000000
+      internalID: -598591379023649908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_234
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 45
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647e8baea93a63710800000000000000
+      internalID: 1672704197372995398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_235
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 44
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b00f0ff18744ff0800000000000000
+      internalID: -52785217040020637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_236
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 44
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0e87d9f36165be0800000000000000
+      internalID: -1488978164318674744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_237
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 44
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d530df697b0f860800000000000000
+      internalID: 7561745633472896386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_238
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 44
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b10f75f09ebe85a0800000000000000
+      internalID: -6517062080955219531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_239
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 44
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1c6d8cf12d30c80800000000000000
+      internalID: -8357605449514171916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_240
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 40
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ae44acd003ebc60800000000000000
+      internalID: 7835753237457463925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_241
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 12
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa736622935bcfb70800000000000000
+      internalID: 8934215017791109039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_242
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 12
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882d1697dd5893dc0800000000000000
+      internalID: -3658746035991096696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_243
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 12
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d78010a0efcf1fa0800000000000000
+      internalID: -5827710829129070640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_244
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 12
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60f1caaa7e02d670800000000000000
+      internalID: 8561921761598369902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_245
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 12
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ee0bbb0bbbf7840800000000000000
+      internalID: 5224100460510637667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_246
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 12
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d829e470aabc760800000000000000
+      internalID: 7479258554538560892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_247
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 12
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaa678366d20cd10800000000000000
+      internalID: 2143763339685571310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TEXT BOX INNER_248
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ba0464810842bc0800000000000000
+      internalID: -3808778543102383288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TEXT BOX INNER_0: -6111121676578489280
+      TEXT BOX INNER_1: 923043952775487585
+      TEXT BOX INNER_10: 2116107740608529664
+      TEXT BOX INNER_100: 4367058818546001306
+      TEXT BOX INNER_101: -8901290819968423119
+      TEXT BOX INNER_102: -3727400639556747225
+      TEXT BOX INNER_103: 725308139762508712
+      TEXT BOX INNER_104: 4866851685286421809
+      TEXT BOX INNER_105: -4828533335756544689
+      TEXT BOX INNER_106: -4962597822474041701
+      TEXT BOX INNER_107: 7426577848793505599
+      TEXT BOX INNER_108: 2586655151771336603
+      TEXT BOX INNER_109: 6224647874981851689
+      TEXT BOX INNER_11: -2662450518803596733
+      TEXT BOX INNER_110: 7863258266109628147
+      TEXT BOX INNER_111: -7047684274829423204
+      TEXT BOX INNER_112: 4790991201632073471
+      TEXT BOX INNER_113: 5604126626761813180
+      TEXT BOX INNER_114: -2574910523533545900
+      TEXT BOX INNER_115: -950760988923705248
+      TEXT BOX INNER_116: -8696894341400578649
+      TEXT BOX INNER_117: 934965055878432214
+      TEXT BOX INNER_118: 5967780480684007488
+      TEXT BOX INNER_119: -6970724653251941858
+      TEXT BOX INNER_12: -2443603029727576104
+      TEXT BOX INNER_120: -2529926178075407396
+      TEXT BOX INNER_121: 5866855211194006219
+      TEXT BOX INNER_122: 3133414961633153709
+      TEXT BOX INNER_123: 5769135555792312794
+      TEXT BOX INNER_124: -634450042865225120
+      TEXT BOX INNER_125: -7494034125271340730
+      TEXT BOX INNER_126: -2616312205125853503
+      TEXT BOX INNER_127: -8815931741116687194
+      TEXT BOX INNER_128: 7822211302290233657
+      TEXT BOX INNER_129: -3718340024835619692
+      TEXT BOX INNER_13: 5862778338595772333
+      TEXT BOX INNER_130: -3433350887891372191
+      TEXT BOX INNER_131: 8831393330306578352
+      TEXT BOX INNER_132: 3650477954751203522
+      TEXT BOX INNER_133: -3837560391870511155
+      TEXT BOX INNER_134: -3128836016124437184
+      TEXT BOX INNER_135: -7060857609497498214
+      TEXT BOX INNER_136: -1498437387847074845
+      TEXT BOX INNER_137: 7656758446120845998
+      TEXT BOX INNER_138: 6019280660598335628
+      TEXT BOX INNER_139: 3291808484219270131
+      TEXT BOX INNER_14: 764744839651162278
+      TEXT BOX INNER_140: -4673628671876136658
+      TEXT BOX INNER_141: -2126107951343515327
+      TEXT BOX INNER_142: -7779681971607592960
+      TEXT BOX INNER_143: -3862800271868244562
+      TEXT BOX INNER_144: -3567796195241981238
+      TEXT BOX INNER_145: 2903407639050731650
+      TEXT BOX INNER_146: -5652195943114381148
+      TEXT BOX INNER_147: 7375824308822678691
+      TEXT BOX INNER_148: -1254017374348492354
+      TEXT BOX INNER_149: -5029040531518838670
+      TEXT BOX INNER_15: 3852478195294874679
+      TEXT BOX INNER_150: -1499272530981983237
+      TEXT BOX INNER_151: 2172485836704966523
+      TEXT BOX INNER_152: 3257754257861484603
+      TEXT BOX INNER_153: 575081273700307122
+      TEXT BOX INNER_154: -2818296827971981007
+      TEXT BOX INNER_155: 5665708422914486280
+      TEXT BOX INNER_156: -3256908058193603270
+      TEXT BOX INNER_157: -1487966679837019545
+      TEXT BOX INNER_158: -6923412672668540089
+      TEXT BOX INNER_159: 4751054420997163483
+      TEXT BOX INNER_16: 1046769636637013088
+      TEXT BOX INNER_160: -8298362612592972664
+      TEXT BOX INNER_161: 9001630074207697661
+      TEXT BOX INNER_162: -3878486492401518483
+      TEXT BOX INNER_163: -1757732020839369242
+      TEXT BOX INNER_164: 2858952805274036696
+      TEXT BOX INNER_165: -391780217605437076
+      TEXT BOX INNER_166: 5421943420867143855
+      TEXT BOX INNER_167: 7679785668341694107
+      TEXT BOX INNER_168: 4398172954271056919
+      TEXT BOX INNER_169: -2967726676034663440
+      TEXT BOX INNER_17: -3414969198992277328
+      TEXT BOX INNER_170: -2424049822521350112
+      TEXT BOX INNER_171: -1992971382881925462
+      TEXT BOX INNER_172: 5714423296585523769
+      TEXT BOX INNER_173: 4452627054684333947
+      TEXT BOX INNER_174: -7486166757275696875
+      TEXT BOX INNER_175: -8643762148939627677
+      TEXT BOX INNER_176: 867341370503862960
+      TEXT BOX INNER_177: -4944015795920309633
+      TEXT BOX INNER_178: 6458948948853256198
+      TEXT BOX INNER_179: 7884525899095201001
+      TEXT BOX INNER_18: 6661577636790551843
+      TEXT BOX INNER_180: 8350672297980218560
+      TEXT BOX INNER_181: -8610935130518313167
+      TEXT BOX INNER_182: 5660509685132961439
+      TEXT BOX INNER_183: -275849149863773903
+      TEXT BOX INNER_184: 919861333057964316
+      TEXT BOX INNER_185: -7271444491327292977
+      TEXT BOX INNER_186: -7494700583209458571
+      TEXT BOX INNER_187: -2396204843922896987
+      TEXT BOX INNER_188: -8355646694826972327
+      TEXT BOX INNER_189: 176156645955931447
+      TEXT BOX INNER_19: -4515926454353759633
+      TEXT BOX INNER_190: -3349770538473448136
+      TEXT BOX INNER_191: 7378156882219590828
+      TEXT BOX INNER_192: 2863822790901386867
+      TEXT BOX INNER_193: 9053156018623840674
+      TEXT BOX INNER_194: 7081876704032209416
+      TEXT BOX INNER_195: 1379489122816687251
+      TEXT BOX INNER_196: -6343482277617096171
+      TEXT BOX INNER_197: 8149798588095026048
+      TEXT BOX INNER_198: 1276067643830308693
+      TEXT BOX INNER_199: 325417700056667787
+      TEXT BOX INNER_2: -8848761031325552403
+      TEXT BOX INNER_20: 1675660048039955515
+      TEXT BOX INNER_200: -4316363378573905981
+      TEXT BOX INNER_201: 6387598690609814868
+      TEXT BOX INNER_202: 1564247931300116328
+      TEXT BOX INNER_203: -6668933298993877947
+      TEXT BOX INNER_204: 865938041678116410
+      TEXT BOX INNER_205: -8335247795059547972
+      TEXT BOX INNER_206: 2873702583791782839
+      TEXT BOX INNER_207: 6968751807385249794
+      TEXT BOX INNER_208: 8285791752117485285
+      TEXT BOX INNER_209: 214996536243818691
+      TEXT BOX INNER_21: 7179879941524235902
+      TEXT BOX INNER_210: -1970948314119360902
+      TEXT BOX INNER_211: 9140885888239343001
+      TEXT BOX INNER_212: 6606592109489983649
+      TEXT BOX INNER_213: -5494419686608455322
+      TEXT BOX INNER_214: 5470759085009243406
+      TEXT BOX INNER_215: 1326252131166601366
+      TEXT BOX INNER_216: -2645676844227134786
+      TEXT BOX INNER_217: 8131624566549785122
+      TEXT BOX INNER_218: 1903774960689907675
+      TEXT BOX INNER_219: -6784313735210963402
+      TEXT BOX INNER_22: -6986726495024587353
+      TEXT BOX INNER_220: 4208866145993594384
+      TEXT BOX INNER_221: 1715781562169963923
+      TEXT BOX INNER_222: -1914627972520961942
+      TEXT BOX INNER_223: -6608201277169639163
+      TEXT BOX INNER_224: -1084370121079274487
+      TEXT BOX INNER_225: -1584417399992647420
+      TEXT BOX INNER_226: -2382799256543018475
+      TEXT BOX INNER_227: 2609268975723676993
+      TEXT BOX INNER_228: 959773339085337314
+      TEXT BOX INNER_229: -2931308895181535928
+      TEXT BOX INNER_23: 1629602766613759708
+      TEXT BOX INNER_230: -3348013171520309539
+      TEXT BOX INNER_231: 2559178886622967993
+      TEXT BOX INNER_232: 5211829875779840313
+      TEXT BOX INNER_233: -598591379023649908
+      TEXT BOX INNER_234: 1672704197372995398
+      TEXT BOX INNER_235: -52785217040020637
+      TEXT BOX INNER_236: -1488978164318674744
+      TEXT BOX INNER_237: 7561745633472896386
+      TEXT BOX INNER_238: -6517062080955219531
+      TEXT BOX INNER_239: -8357605449514171916
+      TEXT BOX INNER_24: 3701384611587007448
+      TEXT BOX INNER_240: 7835753237457463925
+      TEXT BOX INNER_241: 8934215017791109039
+      TEXT BOX INNER_242: -3658746035991096696
+      TEXT BOX INNER_243: -5827710829129070640
+      TEXT BOX INNER_244: 8561921761598369902
+      TEXT BOX INNER_245: 5224100460510637667
+      TEXT BOX INNER_246: 7479258554538560892
+      TEXT BOX INNER_247: 2143763339685571310
+      TEXT BOX INNER_248: -3808778543102383288
+      TEXT BOX INNER_25: -6217217934994123080
+      TEXT BOX INNER_26: -3169601064397525029
+      TEXT BOX INNER_27: 4977978915427169962
+      TEXT BOX INNER_28: 7350551930074355634
+      TEXT BOX INNER_29: -2058462326750288641
+      TEXT BOX INNER_3: 8548869007213288973
+      TEXT BOX INNER_30: 6180136206672540688
+      TEXT BOX INNER_31: -4486671895262713773
+      TEXT BOX INNER_32: -847850947074625491
+      TEXT BOX INNER_33: -3615743718237920091
+      TEXT BOX INNER_34: -4012911628733258994
+      TEXT BOX INNER_35: -6360267391921497022
+      TEXT BOX INNER_36: 1019373217596988525
+      TEXT BOX INNER_37: 6548360017836413613
+      TEXT BOX INNER_38: -4439451803516922054
+      TEXT BOX INNER_39: 4732031393558958643
+      TEXT BOX INNER_4: 3348797576011568593
+      TEXT BOX INNER_40: -4117008702552960840
+      TEXT BOX INNER_41: 7836250249989088731
+      TEXT BOX INNER_42: 1617030641659701976
+      TEXT BOX INNER_43: -6170799003774190054
+      TEXT BOX INNER_44: 695802383165392757
+      TEXT BOX INNER_45: -5186229450010490866
+      TEXT BOX INNER_46: 5325639010497882711
+      TEXT BOX INNER_47: -6252393205783671491
+      TEXT BOX INNER_48: -670206107975346631
+      TEXT BOX INNER_49: -8398819385578928094
+      TEXT BOX INNER_5: -2867042283980378516
+      TEXT BOX INNER_50: 4173452576383373902
+      TEXT BOX INNER_51: 4278484246039489988
+      TEXT BOX INNER_52: 9135373739352961228
+      TEXT BOX INNER_53: 7810188386731153036
+      TEXT BOX INNER_54: 217459610729290976
+      TEXT BOX INNER_55: -6060054852630133514
+      TEXT BOX INNER_56: 4892996121766040533
+      TEXT BOX INNER_57: 8545946559447299025
+      TEXT BOX INNER_58: 358479608408712273
+      TEXT BOX INNER_59: -7682723544612865298
+      TEXT BOX INNER_6: -8879899102206006283
+      TEXT BOX INNER_60: -6347247882784641180
+      TEXT BOX INNER_61: 3935978178276960374
+      TEXT BOX INNER_62: 2424341432588781406
+      TEXT BOX INNER_63: 3319324835184142948
+      TEXT BOX INNER_64: -7727894911959870341
+      TEXT BOX INNER_65: 7745624390257690753
+      TEXT BOX INNER_66: -2060708297134636427
+      TEXT BOX INNER_67: -953192008806183370
+      TEXT BOX INNER_68: 5707127036453491311
+      TEXT BOX INNER_69: 4818509777866719361
+      TEXT BOX INNER_7: 5972959763059288219
+      TEXT BOX INNER_70: 1709321353496714247
+      TEXT BOX INNER_71: 1898773847936078182
+      TEXT BOX INNER_72: 6609706815756895349
+      TEXT BOX INNER_73: -6201510994286929460
+      TEXT BOX INNER_74: 353632340401092960
+      TEXT BOX INNER_75: -121501206175266001
+      TEXT BOX INNER_76: 4759019251322678011
+      TEXT BOX INNER_77: -1214229878625539401
+      TEXT BOX INNER_78: 6083400835934666089
+      TEXT BOX INNER_79: -7555518970476283111
+      TEXT BOX INNER_8: 114406372183763482
+      TEXT BOX INNER_80: 5329010358058371680
+      TEXT BOX INNER_81: -7341692710405645345
+      TEXT BOX INNER_82: -8890934291997774966
+      TEXT BOX INNER_83: 4087618032577733414
+      TEXT BOX INNER_84: 7402095596728012549
+      TEXT BOX INNER_85: 8506631586884909905
+      TEXT BOX INNER_86: 7695520244346958416
+      TEXT BOX INNER_87: -8911049943250405827
+      TEXT BOX INNER_88: -5612614265379320205
+      TEXT BOX INNER_89: 2959978176770508987
+      TEXT BOX INNER_9: -868500555191585612
+      TEXT BOX INNER_90: -7793289160564428653
+      TEXT BOX INNER_91: -8268826373950020854
+      TEXT BOX INNER_92: -6111164454535869268
+      TEXT BOX INNER_93: -8689084810178719096
+      TEXT BOX INNER_94: 2204336796220903622
+      TEXT BOX INNER_95: 1661046612007875268
+      TEXT BOX INNER_96: 2291886098846105003
+      TEXT BOX INNER_97: -668076956755338981
+      TEXT BOX INNER_98: -8204254637790934526
+      TEXT BOX INNER_99: -3459445555162382975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

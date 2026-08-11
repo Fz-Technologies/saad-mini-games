@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f91586ae65f72484abd236d59be0ec75
+timeCreated: 1465674294
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Material/ParticleGlow.mat
+  uploadId: 469983

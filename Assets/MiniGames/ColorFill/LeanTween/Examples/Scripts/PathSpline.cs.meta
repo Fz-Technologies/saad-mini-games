@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3ddfb21070a36044959d4c2b30926f2
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 3595
+  packageName: LeanTween
+  packageVersion: 2.51
+  assetPath: Assets/LeanTween/Examples/Scripts/PathSpline.cs
+  uploadId: 469983
